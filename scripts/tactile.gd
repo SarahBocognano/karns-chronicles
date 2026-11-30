@@ -1,7 +1,7 @@
 extends CanvasLayer
 
 ## Contrôles tactiles (téléphone, tablette) : une croix directionnelle à gauche, les boutons
-## A (agir, valider), B (retour, menu) et Carte à droite.
+## A (agir, valider), B (retour), Carte et Grimoire à droite.
 ##
 ## Chaque bouton envoie au jeu la même touche que le clavier (flèches, Entrée, Échap, M) :
 ## le jeu ne fait aucune différence entre un doigt et une touche, et aucun script n'a besoin
@@ -27,8 +27,10 @@ const DEAD_ZONE := 0.22
 ## Boutons d'action : touche envoyée, libellé, rayon. La position est calculée par _layout().
 var _buttons := {
 	"a": {"key": KEY_ENTER, "label": "A", "radius": BUTTON_RADIUS, "pos": Vector2.ZERO},
-	"b": {"key": KEY_ESCAPE, "label": "B", "radius": BUTTON_RADIUS, "pos": Vector2.ZERO},
+	# B revient en arrière ou ferme un menu, mais n'ouvre pas le grimoire (scripts/ui/menu_pause.gd).
+	"b": {"key": KEY_ESCAPE, "label": "B", "radius": BUTTON_RADIUS, "pos": Vector2.ZERO, "retour_seul": true},
 	"carte": {"key": KEY_M, "label": "Carte", "radius": SMALL_RADIUS, "pos": Vector2.ZERO},
+	"grimoire": {"key": KEY_ESCAPE, "label": "Grimoire", "radius": SMALL_RADIUS, "pos": Vector2.ZERO},
 }
 
 var _view: Control
@@ -72,7 +74,9 @@ func _layout() -> void:
 	var a := Vector2(size.x - MARGIN - BUTTON_RADIUS, size.y - MARGIN - BUTTON_RADIUS - 34.0)
 	_buttons["a"]["pos"] = a
 	_buttons["b"]["pos"] = a + Vector2(-BUTTON_RADIUS * 2.0 - 22.0, 52.0)
-	_buttons["carte"]["pos"] = a + Vector2(-8.0, -BUTTON_RADIUS - SMALL_RADIUS - 34.0)
+	# Grimoire au-dessus, entre A et B, Carte au-dessus de A : les quatre boutons forment un arc.
+	_buttons["grimoire"]["pos"] = a + Vector2(-64.0, -72.0)
+	_buttons["carte"]["pos"] = a + Vector2(4.0, -130.0)
 	if _view:
 		_view.queue_redraw()
 
@@ -114,14 +118,14 @@ func _input(event: InputEvent) -> void:
 				var id := _button_at(event.position)
 				if id != "":
 					_held[event.index] = id
-					_send(_buttons[id]["key"], true)
+					_press_button(id, true)
 					get_viewport().set_input_as_handled()
 		else:
 			if event.index == _pad_touch:
 				_pad_touch = -1
 				_set_dirs([])
 			elif _held.has(event.index):
-				_send(_buttons[_held[event.index]]["key"], false)
+				_press_button(_held[event.index], false)
 				_held.erase(event.index)
 		_view.queue_redraw()
 	elif event is InputEventScreenDrag and event.index == _pad_touch:
@@ -175,16 +179,23 @@ func _release_all() -> void:
 	_set_dirs([])
 	_pad_touch = -1
 	for index in _held:
-		_send(_buttons[_held[index]]["key"], false)
+		_press_button(_held[index], false)
 	_held.clear()
 
+func _press_button(id: String, pressed: bool) -> void:
+	var b: Dictionary = _buttons[id]
+	_send(b["key"], pressed, b.get("retour_seul", false))
+
 ## La même touche que le clavier : elle déclenche les mêmes actions (move_*, ui_*, interact…).
-func _send(key: Key, pressed: bool) -> void:
+## `retour_seul` : Échap sans ouvrir le grimoire (le bouton B).
+func _send(key: Key, pressed: bool, retour_seul := false) -> void:
 	var ev := InputEventKey.new()
 	ev.keycode = key
 	ev.physical_keycode = key
 	ev.pressed = pressed
 	ev.set_meta("tactile", true)
+	if retour_seul:
+		ev.set_meta("retour_seul", true)
 	Input.parse_input_event(ev)
 
 # --- Dessin ---
@@ -215,6 +226,11 @@ func _draw_controls() -> void:
 		_view.draw_circle(b["pos"], b["radius"], FILL_PRESSED if on else FILL)
 		_view.draw_arc(b["pos"], b["radius"], 0.0, TAU, 48, Color(GOLD, 0.55), 2.0, true)
 		var fs := 40 if b["radius"] >= BUTTON_RADIUS else 18
+		# Le libellé tient dans le rond (« Grimoire » est plus long que « Carte »).
+		var w := FONT.get_string_size(b["label"], HORIZONTAL_ALIGNMENT_LEFT, -1, fs).x
+		var room: float = b["radius"] * 1.7
+		if w > room:
+			fs = int(fs * room / w)
 		_text(b["label"], b["pos"], fs, Color(TEXT, 0.9))
 
 func _text(s: String, center: Vector2, font_size: int, color: Color) -> void:

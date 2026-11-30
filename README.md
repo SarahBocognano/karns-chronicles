@@ -65,7 +65,7 @@ Le build est en un seul fil d'exécution : il n'a besoin d'aucun en-tête serveu
 | Échap | Ouvrir le grimoire (Équipe, Équipement, Objets, Précieux, Journal, Système) ; dans un menu : revenir en arrière |
 | Clic sur le haut-parleur (en haut à droite) | Couper / remettre la musique |
 
-**Sur téléphone ou tablette** (version web), des contrôles tactiles apparaissent (`scripts/tactile.gd`) : une croix à gauche pour se déplacer et naviguer dans les menus, **A** (Entrée), **B** (Échap) et **Carte** (M) à droite. Chaque bouton envoie au jeu la même touche que le clavier. Les aides affichées à l'écran disent alors A et B au lieu d'Entrée et Échap. Les contrôles se cachent dès qu'on joue au clavier et reviennent au premier contact du doigt. Le jeu se joue en paysage : en portrait, un message demande de tourner l'appareil.
+**Sur téléphone ou tablette** (version web), des contrôles tactiles apparaissent (`scripts/tactile.gd`) : une croix à gauche pour se déplacer et naviguer dans les menus, **A** (Entrée), **B** (revenir en arrière, fermer un menu), **Grimoire** (Échap) et **Carte** (M) à droite. Chaque bouton envoie au jeu la même touche que le clavier ; B envoie Échap marqué « retour seul », pour ne jamais ouvrir le grimoire. Les aides affichées à l'écran disent alors A et B au lieu d'Entrée et Échap. Les contrôles se cachent dès qu'on joue au clavier et reviennent au premier contact du doigt. Le jeu se joue en paysage : en portrait, un message demande de tourner l'appareil.
 
 ## Contenu actuel
 
