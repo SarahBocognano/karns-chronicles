@@ -82,7 +82,9 @@ func _build() -> void:
 
 func _unhandled_input(event: InputEvent) -> void:
 	if not is_open:
-		if event.is_action_pressed("ui_cancel") and _can_open():
+		# Le bouton B des contrôles tactiles revient en arrière sans ouvrir le grimoire
+		# (le bouton Grimoire, lui, l'ouvre) : voir scripts/tactile.gd.
+		if event.is_action_pressed("ui_cancel") and not event.has_meta("retour_seul") and _can_open():
 			get_viewport().set_input_as_handled()
 			open()
 		return
