@@ -1,0 +1,2404 @@
+{
+  "aelis": {
+    "aelis_coussin": {
+      "lines": [
+        {
+          "speaker": "Aelis",
+          "text": "You! Give me back my pillow, thief!"
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "Your... pillow?"
+        },
+        {
+          "speaker": "Aelis",
+          "text": "My embroidered pillow! It was on my windowsill, and it disappeared last night. And you've been hanging around the village for days. Coincidence?"
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "My purse was stolen too, as it happens. I'm looking for this thief for Mother Margot."
+        },
+        {
+          "speaker": "Aelis",
+          "text": "... Hmph. Fine."
+        },
+        {
+          "speaker": "Aelis",
+          "text": "The house I rent is just behind me. Go look at the window if you like. And don't touch anything."
+        }
+      ],
+      "metadata": {
+        "required_flags": [
+          "contrat_voleur_accepte"
+        ],
+        "forbidden_flags": [
+          "voleur_aelis_parle"
+        ],
+        "flags_on_finish": [
+          "voleur_aelis_parle"
+        ],
+        "show_quest_marker": true
+      }
+    },
+    "aelis_coussin_rappel": {
+      "lines": [
+        {
+          "speaker": "Aelis",
+          "text": "La fenêtre est au fond, à droite. Je t'ai dit de ne toucher à rien."
+        }
+      ],
+      "metadata": {
+        "required_flags": [
+          "voleur_aelis_parle"
+        ],
+        "forbidden_flags": [
+          "voleur_goules_vaincues"
+        ]
+      }
+    },
+    "aelis_drague": {
+      "lines": [
+        {
+          "speaker": "Zylrak",
+          "text": "Well... No one had told me this village hid such beauty."
+        },
+        {
+          "speaker": "Aelis",
+          "text": "And no one had told me villages let their mercenaries loiter in the town square."
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "Mercenary? Zylrak, Ashwarden of the Order of Ashes. Remember that name—it will soon..."
+        },
+        {
+          "speaker": "Aelis",
+          "text": "...circulate in every tavern in Karn, I imagine. You're not the first to give me that one."
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "Who told you... Never mind. And you, beautiful, do you have a name?"
+        },
+        {
+          "speaker": "Aelis",
+          "text": "Dame Aelis d'Aubreval. And 'beautiful' is going to keep her distance, thank you."
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "D'Aubreval ! Une noble de la capitale, perdue au milieu des poules. Qu'est-ce qui t'amène si loin de tes salons ?"
+        },
+        {
+          "speaker": "Aelis",
+          "text": "Mes affaires. Qui ne regardent pas un homme dont la cape sent le feu de camp."
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "... Tu sais, sous la cape et la fumée, il y a juste quelqu'un qui aimerait qu'on se souvienne de lui."
+        },
+        {
+          "speaker": "Aelis",
+          "text": "Je..."
+        },
+        {
+          "speaker": "Aelis",
+          "text": "Reviens quand ton nom voudra dire quelque chose, Ashwarden."
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "Ce sera plus tôt que tu ne le crois."
+        }
+      ],
+      "metadata": {
+        "forbidden_flags": [
+          "aelis_rejected_once"
+        ],
+        "flags_on_finish": [
+          "aelis_rejected_once"
+        ]
+      }
+    },
+    "aelis_encore": {
+      "lines": [
+        {
+          "speaker": "Aelis",
+          "text": "Encore toi ?"
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "J'ai pensé que tu t'ennuierais sans moi."
+        },
+        {
+          "speaker": "Aelis",
+          "text": "J'ai connu des rages de dents plus divertissantes."
+        }
+      ],
+      "metadata": {
+        "required_flags": [
+          "aelis_rejected_once"
+        ],
+        "forbidden_flags": [
+          "aelis_rejected_twice"
+        ],
+        "flags_on_finish": [
+          "aelis_rejected_twice"
+        ]
+      }
+    },
+    "aelis_fenetre": {
+      "lines": [
+        {
+          "speaker": "Zylrak",
+          "text": "Des poils de chien. Un chien n'a que faire d'un coussin brodé... sauf pour dormir dessus."
+        }
+      ],
+      "metadata": {}
+    },
+    "aelis_ignore": {
+      "lines": [
+        {
+          "speaker": "Aelis",
+          "text": "..."
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "D'accord. Message reçu."
+        }
+      ],
+      "metadata": {
+        "required_flags": [
+          "aelis_rejected_twice"
+        ]
+      }
+    }
+  },
+  "aldric": {
+    "aldric_village": {
+      "lines": [
+        {
+          "speaker": "Aldric",
+          "text": "Ma jambe se remet. Godric dit que je devrai attendre l'été pour abattre un chêne. Il exagère."
+        },
+        {
+          "speaker": "Aldric",
+          "text": "Si tu retournes au lac, méfie-toi de la brume. Et des hommes en capuche."
+        }
+      ],
+      "metadata": {
+        "required_flags": [
+          "aldric_sauve"
+        ]
+      }
+    }
+  },
+  "auberge_etage": {
+    "colporteur_bonjour": {
+      "lines": [
+        {
+          "speaker": "Colporteur",
+          "text": "Rubans, aiguilles, savon parfumé ! ... Ah, t'as pas une tête à acheter du savon. Dommage, ça te ferait pas de mal."
+        },
+        {
+          "speaker": "Colporteur",
+          "text": "Je plaisante ! Je reprends la route dans trois jours, si le temps tient."
+        }
+      ],
+      "metadata": {}
+    },
+    "colporteur_enquete": {
+      "lines": [
+        {
+          "speaker": "Colporteur",
+          "text": "T'enquêtes sur le thief ? Alors écoute bien, parce que moi aussi j'y suis passé."
+        },
+        {
+          "speaker": "Colporteur",
+          "text": "Il y a deux nuits, on m'a pris ma couverture de laine. La plus chaude que j'avais ! Et elle était roulée sous ma fenêtre."
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "Une couverture ? Drôle de butin, pour un thief."
+        },
+        {
+          "speaker": "Colporteur",
+          "text": "Pas pour qui dort dehors, l'ami. Moi, à ta place, je chercherais quelqu'un qui a froid la nuit."
+        }
+      ],
+      "metadata": {
+        "required_flags": [
+          "contrat_voleur_accepte"
+        ],
+        "forbidden_flags": [
+          "voleur_colporteur_vu"
+        ],
+        "flags_on_finish": [
+          "voleur_colporteur_vu"
+        ],
+        "show_quest_marker": true
+      }
+    },
+    "voyageuse_bonjour": {
+      "lines": [
+        {
+          "speaker": "Voyageuse",
+          "text": "Je me repose ici quelques jours avant de reprendre la route vers le nord. Mes vieilles jambes ne sont plus ce qu'elles étaient."
+        }
+      ],
+      "metadata": {}
+    },
+    "voyageuse_enquete": {
+      "lines": [
+        {
+          "speaker": "Voyageuse",
+          "text": "À mon âge, on ne dort plus guère. Alors je regarde par la fenêtre."
+        },
+        {
+          "speaker": "Voyageuse",
+          "text": "Cette nuit, une petite silhouette a traversé la place, un panier au bras. Elle filait vers le sud, vers la forêt."
+        },
+        {
+          "speaker": "Voyageuse",
+          "text": "Trop petite pour un brigand, trop rapide pour un vieillard. Un enfant, je dirais."
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "Vers la forêt... Merci, grand-mère."
+        },
+        {
+          "speaker": "Voyageuse",
+          "text": "Grand-mère ! Tu sais parler aux dames, toi."
+        }
+      ],
+      "metadata": {
+        "required_flags": [
+          "contrat_voleur_accepte"
+        ],
+        "forbidden_flags": [
+          "voleur_voyageuse_vue"
+        ],
+        "flags_on_finish": [
+          "voleur_voyageuse_vue"
+        ],
+        "show_quest_marker": true
+      }
+    }
+  },
+  "barnabe": {
+    "barnabe_concours": {
+      "lines": [
+        {
+          "speaker": "Barnabé",
+          "text": "Hé, toi ! La cape ! T'as une tête à tenir l'alcool. Enfin... à croire que tu le tiens."
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "Je tiens tout. L'alcool, l'épée, et ma réputation."
+        },
+        {
+          "speaker": "Barnabé",
+          "text": "Barnabé ! Champion de la chope trois hivers de suite. Un concours, l'Ashwarden ? Le perdant paie la tournée."
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "T'as pas idée de ce que tu viens de faire."
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "J'te jure... l'auberge, elle tourne. C'est elle qui triche."
+        },
+        {
+          "speaker": "Barnabé",
+          "text": "Attends... t'en as bu combien, toi ?"
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "Quatre ! ... Ou deux. Deux fois deux."
+        },
+        {
+          "speaker": "Barnabé",
+          "text": "J'en suis à neuf ! Ha ! Tu paies la tournée, gardien des chopes vides !"
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "On dira à personne que l'Ashwarden a perdu contre un type qui s'appelle Barnabé."
+        },
+        {
+          "speaker": "Barnabé",
+          "text": "Hé ! C'est un très beau prénom, Barnabé !"
+        }
+      ],
+      "metadata": {
+        "forbidden_flags": [
+          "barnabe_contest_done"
+        ],
+        "flags_on_finish": [
+          "barnabe_contest_done"
+        ]
+      }
+    },
+    "barnabe_revanche": {
+      "lines": [
+        {
+          "speaker": "Barnabé",
+          "text": "Alors, l'Ashwarden, une revanche ? Non ? Je comprends, je comprends..."
+        }
+      ],
+      "metadata": {
+        "required_flags": [
+          "barnabe_contest_done"
+        ]
+      }
+    }
+  },
+  "brenna": {
+    "brenna_apres_aldric": {
+      "lines": [
+        {
+          "speaker": "Brenna",
+          "text": "Aldric ne tient plus en place : il veut retourner au lac dès que sa jambe ira mieux. Les hommes de ma famille sont des têtes de mule."
+        }
+      ],
+      "metadata": {
+        "required_flags": [
+          "aldric_retrouvailles"
+        ]
+      }
+    },
+    "brenna_attente_aldric": {
+      "lines": [
+        {
+          "speaker": "Brenna",
+          "text": "Aldric allait souvent couper du bois près du lac, dans la forêt au sud du village. Ramène-le-moi, Zylrak."
+        }
+      ],
+      "metadata": {
+        "required_flags": [
+          "aldric_quest_started"
+        ]
+      }
+    },
+    "brenna_quete_aldric": {
+      "lines": [
+        {
+          "speaker": "Brenna",
+          "text": "Zylrak... attends. Je peux te parler ?"
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "Tiens, plus de moqueries ? Ça doit être sérieux."
+        },
+        {
+          "speaker": "Brenna",
+          "text": "C'est mon frère, Aldric. Il est parti couper du bois dans la forêt il y a deux jours. Il n'est jamais rentré."
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "Deux jours... avec les goules qui rôdent dans le coin."
+        },
+        {
+          "speaker": "Brenna",
+          "text": "Je sais ! Et personne au village ne veut aller le chercher. Ils ont tous trop peur."
+        },
+        {
+          "speaker": "Brenna",
+          "text": "Toi, tu n'as peur de rien, pas vrai ? Enfin... c'est ce que tu racontes à tout le monde."
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "Je vais te le ramener, ton frère."
+        },
+        {
+          "speaker": "Brenna",
+          "text": "Merci... Et cette fois, je te promets de retenir ton nom."
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "Je savais que tu finirais par craquer."
+        },
+        {
+          "speaker": "Brenna",
+          "text": "N'en profite pas, Ashwarden."
+        }
+      ],
+      "metadata": {
+        "required_flags": [
+          "talked_to_brenna",
+          "has_accepted_zylrak_quest"
+        ],
+        "forbidden_flags": [
+          "aldric_quest_started"
+        ],
+        "flags_on_finish": [
+          "aldric_quest_started"
+        ],
+        "show_quest_marker": true
+      }
+    },
+    "brenna_rencontre": {
+      "lines": [
+        {
+          "speaker": "Brenna",
+          "text": "Oh! A stranger! Are you here about the merchant?"
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "The merchant? I've just arrived."
+        },
+        {
+          "speaker": "Brenna",
+          "text": "Oh... I thought... My brother went with the merchant. His name is Aldric. They left together a few days ago to go cut wood by the lake, and... they never came back."
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "Hé ! Je ne parle pas fort. Je parle avec... conviction."
+        },
+        {
+          "speaker": "Brenna",
+          "text": "Mmh. Tu sais ce que je crois ? Ceux qui répètent leur nom à tout bout de champ..."
+        },
+        {
+          "speaker": "Brenna",
+          "text": "... c'est qu'ils ont peur qu'on les oublie."
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "..."
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "Et toi, tu as un nom, ou tu passes tes journées à lire dans la tête des gens ?"
+        },
+        {
+          "speaker": "Brenna",
+          "text": "Brenna. Et rassure-toi, le tien, je risque pas de l'oublier. Tu l'as crié trois fois."
+        }
+      ],
+      "metadata": {
+        "forbidden_flags": [
+          "talked_to_brenna"
+        ],
+        "flags_on_finish": [
+          "talked_to_brenna"
+        ]
+      }
+    },
+    "brenna_retrouvailles": {
+      "lines": [
+        {
+          "speaker": "Brenna",
+          "text": "Zylrak ! Il est rentré, il est vivant... Tu l'as vraiment ramené."
+        },
+        {
+          "speaker": "Brenna",
+          "text": "Je... merci. Vraiment."
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "Je t'avais dit que je n'avais peur de rien."
+        },
+        {
+          "speaker": "Brenna",
+          "text": "Mmh. Aldric dit que tu as crié ton nom aux goules avant de les frapper."
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "... Il délire. La fièvre."
+        },
+        {
+          "speaker": "Brenna",
+          "text": "Tiens. C'était le ruban de notre mère : il porte chance à ceux qui reviennent. Garde-le."
+        },
+        {
+          "speaker": "Brenna",
+          "text": "Et pour ton nom... Zylrak. Tu vois ? Je l'ai retenu."
+        }
+      ],
+      "metadata": {
+        "required_flags": [
+          "aldric_sauve"
+        ],
+        "forbidden_flags": [
+          "aldric_retrouvailles"
+        ],
+        "flags_on_finish": [
+          "aldric_retrouvailles"
+        ],
+        "show_quest_marker": true
+      }
+    },
+    "brenna_taquine": {
+      "lines": [
+        {
+          "speaker": "Brenna",
+          "text": "Encore toi ? Va donc faire un tour à l'auberge, il paraît qu'on y cherche quelqu'un d'important."
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "Enfin quelqu'un qui me comprend."
+        },
+        {
+          "speaker": "Brenna",
+          "text": "J'ai dit « il paraît »."
+        }
+      ],
+      "metadata": {
+        "required_flags": [
+          "talked_to_brenna"
+        ],
+        "forbidden_flags": [
+          "has_accepted_zylrak_quest"
+        ]
+      }
+    }
+  },
+  "foret": {
+    "chariot_avant_quete": {
+      "lines": [
+        {
+          "speaker": "Zylrak",
+          "text": "Un chariot renversé... et des marques de griffes. Quelqu'un a eu de gros ennuis par ici."
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "Pas mes affaires. Pour l'instant."
+        }
+      ],
+      "metadata": {
+        "forbidden_flags": [
+          "has_accepted_zylrak_quest"
+        ]
+      }
+    },
+    "chariot_indices": {
+      "lines": [
+        {
+          "speaker": "Zylrak",
+          "text": "Un chariot renversé, les caisses éventrées... C'est celui du marchand qu'Oswin attendait."
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "Des marques de griffes partout sur le bois. Des goules. Et pas qu'une seule."
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "Pas de corps. Juste des traces dans la boue, qui partent vers l'est... Ils l'ont traîné."
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "Vers les ruines. Torvald avait raison. Avec un peu de chance, il est encore en vie."
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "Tiens... Un anneau d'argent, coincé sous une caisse. Le sceau d'une guilde marchande. Je le garde en lieu sûr, le marchand me remerciera."
+        }
+      ],
+      "metadata": {
+        "required_flags": [
+          "has_accepted_zylrak_quest"
+        ],
+        "forbidden_flags": [
+          "found_merchant_cart"
+        ],
+        "flags_on_finish": [
+          "found_merchant_cart"
+        ],
+        "show_quest_marker": true
+      }
+    },
+    "chariot_rappel": {
+      "lines": [
+        {
+          "speaker": "Zylrak",
+          "text": "Les traces partent vers l'est, vers les ruines. Pas de temps à perdre."
+        }
+      ],
+      "metadata": {
+        "required_flags": [
+          "found_merchant_cart"
+        ]
+      }
+    }
+  },
+  "forgeron": {
+    "grotte_fin": {
+      "lines": [
+        {
+          "speaker": "Forgeron",
+          "text": "Elle te va bien, cette lame. Prends-en soin, et ramène-la-moi si elle s'ébrèche."
+        }
+      ],
+      "metadata": {
+        "required_flags": [
+          "contrat_grotte_termine"
+        ]
+      }
+    },
+    "grotte_rappel": {
+      "lines": [
+        {
+          "speaker": "Forgeron",
+          "text": "Encore là ? La grotte est au-dessus du chariot, pas dans ma forge. Et n'oublie pas les antidotes de Blueberry."
+        }
+      ],
+      "metadata": {
+        "required_flags": [
+          "torche_forgeron"
+        ],
+        "forbidden_flags": [
+          "pierre_de_braise"
+        ]
+      }
+    },
+    "grotte_retour": {
+      "lines": [
+        {
+          "speaker": "Forgeron",
+          "text": "Par l'enclume... Tu l'as. Et pas un petit éclat : regarde-moi cette couleur."
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "Il y avait une araignée de la taille d'une charrette assise dessus. Elle n'a pas voulu me la prêter."
+        },
+        {
+          "speaker": "Forgeron",
+          "text": "Ha ! Alors c'est elle qui m'a mordu. Tu viens de venger ma jambe, gamin."
+        },
+        {
+          "speaker": "Forgeron",
+          "text": "Voilà. La Lame de braise. Elle garde la chaleur de la pierre : regarde, elle rougeoie encore."
+        },
+        {
+          "speaker": "Forgeron",
+          "text": "Et les trente coins promis. Un contrat est un contrat."
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "Les tavernes de Karn vont avoir une nouvelle chanson."
+        },
+        {
+          "speaker": "Forgeron",
+          "text": "Commence par l'équiper, ta lame. Les chansons, on verra après."
+        }
+      ],
+      "metadata": {
+        "required_flags": [
+          "pierre_de_braise"
+        ],
+        "forbidden_flags": [
+          "contrat_grotte_termine"
+        ],
+        "flags_on_finish": [
+          "contrat_grotte_termine"
+        ],
+        "show_quest_marker": true
+      }
+    },
+    "grotte_torche": {
+      "lines": [
+        {
+          "speaker": "Forgeron",
+          "text": "Tiens, l'Ashwarden. C'est toi qui as décroché mon affiche ?"
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "« Pierre-de-braise, araignées fournies, torche aussi. » J'ai bien lu ?"
+        },
+        {
+          "speaker": "Forgeron",
+          "text": "Tu sais lire, c'est déjà ça. La pierre-de-braise, c'est un minerai rouge qui pousse au fond de la grotte du sentier, au-dessus du chariot renversé."
+        },
+        {
+          "speaker": "Forgeron",
+          "text": "J'y descendais chaque printemps. Jusqu'à ce qu'une saleté d'araignée me plante ses crochets dans le mollet. Trois jours de fièvre."
+        },
+        {
+          "speaker": "Forgeron",
+          "text": "Leur venin te ronge tant que dure le combat. Passe chez Blueberry prendre des antidotes : amers, mais efficaces."
+        },
+        {
+          "speaker": "Forgeron",
+          "text": "Et voilà ta torche. Résine et chiffon goudronné : elle tiendra jusqu'au fond, et même au retour si tu traînes pas."
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "Je te rapporte ta pierre, et tu me forges une lame digne de mon nom."
+        },
+        {
+          "speaker": "Forgeron",
+          "text": "Rapporte la pierre, et on verra si ton nom mérite une lame."
+        }
+      ],
+      "metadata": {
+        "required_flags": [
+          "contrat_grotte_accepte"
+        ],
+        "forbidden_flags": [
+          "torche_forgeron"
+        ],
+        "flags_on_finish": [
+          "torche_forgeron"
+        ],
+        "show_quest_marker": true
+      }
+    }
+  },
+  "godric": {
+    "godric_aldric": {
+      "lines": [
+        {
+          "speaker": "Zylrak",
+          "text": "C'est toi, Godric ? Brenna dit que c'est toi qui as élevé Aldric."
+        },
+        {
+          "speaker": "Godric",
+          "text": "Élevé... disons que j'ai essayé. Ce gamin est aussi têtu que l'était son père, paix à son âme."
+        },
+        {
+          "speaker": "Godric",
+          "text": "C'est moi qui lui ai mis sa première hache entre les mains. Il avait huit ans, il pouvait à peine la soulever."
+        },
+        {
+          "speaker": "Godric",
+          "text": "Aujourd'hui, il abat un chêne plus vite que moi. Et il ne se prive pas de me le rappeler."
+        },
+        {
+          "speaker": "Godric",
+          "text": "Il coupait au bord du lac, à l'ouest de la forêt. Le bois y est meilleur, mais le coin est mal fréquenté depuis quelque temps."
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "Je le ramènerai. À Brenna, et à toi."
+        },
+        {
+          "speaker": "Godric",
+          "text": "Fais vite, Ashwarden. Je suis trop vieux pour enterrer encore quelqu'un de ma famille."
+        }
+      ],
+      "metadata": {
+        "required_flags": [
+          "aldric_quest_started"
+        ],
+        "forbidden_flags": [
+          "godric_talked_about_aldric"
+        ],
+        "flags_on_finish": [
+          "godric_talked_about_aldric",
+          "talked_to_godric"
+        ]
+      }
+    },
+    "godric_merci_aldric": {
+      "lines": [
+        {
+          "speaker": "Godric",
+          "text": "Tu l'as ramené. ... Tiens, prends ça : trente coins. Ne discute pas, c'est pour la hache que je n'aurai pas à lui racheter."
+        },
+        {
+          "speaker": "Godric",
+          "text": "Et ne le laisse plus retourner seul à ce lac. Moi, il ne m'écoute pas."
+        }
+      ],
+      "metadata": {
+        "required_flags": [
+          "aldric_sauve"
+        ],
+        "forbidden_flags": [
+          "godric_merci_aldric"
+        ],
+        "flags_on_finish": [
+          "godric_merci_aldric"
+        ],
+        "show_quest_marker": true
+      }
+    },
+    "godric_rappel": {
+      "lines": [
+        {
+          "speaker": "Godric",
+          "text": "Dès que tu passes les dernières maisons, garde la main sur ton épée, petit. Les bêtes peuvent surgir de n'importe où."
+        }
+      ],
+      "metadata": {
+        "required_flags": [
+          "talked_to_godric"
+        ]
+      }
+    },
+    "godric_rappel_aldric": {
+      "lines": [
+        {
+          "speaker": "Godric",
+          "text": "Le lac, à l'ouest de la forêt. Ne traîne pas, petit."
+        }
+      ],
+      "metadata": {
+        "required_flags": [
+          "godric_talked_about_aldric"
+        ]
+      }
+    },
+    "godric_rencontre": {
+      "lines": [
+        {
+          "speaker": "Godric",
+          "text": "Hm. Un Ashwarden. Ça faisait longtemps qu'on n'en avait plus vu par ici."
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "Zylrak. Et je compte bien qu'on se souvienne de mon passage."
+        },
+        {
+          "speaker": "Godric",
+          "text": "Ils disent tous ça, petit. Moi, je me souviens surtout de ceux qui reviennent."
+        },
+        {
+          "speaker": "Godric",
+          "text": "Hors du village, tu n'es plus chez toi. Les bêtes rôdent partout : sur les chemins, dans les bois, dans les champs. Et elles n'attendent pas qu'on les voie."
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "Qu'elles viennent. Mon épée a faim."
+        },
+        {
+          "speaker": "Godric",
+          "text": "Ton épée, peut-être. Mais garde les yeux ouverts quand même."
+        }
+      ],
+      "metadata": {
+        "forbidden_flags": [
+          "talked_to_godric"
+        ],
+        "flags_on_finish": [
+          "talked_to_godric"
+        ]
+      }
+    },
+    "godric_voleur": {
+      "lines": [
+        {
+          "speaker": "Godric",
+          "text": "Le thief de la mère Margot ? Hm. J'ai peut-être vu quelque chose."
+        },
+        {
+          "speaker": "Godric",
+          "text": "Avant-hier, à l'aube, j'allais couper du bois à la lisière. Le petit Pépin filait dans les herbes hautes, une miche sous le bras."
+        },
+        {
+          "speaker": "Godric",
+          "text": "Je me suis dit qu'il portait le pain à quelqu'un. Ce gamin n'a jamais rien mangé d'aussi gros de sa vie."
+        }
+      ],
+      "metadata": {
+        "required_flags": [
+          "contrat_voleur_accepte"
+        ],
+        "forbidden_flags": [
+          "voleur_godric_vu"
+        ],
+        "flags_on_finish": [
+          "voleur_godric_vu"
+        ],
+        "show_quest_marker": true
+      }
+    }
+  },
+  "grotte": {
+    "araignee_reveil": {
+      "lines": [
+        {
+          "speaker": "Zylrak",
+          "text": "Elle est assise sur ma pierre. Évidemment."
+        }
+      ],
+      "metadata": {}
+    },
+    "araignee_vaincue": {
+      "lines": [
+        {
+          "speaker": "Zylrak",
+          "text": "Le forgeron va adorer cette histoire. Bon, cette pierre..."
+        }
+      ],
+      "metadata": {}
+    },
+    "arrivee_entree": {
+      "lines": [
+        {
+          "speaker": "Zylrak",
+          "text": "Ça sent l'humidité et... autre chose. Quelque chose qui n'aime pas la lumière."
+        }
+      ],
+      "metadata": {}
+    },
+    "arrivee_toiles": {
+      "lines": [
+        {
+          "speaker": "Zylrak",
+          "text": "Bon. Le forgeron n'exagérait pas."
+        }
+      ],
+      "metadata": {}
+    },
+    "filon": {
+      "lines": [
+        {
+          "speaker": "Zylrak",
+          "text": "Voilà pour la forge. On rentre."
+        }
+      ],
+      "metadata": {}
+    }
+  },
+  "inconnu": {
+    "inconnu_rappel": {
+      "lines": [
+        {
+          "speaker": "???",
+          "text": "Le loup dort sous la pierre. Plus pour très longtemps."
+        }
+      ],
+      "metadata": {
+        "required_flags": [
+          "talked_to_inconnu"
+        ]
+      }
+    },
+    "inconnu_rencontre": {
+      "lines": [
+        {
+          "speaker": "???",
+          "text": "..."
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "Tu comptes me fixer comme ça encore longtemps ?"
+        },
+        {
+          "speaker": "???",
+          "text": "..."
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "Zylrak, de l'Order of Ashes. C'est ça que tu voulais savoir ?"
+        },
+        {
+          "speaker": "???",
+          "text": "... Zylrak."
+        },
+        {
+          "speaker": "???",
+          "text": "Les cendres se souviennent toujours du feu, Ashwarden. Même quand le feu, lui, a oublié."
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "... D'accord. Super. Très clair."
+        }
+      ],
+      "metadata": {
+        "forbidden_flags": [
+          "talked_to_inconnu"
+        ],
+        "flags_on_finish": [
+          "talked_to_inconnu"
+        ]
+      }
+    }
+  },
+  "lac": {
+    "aldric_apres_combat": {
+      "lines": [
+        {
+          "speaker": "Aldric",
+          "text": "Ha ! Je retire ce que j'ai dit sur les Ashwardens. Enfin... ce que Brenna en disait."
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "Elle disait quoi ?"
+        },
+        {
+          "speaker": "Aldric",
+          "text": "Que tu criais ton nom sur la place. Zylrak, c'est ça ?"
+        },
+        {
+          "speaker": "Aldric",
+          "text": "Écoute... Les hommes en capuche parlaient d'un temple sous l'eau. Ils attendent « que la brume se lève, à la lune noire ». Je n'ai pas compris le reste."
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "Un temple sous le lac... Il faudra revenir. Mais d'abord, je te ramène à ta sœur."
+        },
+        {
+          "speaker": "Aldric",
+          "text": "Je rentre au village. Brenna va me tuer... puis me serrer à m'étouffer. Passe nous voir, Zylrak."
+        }
+      ],
+      "metadata": {}
+    },
+    "aldric_arrivee": {
+      "lines": [
+        {
+          "speaker": "Zylrak",
+          "text": "Aldric coupait du bois par ici. Sa clairière doit être à l'ouest, au bout du chemin."
+        }
+      ],
+      "metadata": {}
+    },
+    "aldric_clairiere": {
+      "lines": [
+        {
+          "speaker": "Zylrak",
+          "text": "Il a fui vers l'eau... L'île, au milieu du lac ? Un filet de fumée s'en échappe."
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "Il y a une barque, au bout du ponton. Elle tiendra bien jusque là-bas."
+        }
+      ],
+      "metadata": {}
+    },
+    "aldric_ile": {
+      "lines": [
+        {
+          "speaker": "Aldric",
+          "text": "Qui va là ?! ... Ah. T'as pas une tête de goule, toi."
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "Zylrak, Ashwarden of the Order of Ashes. C'est ta sœur qui m'envoie."
+        },
+        {
+          "speaker": "Aldric",
+          "text": "Brenna... Évidemment, Brenna. Elle a dû retourner tout le village."
+        },
+        {
+          "speaker": "Aldric",
+          "text": "Il y a trois nuits, des hommes en capuche sont venus sur la rive. Des lanternes, des chants... Ils ont tracé quelque chose dans la boue, près du panneau à la tête de loup."
+        },
+        {
+          "speaker": "Aldric",
+          "text": "Et puis les goules sont sorties de la brume. Pas pour eux : pour moi. Comme si on les avait lâchées."
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "Des hommes en capuche qui commandent aux goules... Ça ne me plaît pas du tout."
+        },
+        {
+          "speaker": "Aldric",
+          "text": "J'ai pris la barque du ponton et j'ai ramé jusqu'ici. Ma jambe n'a pas aimé la course."
+        },
+        {
+          "speaker": "Aldric",
+          "text": "Les revoilà ! Celle du milieu, c'est elle qui m'a mordu !"
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "Reste derrière moi."
+        }
+      ],
+      "metadata": {}
+    },
+    "panneau_lac": {
+      "lines": [
+        {
+          "speaker": "Zylrak",
+          "text": "Drôle d'endroit pour graver un loup."
+        }
+      ],
+      "metadata": {}
+    }
+  },
+  "margot": {
+    "margot_avant": {
+      "lines": [
+        {
+          "speaker": "Margot",
+          "text": "Bonjour, étranger. Je suis Margot : la ferme, le fournil, et tout le pain d'Eclatvin."
+        },
+        {
+          "speaker": "Margot",
+          "text": "Si tu cherches du travail, j'ai mis une affiche sur le panneau, près de l'auberge. Un thief qui me rend chèvre."
+        }
+      ],
+      "metadata": {
+        "forbidden_flags": [
+          "contrat_voleur_accepte"
+        ]
+      }
+    },
+    "margot_bonjour": {
+      "lines": [
+        {
+          "speaker": "Margot",
+          "text": "Le pain sort du four ! Ça sent bon, hein ? Reviens quand tu veux, l'Ashwarden."
+        }
+      ],
+      "metadata": {
+        "required_flags": [
+          "contrat_voleur_termine"
+        ]
+      }
+    },
+    "margot_enquete": {
+      "lines": [
+        {
+          "speaker": "Margot",
+          "text": "Ah, c'est toi qui as décroché mon affiche ? Entre, entre ! Attention à la farine."
+        },
+        {
+          "speaker": "Margot",
+          "text": "Ça fait cinq nuits. D'abord une miche, puis un jambon entier, et voilà que la paille de ma grange s'envole par brassées !"
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "Rien d'autre ? Ni coins, ni bijoux ?"
+        },
+        {
+          "speaker": "Margot",
+          "text": "Rien de précieux. Du pain, de la viande, de la paille. C'est bien ça le plus bizarre."
+        },
+        {
+          "speaker": "Margot",
+          "text": "Et ce matin, près du pétrin : des petites traces de pas dans la farine renversée. Des pieds d'enfant, si tu veux mon avis."
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "Des pieds d'enfant... Intéressant."
+        },
+        {
+          "speaker": "Margot",
+          "text": "Va donc demander autour de toi. Les voyageurs qui logent à l'étage de l'auberge ne dorment pas toujours, la nuit."
+        },
+        {
+          "speaker": "Margot",
+          "text": "Aelis, celle qui loue la longue maison au sud-est de la place, s'est plainte d'un vol elle aussi. Et Godric part couper du bois à l'aube : il voit passer du monde."
+        },
+        {
+          "speaker": "Margot",
+          "text": "Tiens, prends ça : de la viande séchée. On ne mène pas une enquête le ventre vide."
+        },
+        {
+          "speaker": "Margot",
+          "text": "Et si tu l'attrapes, mon chapardeur, ne lui fais pas de mal. Ramène-le-moi par l'oreille !"
+        }
+      ],
+      "metadata": {
+        "required_flags": [
+          "contrat_voleur_accepte"
+        ],
+        "forbidden_flags": [
+          "voleur_margot_vue"
+        ],
+        "flags_on_finish": [
+          "voleur_margot_vue"
+        ],
+        "show_quest_marker": true
+      }
+    },
+    "margot_fin_chien": {
+      "lines": [
+        {
+          "speaker": "Margot",
+          "text": "Pépin ?! C'était donc lui... Et tout ça pour nourrir un chien errant."
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "Un chien qui m'a sauvé la mise contre des goules. Il vient avec moi, maintenant."
+        },
+        {
+          "speaker": "Margot",
+          "text": "Le gamin viendra m'aider au fournil tous les matins jusqu'à l'été : ça paiera le jambon. Et la paille."
+        },
+        {
+          "speaker": "Margot",
+          "text": "Quant à toi, voilà ce que je te dois. Quarante coins, comme promis."
+        },
+        {
+          "speaker": "Margot",
+          "text": "Et prends soin de ce chien ! Il a l'air d'avoir trouvé un bon maître."
+        }
+      ],
+      "metadata": {
+        "required_flags": [
+          "voleur_goules_vaincues",
+          "voleur_chien_garde"
+        ],
+        "forbidden_flags": [
+          "contrat_voleur_termine"
+        ],
+        "flags_on_finish": [
+          "contrat_voleur_termine"
+        ],
+        "show_quest_marker": true
+      }
+    },
+    "margot_fin_pepin": {
+      "lines": [
+        {
+          "speaker": "Margot",
+          "text": "Pépin ?! C'était donc lui... Et tout ça pour nourrir un chien errant."
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "Ce chien n'a que lui, et lui n'a que ce chien. Ta grange est grande, non ?"
+        },
+        {
+          "speaker": "Margot",
+          "text": "Un gamin et un chien dans ma grange ? ..."
+        },
+        {
+          "speaker": "Margot",
+          "text": "Bon ! Ils dormiront dans la paille qu'il m'a déjà volée, ça fera des économies. Et Pépin m'aidera au fournil tous les matins."
+        },
+        {
+          "speaker": "Margot",
+          "text": "Voilà ce que je te dois. Quarante coins, comme promis."
+        }
+      ],
+      "metadata": {
+        "required_flags": [
+          "voleur_goules_vaincues",
+          "voleur_chien_pepin"
+        ],
+        "forbidden_flags": [
+          "contrat_voleur_termine"
+        ],
+        "flags_on_finish": [
+          "contrat_voleur_termine"
+        ],
+        "show_quest_marker": true
+      }
+    },
+    "margot_rappel": {
+      "lines": [
+        {
+          "speaker": "Margot",
+          "text": "Alors, ce chapardeur ? Demande donc aux gens du village : quelqu'un a forcément vu quelque chose."
+        }
+      ],
+      "metadata": {
+        "required_flags": [
+          "voleur_margot_vue"
+        ],
+        "forbidden_flags": [
+          "voleur_goules_vaincues"
+        ]
+      }
+    }
+  },
+  "mirabelle": {
+    "mirabelle_aldric": {
+      "lines": [
+        {
+          "speaker": "Mirabelle",
+          "text": "Tu pars chercher Aldric ? Il me rapportait toujours des fleurs sauvages des bords du lac..."
+        },
+        {
+          "speaker": "Mirabelle",
+          "text": "Enfin... pour mon jardin, hein. Juste pour le jardin."
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "Évidemment. Juste pour le jardin."
+        },
+        {
+          "speaker": "Mirabelle",
+          "text": "Ramène-le, Zylrak. S'il te plaît."
+        }
+      ],
+      "metadata": {
+        "required_flags": [
+          "talked_to_mirabelle",
+          "aldric_quest_started"
+        ],
+        "forbidden_flags": [
+          "mirabelle_aldric_done"
+        ],
+        "flags_on_finish": [
+          "mirabelle_aldric_done"
+        ]
+      }
+    },
+    "mirabelle_aldric_rentre": {
+      "lines": [
+        {
+          "speaker": "Mirabelle",
+          "text": "Aldric est rentré ! Il m'a rapporté des fleurs du lac... en boitant. Il est bête."
+        },
+        {
+          "speaker": "Mirabelle",
+          "text": "Pour mon jardin, hein. Juste pour le jardin."
+        }
+      ],
+      "metadata": {
+        "required_flags": [
+          "aldric_sauve"
+        ],
+        "forbidden_flags": [
+          "mirabelle_aldric_fleurs"
+        ],
+        "flags_on_finish": [
+          "mirabelle_aldric_fleurs"
+        ]
+      }
+    },
+    "mirabelle_rappel": {
+      "lines": [
+        {
+          "speaker": "Mirabelle",
+          "text": "Les pensées sont superbes ce matin, tu ne trouves pas ? ... Non, bien sûr. Les hommes avec une épée ne regardent jamais les fleurs."
+        }
+      ],
+      "metadata": {
+        "required_flags": [
+          "talked_to_mirabelle"
+        ]
+      }
+    },
+    "mirabelle_rencontre": {
+      "lines": [
+        {
+          "speaker": "Mirabelle",
+          "text": "Oh ! Attention où tu mets les pieds, l'étranger. Tu as failli écraser mes soucis."
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "Des soucis ? J'en ai déjà assez comme ça, merci."
+        },
+        {
+          "speaker": "Mirabelle",
+          "text": "Les fleurs, idiot ! Des soucis, des pensées, de la sauge... Tout ce petit monde a soif, même quand le village a peur."
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "Des goules rôdent à deux pas, et toi, tu arroses tes plantes ?"
+        },
+        {
+          "speaker": "Mirabelle",
+          "text": "Justement. Si j'arrête, qu'est-ce qui restera quand tout ça sera fini ? Des chardons et des ronces."
+        },
+        {
+          "speaker": "Mirabelle",
+          "text": "Je m'appelle Mirabelle. Si tu te blesses dehors, passe me voir. La sauge, ça soigne mieux que les grands discours."
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "Zylrak, de l'Order of Ashes. Retiens bien ce nom."
+        },
+        {
+          "speaker": "Mirabelle",
+          "text": "Je le planterai dans un coin du jardin. On verra bien s'il pousse."
+        }
+      ],
+      "metadata": {
+        "forbidden_flags": [
+          "talked_to_mirabelle"
+        ],
+        "flags_on_finish": [
+          "talked_to_mirabelle"
+        ]
+      }
+    }
+  },
+  "myrtille": {
+    "myrtille_bonjour": {
+      "lines": [
+        {
+          "speaker": "Myrtille",
+          "text": "Te revoilà, l'Ashwarden ! Qu'est-ce qu'il te faut aujourd'hui ?"
+        }
+      ],
+      "metadata": {
+        "required_flags": [
+          "talked_to_myrtille"
+        ]
+      }
+    },
+    "myrtille_rencontre": {
+      "lines": [
+        {
+          "speaker": "Myrtille",
+          "text": "Un client ! Entre, entre, et essuie tes bottes : ma sœur vient de passer le balai."
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "... Je viens de te voir arroser des fleurs dehors. Comment tu as fait pour arriver avant moi ?"
+        },
+        {
+          "speaker": "Myrtille",
+          "text": "Ça, c'était Mirabelle. Moi, c'est Blueberry. Elle fait pousser, moi je distille."
+        },
+        {
+          "speaker": "Myrtille",
+          "text": "Et non, on ne s'échange pas pour faire des farces aux clients. Enfin... pas souvent."
+        },
+        {
+          "speaker": "Myrtille",
+          "text": "Potions, fioles de mana : tout est fait maison, avec les herbes du jardin. Regarde donc."
+        }
+      ],
+      "metadata": {
+        "forbidden_flags": [
+          "talked_to_myrtille"
+        ],
+        "flags_on_finish": [
+          "talked_to_myrtille"
+        ]
+      }
+    }
+  },
+  "oswin": {
+    "oswin_appel": {
+      "lines": [
+        {
+          "speaker": "Oswin",
+          "text": "Ah, Zylrak! Finally! I need your help—the merchant who was supposed to resupply the village has disappeared."
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "What can I do about it?"
+        },
+        {
+          "speaker": "Oswin",
+          "text": "His daughter saw him leave with a young man named Aldric, heading toward the forest. They were going to cut wood, but they never returned."
+        },
+        {
+          "speaker": "Oswin",
+          "text": "Depuis des semaines, des goules rôdent autour du village. Les routes sont coupées, et plusieurs d'entre nous ont déjà été attaqués."
+        },
+        {
+          "speaker": "Oswin",
+          "text": "Et le marchand qu'on attendait hier n'est jamais arrivé. Sans lui, plus de vivres, plus de remèdes... Le village ne tiendra pas longtemps."
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "Des goules, un marchand qui disparaît... Ça commence à ressembler à un contrat."
+        },
+        {
+          "speaker": "Oswin",
+          "text": "On n'a pas grand-chose, mais on paiera ce qu'on peut. Retrouvez-le, je vous en supplie."
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "Garde ta bourse pour l'instant. Mais retiens bien le nom de celui qui va sauver ton village."
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "Je m'en occupe."
+        },
+        {
+          "speaker": "Oswin",
+          "text": "Merci... Merci, Ashwarden. Que les Cendres vous gardent."
+        }
+      ],
+      "metadata": {
+        "forbidden_flags": [
+          "has_accepted_zylrak_quest"
+        ],
+        "flags_on_finish": [
+          "has_accepted_zylrak_quest"
+        ],
+        "auto_start": true
+      }
+    },
+    "oswin_apres": {
+      "lines": [
+        {
+          "speaker": "Oswin",
+          "text": "Si vous allez vers le lac, Ashwarden, soyez prudent. On dit que là-bas, même les loups ne hurlent plus."
+        }
+      ],
+      "metadata": {
+        "required_flags": [
+          "quete_marchand_terminee"
+        ]
+      }
+    },
+    "oswin_rappel": {
+      "lines": [
+        {
+          "speaker": "Oswin",
+          "text": "Le marchand arrivait par la route de l'est. Si vous trouvez quoi que ce soit, revenez me voir."
+        }
+      ],
+      "metadata": {
+        "required_flags": [
+          "has_accepted_zylrak_quest"
+        ]
+      }
+    },
+    "oswin_retour": {
+      "lines": [
+        {
+          "speaker": "Oswin",
+          "text": "Ashwarden ! Vous voilà revenu... Et le marchand ?"
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "Je suis désolé, Oswin. On l'a retrouvé au fond du temple des Yrenn. Il était déjà mort."
+        },
+        {
+          "speaker": "Oswin",
+          "text": "... Pauvre homme. Ça faisait vingt ans qu'il faisait la route jusqu'ici."
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "Ce ne sont pas les goules qui l'ont tué. Des hommes l'ont emmené là-bas pour un rituel. Ceux-là, je vais les trouver."
+        },
+        {
+          "speaker": "Oswin",
+          "text": "Des hommes... Que les Cendres nous gardent. Les routes ne seront pas sûres de sitôt."
+        },
+        {
+          "speaker": "Oswin",
+          "text": "Prenez ça. C'est tout ce qui me reste en remèdes, mais vous en aurez plus besoin que nous."
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "Garde ta bourse, je te l'avais dit. Mais les potions, je les prends."
+        }
+      ],
+      "metadata": {
+        "required_flags": [
+          "has_accepted_zylrak_quest",
+          "marchand_retrouve"
+        ],
+        "forbidden_flags": [
+          "quete_marchand_terminee"
+        ],
+        "flags_on_finish": [
+          "quete_marchand_terminee"
+        ],
+        "show_quest_marker": true
+      }
+    }
+  },
+  "panneaux": {
+    "panneau_eclatvin": {
+      "lines": [
+        {
+          "speaker": "Zylrak",
+          "text": "Voilà qui donne envie de rester dîner."
+        }
+      ],
+      "metadata": {}
+    },
+    "panneau_ruines": {
+      "lines": [
+        {
+          "speaker": "Zylrak",
+          "text": "Merci pour la précision."
+        }
+      ],
+      "metadata": {}
+    }
+  },
+  "pepin": {
+    "pepin_apres_chien": {
+      "lines": [
+        {
+          "speaker": "Pépin",
+          "text": "Salut, chevalier ! Il va bien, Stone ? Tu lui donnes à manger, hein ?"
+        }
+      ],
+      "metadata": {
+        "required_flags": [
+          "voleur_chien_garde"
+        ]
+      }
+    },
+    "pepin_apres_grange": {
+      "lines": [
+        {
+          "speaker": "Pépin",
+          "text": "Stone dort dans la grange avec moi, maintenant ! Et la mère Margot lui garde les croûtes du pain."
+        }
+      ],
+      "metadata": {
+        "required_flags": [
+          "voleur_chien_pepin"
+        ]
+      }
+    },
+    "pepin_bouscule": {
+      "lines": [
+        {
+          "speaker": "Pépin",
+          "text": "Attention, attention ! Pardon, m'sieur le chevalier des cheminées !"
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "Sale gosse..."
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "Ma bourse ! ... Le petit morveux."
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "Le thief de la mère Margot, peut-être bien... Raison de plus pour aller la voir, à sa ferme du nord-est."
+        }
+      ],
+      "metadata": {}
+    },
+    "pepin_rappel": {
+      "lines": [
+        {
+          "speaker": "Pépin",
+          "text": "Chevalier des cheminées ! Chevalier des cheminées ! Attrape-moi si tu peux !"
+        }
+      ],
+      "metadata": {
+        "required_flags": [
+          "talked_to_pepin"
+        ]
+      }
+    },
+    "pepin_rencontre": {
+      "lines": [
+        {
+          "speaker": "Pépin",
+          "text": "Hahaha ! T'as vu ta cape ? On dirait le vieux rideau de la mère Margot !"
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "C'est la cape de l'Order of Ashes, morveux."
+        },
+        {
+          "speaker": "Pépin",
+          "text": "L'Ordre des quoi ? Des cendres ? Comme dans la cheminée ?"
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "... Comme dans la légende. Laisse tomber."
+        },
+        {
+          "speaker": "Pépin",
+          "text": "Wouah, t'es un vrai chevalier ? T'as déjà tué un dragon ? Un troll ? Une poule ?"
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "Des dizaines. Enfin... pas de poules."
+        },
+        {
+          "speaker": "Pépin",
+          "text": "Pfff. T'as même pas une égratignure. Moi j'dis que t'as jamais rien tué du tout."
+        },
+        {
+          "speaker": "Pépin",
+          "text": "Allez, salut, le chevalier des cheminées ! Et fais gaffe à ta bourse, y a des thiefs dans le coin, hihi !"
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "... Pourquoi j'ai l'impression qu'il parlait de lui ?"
+        }
+      ],
+      "metadata": {
+        "forbidden_flags": [
+          "talked_to_pepin"
+        ],
+        "flags_on_finish": [
+          "talked_to_pepin"
+        ]
+      }
+    }
+  },
+  "ruines": {
+    "porte_decouverte": {
+      "lines": [
+        {
+          "speaker": "Zylrak",
+          "text": "Les traces de sang... Elles s'arrêtent juste devant cette porte."
+        },
+        {
+          "speaker": "Ysolde",
+          "text": "Le marchand est entré là-dedans. Ou on l'y a traîné."
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "Il y a quelque chose dans l'entrée. Comme un voile de lumière."
+        },
+        {
+          "speaker": "Ysolde",
+          "text": "N'y touche pas ! C'est un sceau. Les Yrenn fermaient leurs temples par magie."
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "Regarde les dalles, à nos pieds : quatre encoches, et des symboles gravés tout autour."
+        },
+        {
+          "speaker": "Ysolde",
+          "text": "Il manque les pierres qui vont dedans. J'ai vu des éclats gravés briller dans les ruines, en montant."
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "Alors on les ramasse. Et ensuite, on trouve dans quel ordre les poser."
+        }
+      ],
+      "metadata": {}
+    },
+    "porte_decouverte_indice": {
+      "lines": [
+        {
+          "speaker": "Zylrak",
+          "text": "Le vieux mage de l'auberge, Théobald... Il parlait d'une lune, d'un loup, d'une épée et d'une flamme."
+        },
+        {
+          "speaker": "Ysolde",
+          "text": "Alors souviens-t'en bien, l'Ashwarden."
+        }
+      ],
+      "metadata": {}
+    },
+    "porte_decouverte_sans_indice": {
+      "lines": [
+        {
+          "speaker": "Ysolde",
+          "text": "Quelqu'un au village saurait peut-être lire l'écriture des Yrenn. Un érudit, un vieux fou..."
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "Un vieux fou érudit ? Je crois que j'en ai croisé un à l'auberge."
+        }
+      ],
+      "metadata": {}
+    },
+    "porte_mauvais_ordre": {
+      "lines": [
+        {
+          "speaker": "Zylrak",
+          "text": "Hé ! Les pierres ressortent toutes seules de leurs encoches."
+        },
+        {
+          "speaker": "Ysolde",
+          "text": "Ce n'est pas le bon ordre. Il doit y avoir une logique."
+        }
+      ],
+      "metadata": {}
+    },
+    "porte_mauvais_ordre_indice": {
+      "lines": [
+        {
+          "speaker": "Zylrak",
+          "text": "« Chez the Yrenn, l'ordre compte toujours »... Dans quel ordre Théobald les avait-il citées, déjà ?"
+        }
+      ],
+      "metadata": {}
+    },
+    "porte_mauvais_ordre_sans_indice": {
+      "lines": [
+        {
+          "speaker": "Ysolde",
+          "text": "Le vieil érudit de l'auberge, il saurait peut-être. Ça vaudrait le coup de lui demander."
+        }
+      ],
+      "metadata": {}
+    },
+    "porte_ouverture": {
+      "lines": [
+        {
+          "speaker": "Ysolde",
+          "text": "Le sceau... Il se dissipe !"
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "Lune, loup, épée, flamme. C'était donc ça."
+        },
+        {
+          "speaker": "Ysolde",
+          "text": "Le sang continue à l'intérieur. Le marchand est quelque part là-dedans."
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "Alors on va le chercher."
+        }
+      ],
+      "metadata": {}
+    },
+    "ysolde_rencontre_accusation": {
+      "lines": [
+        {
+          "speaker": "Ysolde",
+          "text": "Hé, toi, là-bas ! Pas un pas de plus !"
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "Hein ? Moi ?"
+        },
+        {
+          "speaker": "Ysolde",
+          "text": "Oui, toi. C'est toi qui as attaqué le chariot, sur la route de l'est ? Tu vas me le payer !"
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "Quoi ?! Mais je suis justement là pour retrouver le marchand !"
+        },
+        {
+          "speaker": "Ysolde",
+          "text": "C'est ce que dirait n'importe quel pilleur. Ne bouge pas. Je descends."
+        }
+      ],
+      "metadata": {}
+    },
+    "ysolde_rencontre_equipe": {
+      "lines": [
+        {
+          "speaker": "Zylrak",
+          "text": "Zylrak, Ashwarden of the Order of Ashes. C'est Oswin, l'aubergiste du village, qui m'envoie."
+        },
+        {
+          "speaker": "Ysolde",
+          "text": "Un Ashwarden ? Ici ?"
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "En chair, en os et en cape. Et je n'ai jamais eu de griffes, si c'est ce qui t'inquiète."
+        },
+        {
+          "speaker": "Ysolde",
+          "text": "... Les traces autour du chariot. Trois griffes, et des sillons, comme si on avait traîné quelqu'un."
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "Des goules. Elles rôdent autour du village depuis des semaines. Le sang mène jusqu'au temple, là-haut."
+        },
+        {
+          "speaker": "Ysolde",
+          "text": "Alors on suit la même piste. Pardon pour la flèche. Je m'appelle Ysolde."
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "Et toi, pourquoi tu les traques ?"
+        },
+        {
+          "speaker": "Ysolde",
+          "text": "Des brigands ont tué ma famille, il y a des années. Ce soir-là, je suis arrivée trop tard."
+        },
+        {
+          "speaker": "Ysolde",
+          "text": "Depuis, je me suis juré de ne plus jamais laisser quelqu'un disparaître sous mes yeux."
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "..."
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "Seul, je risque d'y laisser des plumes, là-haut. Et toi aussi."
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "Alors... on fait équipe ?"
+        },
+        {
+          "speaker": "Ysolde",
+          "text": "D'accord, l'Ashwarden. Mais tu marches devant, et tu ne te mets pas dans ma ligne de tir."
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "Marché conclu."
+        }
+      ],
+      "metadata": {}
+    }
+  },
+  "temple": {
+    "arrivee": {
+      "lines": [
+        {
+          "speaker": "Zylrak",
+          "text": "Welcome, Ashwarden. The seal weakens. The temple will not hold much longer."
+        },
+        {
+          "speaker": "Ysolde",
+          "text": "What do you mean?"
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "The Beast's fragments grow stronger with each passing day. Soon, only the flame can reseal it."
+        },
+        {
+          "speaker": "Ysolde",
+          "text": "Regarde les murs, l'Ashwarden. Les Yrenn y ont gravé des fresques."
+        }
+      ],
+      "metadata": {}
+    },
+    "cercle": {
+      "lines": [
+        {
+          "speaker": "Zylrak",
+          "text": "Un cercle tracé à la cendre... Et du sang au milieu. Celui du marchand, sûrement."
+        },
+        {
+          "speaker": "Ysolde",
+          "text": "Zylrak... Ce symbole. C'est le même que sur ta cape."
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "La flamme de l'Ordre. Mais renversée."
+        },
+        {
+          "speaker": "Ysolde",
+          "text": "D'autres Ashwardens sont passés par ici ?"
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "Aucun Ashwarden ne ferait ça. Ce cercle ne sert pas à chasser quelque chose. Il sert à l'appeler."
+        }
+      ],
+      "metadata": {}
+    },
+    "cercle_inconnu": {
+      "lines": [
+        {
+          "speaker": "Zylrak",
+          "text": "« Les cendres se souviennent toujours du feu »... The Stranger de l'auberge. Il savait quelque chose."
+        }
+      ],
+      "metadata": {}
+    },
+    "fragment_capture": {
+      "lines": [
+        {
+          "speaker": "Zylrak",
+          "text": "Un morceau de l'âme de the Beast. Le gardien yrenn n'était plus qu'une coquille : le fragment l'avait dévoré."
+        },
+        {
+          "speaker": "Ysolde",
+          "text": "Et maintenant ? Le sceau est brisé, on ne peut pas le remettre en place."
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "Les Ashwardens savaient enfermer ce genre de chose dans la cendre. C'est pour ça que l'Ordre existe. Enfin... existait."
+        },
+        {
+          "speaker": "Ysolde",
+          "text": "Le marchand... Allons le voir."
+        }
+      ],
+      "metadata": {}
+    },
+    "fresque_epee": {
+      "lines": [
+        {
+          "speaker": "Ysolde",
+          "text": "Quatre temples, quatre morceaux d'âme... Et on est dans l'un d'eux."
+        }
+      ],
+      "metadata": {}
+    },
+    "fresque_flamme": {
+      "lines": [
+        {
+          "speaker": "Zylrak",
+          "text": "« Tant que brûle la flamme, the Beast dort. »"
+        },
+        {
+          "speaker": "Ysolde",
+          "text": "Ils ont donné leurs âmes pour tenir les sceaux. Pas étonnant que cet endroit soit glacé."
+        }
+      ],
+      "metadata": {}
+    },
+    "fresque_loup": {
+      "lines": [
+        {
+          "speaker": "Zylrak",
+          "text": "Ni homme ni loup... C'est elle, the Beast des vieilles histoires."
+        }
+      ],
+      "metadata": {}
+    },
+    "fresque_lune": {
+      "lines": [
+        {
+          "speaker": "Ysolde",
+          "text": "Une lune noire... Comme celle qui se lève en ce moment au-dessus de la forêt."
+        }
+      ],
+      "metadata": {}
+    },
+    "gardien_eveil": {
+      "lines": [
+        {
+          "speaker": "Ysolde",
+          "text": "Elle est vivante ?!"
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "Non. Quelque chose l'habite. Ce n'est plus un gardien... C'est the Beast qui regarde par ses yeux."
+        },
+        {
+          "speaker": "Gardien corrompu",
+          "text": "... Le sang a brisé le sceau. Je retourne à elle."
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "Pas aujourd'hui."
+        }
+      ],
+      "metadata": {}
+    },
+    "gardien_vaincu": {
+      "lines": [
+        {
+          "speaker": "Ysolde",
+          "text": "Zylrak, cette chose... Elle va s'enfuir !"
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "Pas si je la prends d'abord."
+        }
+      ],
+      "metadata": {}
+    },
+    "inscription_gardien": {
+      "lines": [
+        {
+          "speaker": "Zylrak",
+          "text": "Veiller sur l'éclat... Les gardiens n'étaient pas là pour nous arrêter. Ils retenaient the Beast."
+        }
+      ],
+      "metadata": {}
+    },
+    "marchand_corps": {
+      "lines": [
+        {
+          "speaker": "Zylrak",
+          "text": "Ils l'ont saigné pour briser le sceau. Le cercle de cendres, dans le vestibule... C'était pour ça."
+        },
+        {
+          "speaker": "Ysolde",
+          "text": "Ce ne sont pas des goules qui font des nœuds pareils."
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "Oswin attendait ses vivres. Il faudra lui dire."
+        }
+      ],
+      "metadata": {}
+    },
+    "marchand_corps_apres": {
+      "lines": [
+        {
+          "speaker": "Zylrak",
+          "text": "Repose en paix. On dira à Oswin ce qui t'est arrivé."
+        }
+      ],
+      "metadata": {}
+    },
+    "parchemin": {
+      "lines": [
+        {
+          "speaker": "Ysolde",
+          "text": "Tu sais lire ça ?"
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "Un peu. L'Ordre nous apprend les vieux signes... « Quatre éclats, quatre temples. Quand la lune noire reviendra, les sceaux céderont l'un après l'autre. »"
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "« Que les porteurs de cendre rassemblent les éclats, et qu'ils les rendent ensemble à la flamme : alors the Beast dormira mille ans encore. »"
+        },
+        {
+          "speaker": "Ysolde",
+          "text": "Les porteurs de cendre... Les Ashwardens. Et regarde, une carte : un loup, sous l'eau. On dirait le lac, au sud de la forêt."
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "Le temple du Loup. Ceux qui ont tué le marchand y penseront aussi. Rentrons d'abord : Oswin doit savoir."
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "Le marchand est retrouvé, et ton affaire avec les goules est réglée... Tu vas reprendre ta route ?"
+        },
+        {
+          "speaker": "Ysolde",
+          "text": "Réglée ? Ces goules ne sortent pas de terre par hasard. Tant qu'un éclat de the Beast remue quelque part, il en sortira d'autres."
+        },
+        {
+          "speaker": "Ysolde",
+          "text": "Et je me suis juré de ne plus laisser personne disparaître sous mes yeux. Si les gens d'Eclatvin se mettent à disparaître eux aussi..."
+        },
+        {
+          "speaker": "Ysolde",
+          "text": "Je reste avec toi. Jusqu'au temple du Loup, au moins. Il faut bien quelqu'un pour surveiller ta ligne de tir."
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "J'allais te le proposer."
+        },
+        {
+          "speaker": "Ysolde",
+          "text": "Menteur. Allez, en route, l'Ashwarden."
+        }
+      ],
+      "metadata": {}
+    },
+    "salle_gardien": {
+      "lines": [
+        {
+          "speaker": "Ysolde",
+          "text": "Regarde le sol... Le même cercle que sur la porte, en grand."
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "Et au fond, une armure, debout devant un autel. Et là, par terre... quelqu'un."
+        },
+        {
+          "speaker": "Ysolde",
+          "text": "Le marchand. L'armure ne bouge pas, mais je n'aime pas ça."
+        }
+      ],
+      "metadata": {}
+    }
+  },
+  "theobald": {
+    "theobald_rappel": {
+      "lines": [
+        {
+          "speaker": "Théobald",
+          "text": "Lune, loup, épée, flamme... Chez the Yrenn, l'ordre compte toujours. Souviens-t'en."
+        }
+      ],
+      "metadata": {
+        "required_flags": [
+          "talked_to_theobald"
+        ]
+      }
+    },
+    "theobald_rencontre": {
+      "lines": [
+        {
+          "speaker": "Théobald",
+          "text": "Tiens donc. Un porteur d'épée. Laisse-moi deviner : tu viens me demander une potion pour avoir l'air plus intelligent ?"
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "Je viens rien te demander du tout, le vieux."
+        },
+        {
+          "speaker": "Théobald",
+          "text": "Theobald Moonbright. Érudit, mage, et accessoirement l'esprit le plus cultivé à cent lieues à la ronde."
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "Lunebrise ? Sérieusement ? Ta mère t'aimait pas, ou..."
+        },
+        {
+          "speaker": "Théobald",
+          "text": "Dit l'homme qui se fait appeler « gardien des cendres ». Charmant programme."
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "... Touché."
+        },
+        {
+          "speaker": "Théobald",
+          "text": "Mais dis-moi, Ashwarden... Si tu vas vers l'est, tu croiseras peut-être les ruines des Yrenn."
+        },
+        {
+          "speaker": "Théobald",
+          "text": "Un peuple fascinant. Leur écriture n'a jamais été entièrement déchiffrée. La lune, le loup, l'épée, la flamme..."
+        },
+        {
+          "speaker": "Théobald",
+          "text": "Ils scellaient ce qu'ils ne pouvaient pas détruire. Si tu trouves une porte couverte d'inscriptions, ne force rien. Lis."
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "Et si j'arrive pas à lire ?"
+        },
+        {
+          "speaker": "Théobald",
+          "text": "Alors reviens me voir. Avec les fragments que tu trouveras, et un peu d'humilité. Surtout l'humilité."
+        }
+      ],
+      "metadata": {
+        "forbidden_flags": [
+          "talked_to_theobald"
+        ],
+        "flags_on_finish": [
+          "talked_to_theobald"
+        ]
+      }
+    }
+  },
+  "torvald": {
+    "torvald_rappel": {
+      "lines": [
+        {
+          "speaker": "Torvald",
+          "text": "Encore là ? Les ruines sont à l'est, et ma bière est toujours à deux coins."
+        }
+      ],
+      "metadata": {
+        "required_flags": [
+          "talked_to_torvald"
+        ]
+      }
+    },
+    "torvald_rencontre": {
+      "lines": [
+        {
+          "speaker": "Zylrak",
+          "text": "Patron ! Ta meilleure bière pour l'Ashwarden qui va sauver ce village."
+        },
+        {
+          "speaker": "Torvald",
+          "text": "La meilleure, c'est la même que les autres. Deux coins."
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "Pas de tournée offerte pour le héros du jour ?"
+        },
+        {
+          "speaker": "Torvald",
+          "text": "Les héros paient d'avance. C'est les seuls clients qui reviennent pas toujours."
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "... Charmant."
+        },
+        {
+          "speaker": "Torvald",
+          "text": "Alors comme ça, Oswin t'a refilé l'histoire du marchand."
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "Tu sais quelque chose ?"
+        },
+        {
+          "speaker": "Torvald",
+          "text": "Ce que tout le monde chuchote ici. Ceux qui ont pris la route de l'est ces derniers jours ont entendu des cris du côté des vieilles ruines."
+        },
+        {
+          "speaker": "Torvald",
+          "text": "Moi, je dis rien. Mais si j'étais toi, je regarderais par là."
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "Les ruines, hein... Merci, Torvald."
+        },
+        {
+          "speaker": "Torvald",
+          "text": "Deux coins."
+        }
+      ],
+      "metadata": {
+        "forbidden_flags": [
+          "talked_to_torvald"
+        ],
+        "flags_on_finish": [
+          "talked_to_torvald"
+        ]
+      }
+    }
+  },
+  "voleur": {
+    "apres_goules": {
+      "lines": [
+        {
+          "speaker": "Pépin",
+          "text": "T'as vu ?! T'as vu Stone ? Il t'a défendu !"
+        },
+        {
+          "speaker": "Pépin",
+          "text": "... Tiens. Ta bourse. J'ai rien dépensé, promis. J'voulais juste lui acheter des os."
+        },
+        {
+          "speaker": "Pépin",
+          "text": "Dis... Tu veux bien le prendre avec toi, Stone ? Moi j'peux pas le garder, la mère Margot va me tuer."
+        }
+      ],
+      "metadata": {}
+    },
+    "cachette": {
+      "lines": [
+        {
+          "speaker": "Pépin",
+          "text": "Va-t'en ! C'est ma cachette !"
+        },
+        {
+          "speaker": "Pépin",
+          "text": "Stone, non ! ... Il mord pas. Enfin, presque pas."
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "Doucement, mon grand... Tiens."
+        },
+        {
+          "speaker": "Pépin",
+          "text": "Il t'aime bien ! Il aime personne, d'habitude."
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "Bon. Ma bourse, Pépin. Et le pain de Margot, la paille, la couverture, le coussin..."
+        },
+        {
+          "speaker": "Pépin",
+          "text": "Il avait faim ! Et froid ! Personne voulait de lui, alors..."
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "Des goules. Pépin, derrière moi !"
+        }
+      ],
+      "metadata": {}
+    },
+    "choix_garder": {
+      "lines": [
+        {
+          "speaker": "Zylrak",
+          "text": "D'accord. Il viendra avec moi."
+        },
+        {
+          "speaker": "Pépin",
+          "text": "Prends soin de lui, hein. Il adore renifler partout : il trouve plein de trucs, des fois. Des os, des cailloux, des coins..."
+        },
+        {
+          "speaker": "Pépin",
+          "text": "T'es un vrai chevalier, en fait. Même avec ta cape de rideau."
+        }
+      ],
+      "metadata": {}
+    },
+    "choix_laisser": {
+      "lines": [
+        {
+          "speaker": "Zylrak",
+          "text": "Il est à toi, Pépin. C'est toi qui l'as nourri. On va s'arranger avec Margot."
+        },
+        {
+          "speaker": "Pépin",
+          "text": "C'est vrai ?! ... Tiens, prends mon trésor, alors. C'est ce que j'ai de plus précieux."
+        },
+        {
+          "speaker": "Pépin",
+          "text": "T'es un vrai chevalier, en fait. Même avec ta cape de rideau."
+        }
+      ],
+      "metadata": {}
+    },
+    "deduction": {
+      "lines": [
+        {
+          "speaker": "Zylrak",
+          "text": "Du pain, de la viande, de la paille, une couverture, un coussin... et des poils de chien."
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "Rien de précieux : tout ce qu'il faut pour nourrir une bête et lui faire un lit au chaud."
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "Un enfant qui file vers la lisière à l'aube, du pain sous le bras... Pépin cache un chien dans la forêt."
+        },
+        {
+          "speaker": "Zylrak",
+          "text": "Les herbes hautes de la lisière, au sud du carrefour. Allons voir ça."
+        }
+      ],
+      "metadata": {}
+    }
+  }
+}

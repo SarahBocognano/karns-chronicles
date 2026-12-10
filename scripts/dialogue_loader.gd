@@ -1,5 +1,5 @@
-## Gestionnaire pour charger les dialogues depuis JSON
-## Permet la traduction facile des dialogues (français/anglais)
+## Gestionnaire pour charger les dialogues depuis JSON avec support multi-langue
+## Auto-détecte la langue du navigateur et charge les dialogues appropriés
 
 extends Node
 
@@ -7,14 +7,26 @@ class_name DialogueLoader
 
 static var _dialogues_cache: Dictionary = {}
 static var _loaded: bool = false
+static var _current_language: String = ""
 
 static func _ensure_loaded() -> void:
-	if not _loaded:
+	if not _loaded or _current_language != _get_language():
 		_load_from_json()
 		_loaded = true
 
+static func _get_language() -> String:
+	# Utiliser Locales si disponible, sinon détecter depuis OS
+	if Locales:
+		return Locales.get_locale()
+
+	var system_locale := OS.get_locale()
+	return "fr" if system_locale.begins_with("fr") else "en"
+
 static func _load_from_json() -> void:
-	var json_path := "res://resources/dialogues.json"
+	var lang := _get_language()
+	var filename := "dialogues_%s.json" % lang
+	var json_path := "res://resources/%s" % filename
+
 	var file := FileAccess.open(json_path, FileAccess.READ)
 
 	if file:
@@ -22,7 +34,8 @@ static func _load_from_json() -> void:
 		var error = json.parse(file.get_as_text())
 		if error == OK:
 			_dialogues_cache = json.data
-			print("✅ Dialogues chargés depuis JSON: %d personnages" % _dialogues_cache.size())
+			_current_language = lang
+			print("✅ Dialogues chargés [%s]: %d personnages depuis %s" % [lang.to_upper(), _dialogues_cache.size(), filename])
 		else:
 			push_error("❌ Erreur parsing JSON: %s" % json_path)
 	else:
@@ -65,9 +78,12 @@ static func create_conversation(char_name: String, dialogue_name: String) -> Dia
 
 	return conversation
 
-## Change la langue des dialogues (sera utilisé en Session 2)
+## Change la langue des dialogues
 static func set_language(lang: String) -> void:
-	# Pour Session 2: charger depuis dialogues_fr.json ou dialogues_en.json
-	print("🌐 Langue définie à: %s" % lang)
-	_loaded = false
-	_ensure_loaded()
+	if lang in ["fr", "en"]:
+		_current_language = lang
+		_loaded = false
+		_ensure_loaded()
+		print("🌐 Langue des dialogues changée à: %s" % lang)
+	else:
+		push_error("❌ Langue non supportée: %s" % lang)
