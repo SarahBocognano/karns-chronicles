@@ -2,24 +2,24 @@ class_name BattleCatalog
 
 ## niveau : niveau de Zylrak à partir duquel il connaît le Signe.
 const SIGNES: Array[Dictionary] = [
-	{"id": "feu", "nom": "Feu", "cout": 4, "type": "degats", "puissance": 1.8, "niveau": 1},
-	{"id": "rempart", "nom": "Rempart de cendres", "cout": 3, "type": "protection", "tours": 3, "niveau": 1},
-	{"id": "phoenix", "nom": "Phoenix", "cout": 5, "type": "soin", "soin": 0.4, "niveau": 2},
+	{"id": "feu", "nom": "Feu", "cout": 4, "type": "degats", "puissance": 1.8, "niveau": 1, "desc": "Flammes qui brûlent un ennemi. Dégâts moyens."},
+	{"id": "rempart", "nom": "Rempart de cendres", "cout": 3, "type": "protection", "tours": 3, "niveau": 1, "desc": "Réduit les dégâts reçus de 50% pendant 3 tours."},
+	{"id": "phoenix", "nom": "Phoenix", "cout": 5, "type": "soin", "soin": 0.4, "niveau": 2, "desc": "Restaure une part importante des PV. Soigne aussi le venin."},
 ]
 
 ## Talents d'Ysolde (coût en mana). type : "percant" (ignore la défense), "pluie" (tous les ennemis),
 ## "pillage" (elle dérobe un objet à un monstre ; gratuit).
 const TALENTS: Array[Dictionary] = [
-	{"id": "percante", "nom": "Flèche perçante", "cout": 3, "type": "percant", "puissance": 1.5},
-	{"id": "pluie", "nom": "Pluie de flèches", "cout": 5, "type": "pluie", "puissance": 0.8},
-	{"id": "pillage", "nom": "Pillage", "cout": 0, "type": "pillage"},
+	{"id": "percante", "nom": "Flèche perçante", "cout": 3, "type": "percant", "puissance": 1.5, "desc": "Flèche qui ignore l'armure. Affecte un ennemi."},
+	{"id": "pluie", "nom": "Pluie de flèches", "cout": 5, "type": "pluie", "puissance": 0.8, "desc": "Volée de flèches. Affecte tous les ennemis."},
+	{"id": "pillage", "nom": "Pillage", "cout": 0, "type": "pillage", "desc": "Dérobe une potion ou une fiole de mana à un ennemi. Gratuit."},
 ]
 
 ## soin : PV rendus ; mana : mana rendu ; antidote : soigne le venin (en combat).
 const OBJETS: Dictionary = {
-	"potion": {"nom": "Potion", "soin": 15},
-	"fiole": {"nom": "Fiole de mana", "mana": 8},
-	"antidote": {"nom": "Antidote", "antidote": true},
+	"potion": {"nom": "Potion", "soin": 15, "desc": "Restaure 15 PV à un allié."},
+	"fiole": {"nom": "Fiole de mana", "mana": 8, "desc": "Restaure 8 PM à un allié."},
+	"antidote": {"nom": "Antidote", "antidote": true, "desc": "Soigne le venin d'un allié."},
 }
 
 ## Équipement : type ("arme", "armure", "accessoire"), qui peut le porter ("zylrak", "ysolde" ou

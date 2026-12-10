@@ -368,11 +368,22 @@ func _hero_card(h: String, pos: Vector2) -> void:
 		grid.add_child(_ink("(+%d)" % bonus if bonus > 0 else "", 22, UiKit.INK_GOLD))
 	_place(card, grid, Vector2(48, 310))
 	var skills := VBoxContainer.new()
-	skills.add_theme_constant_override("separation", 6)
+	skills.add_theme_constant_override("separation", 10)
 	skills.add_child(_ink("Signes" if h == "zylrak" else "Talents", 28, UiKit.INK_GOLD))
+	# Attaque simple
+	var attaque_box := VBoxContainer.new()
+	attaque_box.add_theme_constant_override("separation", 2)
+	attaque_box.add_child(_ink("Attaque", 24))
+	attaque_box.add_child(_ink("Coup simple, un ennemi" if h == "zylrak" else "Un coup d'arc, un ennemi", 18, UiKit.INK_SOFT))
+	skills.add_child(attaque_box)
+	# Autres compétences
 	var list: Array = PlayerData.known_signs() if h == "zylrak" else BattleCatalog.TALENTS
 	for t in list:
-		skills.add_child(_ink("%s   %d PM" % [t.nom, t.cout] if t.cout > 0 else t.nom, 24))
+		var skill_box := VBoxContainer.new()
+		skill_box.add_theme_constant_override("separation", 2)
+		skill_box.add_child(_ink("%s   %d PM" % [t.nom, t.cout] if t.cout > 0 else t.nom, 24))
+		skill_box.add_child(_ink(t.desc, 18, UiKit.INK_SOFT))
+		skills.add_child(skill_box)
 	_place(card, skills, Vector2(400, 310))
 
 # --- Équipement ---

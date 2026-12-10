@@ -76,6 +76,8 @@ var _message_label: Label
 
 var _menu_entries: Array[String] = []
 var _menu_enabled: Array[bool] = []
+var _menu_descriptions: Array[String] = []
+var _menu_desc_label: Label
 var menu_index := 0
 var _menu_cancelable := false
 var _target_index := 0
@@ -260,11 +262,12 @@ func _venom_tick(m: Dictionary) -> void:
 func _choose_action() -> Dictionary:
 	while true:
 		var main := ["Attaque", "Signes", "Objets", "Fuite"]
+		var main_desc := ["Un coup simple, un ennemi", "Utiliser un Signe magique", "Utiliser un objet", "Fuir le combat"]
 		var has_items := false
 		for id in BattleCatalog.OBJETS:
 			if PlayerData.count_item(id) > 0:
 				has_items = true
-		var i := await _menu(main, [true, true, has_items, true], false)
+		var i := await _menu(main, [true, true, has_items, true], false, main_desc)
 		match i:
 			0:
 				var t := await _choose_target()
@@ -272,12 +275,14 @@ func _choose_action() -> Dictionary:
 					return {"type": "attaque", "target": t}
 			1:
 				var entries: Array[String] = []
+				var entries_desc: Array[String] = []
 				var enabled: Array[bool] = []
 				var known := PlayerData.known_signs()
 				for s in known:
 					entries.append("%s  %d" % [s.nom, s.cout])
+					entries_desc.append(s.desc)
 					enabled.append(PlayerData.current_energy >= s.cout)
-				var k := await _menu(entries, enabled, true)
+				var k := await _menu(entries, enabled, true, entries_desc)
 				if k < 0:
 					continue
 				var signe: Dictionary = known[k]
@@ -295,14 +300,16 @@ func _choose_action() -> Dictionary:
 			2:
 				var ids: Array[String] = []
 				var entries2: Array[String] = []
+				var entries2_desc: Array[String] = []
 				var enabled2: Array[bool] = []
 				for id in BattleCatalog.OBJETS:
 					var n := PlayerData.count_item(id)
 					if n > 0:
 						ids.append(id)
 						entries2.append("%s  ×%d" % [BattleCatalog.OBJETS[id].nom, n])
+						entries2_desc.append(BattleCatalog.OBJETS[id].get("desc", ""))
 						enabled2.append(true)
-				var k2 := await _menu(entries2, enabled2, true)
+				var k2 := await _menu(entries2, enabled2, true, entries2_desc)
 				if k2 < 0:
 					continue
 				var ally := await _choose_ally(BattleCatalog.OBJETS[ids[k2]].has("mana"))
@@ -329,9 +336,10 @@ func _choose_ally(mana: bool) -> Dictionary:
 	var k := await _menu(names, enabled, true)
 	return {} if k < 0 else party[k]
 
-func _menu(entries: Array, enabled: Array, cancelable: bool) -> int:
+func _menu(entries: Array, enabled: Array, cancelable: bool, descriptions: Array = []) -> int:
 	_menu_entries.assign(entries)
 	_menu_enabled.assign(enabled)
+	_menu_descriptions.assign(descriptions)
 	_menu_cancelable = cancelable
 	for c in _menu_box.get_children():
 		c.queue_free()
@@ -342,6 +350,7 @@ func _menu(entries: Array, enabled: Array, cancelable: bool) -> int:
 	_menu_panel.visible = true
 	await get_tree().process_frame  # laisse les libellés se placer avant d'y poser le curseur
 	_place_menu_cursor()
+	_update_menu_description()
 	# Le menu n'écoute les touches qu'à partir d'ici (sinon une touche pressée trop tôt serait perdue).
 	state = "menu"
 	return await _menu_done
@@ -349,6 +358,13 @@ func _menu(entries: Array, enabled: Array, cancelable: bool) -> int:
 func _hide_menu() -> void:
 	_menu_panel.visible = false
 	_menu_cursor.visible = false
+
+func _update_menu_description() -> void:
+	if menu_index >= 0 and menu_index < _menu_descriptions.size() and _menu_descriptions[menu_index] != "":
+		_menu_desc_label.text = _menu_descriptions[menu_index]
+		_menu_desc_label.visible = true
+	else:
+		_menu_desc_label.visible = false
 
 func _choose_target() -> Dictionary:
 	var alive := _alive_foes()
@@ -384,6 +400,7 @@ func _input(event: InputEvent) -> void:
 				if _menu_enabled[menu_index]:
 					break
 			_place_menu_cursor()
+			_update_menu_description()
 		elif accept and _menu_enabled[menu_index]:
 			Sons.play("valider")
 			_menu_done.emit(menu_index)
@@ -597,7 +614,9 @@ func _ysolde_choose() -> Dictionary:
 			if PlayerData.count_item(id) > 0:
 				has_items = true
 		# Même menu que Zylrak : Attaque (un tir à l'arc), Talents (dont le Pillage), Objets, Fuite.
-		var i := await _menu(["Attaque", "Talents", "Objets", "Fuite"], [true, true, has_items, true], false)
+		var main_ys := ["Attaque", "Talents", "Objets", "Fuite"]
+		var main_ys_desc := ["Un coup d'arc, un ennemi", "Utiliser un Talent", "Utiliser un objet", "Fuir le combat"]
+		var i := await _menu(main_ys, [true, true, has_items, true], false, main_ys_desc)
 		match i:
 			0:
 				var t := await _choose_target()
@@ -605,11 +624,13 @@ func _ysolde_choose() -> Dictionary:
 					return {"type": "tir", "target": t}
 			1:
 				var entries: Array[String] = []
+				var entries_desc: Array[String] = []
 				var enabled: Array[bool] = []
 				for tl in BattleCatalog.TALENTS:
 					entries.append("%s  %d" % [tl.nom, tl.cout] if tl.cout > 0 else tl.nom)
+					entries_desc.append(tl.desc)
 					enabled.append(PlayerData.ysolde_energy >= tl.cout)
-				var k := await _menu(entries, enabled, true)
+				var k := await _menu(entries, enabled, true, entries_desc)
 				if k < 0:
 					continue
 				var talent: Dictionary = BattleCatalog.TALENTS[k]
@@ -627,14 +648,16 @@ func _ysolde_choose() -> Dictionary:
 			2:
 				var ids: Array[String] = []
 				var entries2: Array[String] = []
+				var entries2_desc: Array[String] = []
 				var enabled2: Array[bool] = []
 				for id in BattleCatalog.OBJETS:
 					var n := PlayerData.count_item(id)
 					if n > 0:
 						ids.append(id)
 						entries2.append("%s  ×%d" % [BattleCatalog.OBJETS[id].nom, n])
+						entries2_desc.append(BattleCatalog.OBJETS[id].get("desc", ""))
 						enabled2.append(true)
-				var k2 := await _menu(entries2, enabled2, true)
+				var k2 := await _menu(entries2, enabled2, true, entries2_desc)
 				if k2 < 0:
 					continue
 				var ally := await _choose_ally(BattleCatalog.OBJETS[ids[k2]].has("mana"))
@@ -1108,8 +1131,15 @@ func _build_ui() -> void:
 	_foe_panel.add_child(_foe_names)
 
 	_menu_panel = _panel()
+	var menu_container := VBoxContainer.new()
 	_menu_box = VBoxContainer.new()
-	_menu_panel.add_child(_menu_box)
+	menu_container.add_child(_menu_box)
+	_menu_desc_label = _label("", int(_font_size() * 0.75), GREY)
+	_menu_desc_label.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+	_menu_desc_label.custom_minimum_size = Vector2(0, 40)
+	_menu_desc_label.visible = false
+	menu_container.add_child(_menu_desc_label)
+	_menu_panel.add_child(menu_container)
 	_menu_panel.visible = false
 	_menu_cursor = Sprite2D.new()
 	_menu_cursor.texture = _px(HAND, 2)
