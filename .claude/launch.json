@@ -1,0 +1,29 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "build-web",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "8060",
+        "--directory",
+        "build/web"
+      ],
+      "port": 8060
+    },
+    {
+      "name": "site",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "8061",
+        "--directory",
+        "build/site"
+      ],
+      "port": 8061
+    }
+  ]
+}

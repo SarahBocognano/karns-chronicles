@@ -16,6 +16,7 @@ const BUS := "Effets"
 ## nom -> [fichiers, volume en dB, écart de hauteur (± ; 0 : aucun)]
 const SOUNDS := {
 	# interface
+	
 	"curseur": [["curseur.wav"], -32.0, 0.0],
 	"valider": [["valider.wav"], -30.0, 0.0],
 	"retour": [["retour.wav"], -14.0, 0.0],
