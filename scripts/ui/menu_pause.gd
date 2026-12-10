@@ -14,7 +14,16 @@ const PORTRAITS := {
 	"zylrak": preload("res://assets/portrait/zylrak_normal.tres"),
 	"ysolde": preload("res://assets/portrait/ysolde_neutre.tres"),
 }
-const TABS := ["Équipe", "Équipement", "Objets", "Précieux", "Journal", "Système"]
+
+func _get_tabs() -> Array:
+	return [
+		Locales.get_text("tab_team"),
+		Locales.get_text("tab_equipment"),
+		Locales.get_text("tab_items"),
+		Locales.get_text("tab_treasures"),
+		Locales.get_text("tab_journal"),
+		Locales.get_text("tab_system"),
+	]
 enum { EQUIPE, EQUIPEMENT, OBJETS, PRECIEUX, JOURNAL, SYSTEME }
 const FRAME_POS := Vector2(110, 150)
 const FRAME_SIZE := Vector2(1700, 830)
@@ -137,11 +146,12 @@ func _run() -> void:
 		_show_page(tab)
 		_footer_right.text = Tactile.hint("← →  onglets      Entrée  ouvrir      Échap  fermer")
 		var action: String = await _tab_signal
+		var tabs := _get_tabs()
 		match action:
 			"left":
-				tab = posmod(tab - 1, TABS.size())
+				tab = posmod(tab - 1, tabs.size())
 			"right":
-				tab = posmod(tab + 1, TABS.size())
+				tab = posmod(tab + 1, tabs.size())
 			"close":
 				close()
 			"enter":
@@ -154,13 +164,14 @@ func _draw_tabs() -> void:
 	for c in _tabs_box.get_children():
 		_tabs_box.remove_child(c)
 		c.queue_free()
-	for i in TABS.size():
+	var tabs := _get_tabs()
+	for i in tabs.size():
 		var on := i == tab
 		var t := Panel.new()
 		t.add_theme_stylebox_override("panel", UiKit.da_style(UiKit.DA_TAB_ACTIVE if on else UiKit.DA_TAB, 5))
 		t.texture_filter = CanvasItem.TEXTURE_FILTER_NEAREST
 		t.custom_minimum_size = Vector2(220, 58)
-		var l := UiKit.label(TABS[i], 26, UiKit.GOLD.lightened(0.25) if on else UiKit.GREY)
+		var l := UiKit.label(tabs[i], 26, UiKit.GOLD.lightened(0.25) if on else UiKit.GREY)
 		l.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 		l.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
 		l.size = t.custom_minimum_size
@@ -373,7 +384,7 @@ func _hero_card(h: String, pos: Vector2) -> void:
 	# Attaque simple
 	var attaque_box := VBoxContainer.new()
 	attaque_box.add_theme_constant_override("separation", 2)
-	attaque_box.add_child(_ink("Attaque", 24))
+	attaque_box.add_child(_ink(Locales.get_text("attack"), 24))
 	attaque_box.add_child(_ink("Coup simple, un ennemi" if h == "zylrak" else "Un coup d'arc, un ennemi", 18, UiKit.INK_SOFT))
 	skills.add_child(attaque_box)
 	# Autres compétences
@@ -518,7 +529,7 @@ func _item_entries() -> Array[Dictionary]:
 func _page_items(index: int) -> GrilleObjets:
 	_clear()
 	var entries := _item_entries()
-	_place(_view, UiKit.label("Sac", 30, UiKit.GOLD), Vector2(20, 0))
+	_place(_view, UiKit.label(Locales.get_text("tab_items"), 30, UiKit.GOLD), Vector2(20, 0))
 	var card := _parchment(Vector2(640, 0), Vector2(900, 640))
 	var grid := GrilleObjets.new()
 	grid.index = index
@@ -535,7 +546,7 @@ func _page_items(index: int) -> GrilleObjets:
 		_place(card, _big_icon(it.icon, 128), Vector2(50, 50))
 		var info: Dictionary = BattleCatalog.EQUIPEMENTS[it.id] if gear else BattleCatalog.OBJETS[it.id]
 		_place(card, _ink(info.nom, 38, UiKit.INK_GOLD), Vector2(210, 60))
-		var kind: String = ("Équipement · " + BattleCatalog.SLOT_NAMES[info.type]) if gear else ("Objet · %d en réserve" % it.count)
+		var kind: String = (Locales.get_text_formatted("equipment_slot", [BattleCatalog.SLOT_NAMES[info.type]])) if gear else (Locales.get_text_formatted("item_in_reserve", [it.count]))
 		_place(card, _ink(kind, 24, UiKit.INK_SOFT), Vector2(212, 116))
 		var d := _ink(_describe(it.id, gear), 26)
 		d.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
@@ -674,7 +685,7 @@ func _key_items() -> Array[Dictionary]:
 func _page_key_items(index: int) -> GrilleObjets:
 	_clear()
 	var entries := _key_items()
-	_place(_view, UiKit.label("Objets précieux", 30, UiKit.GOLD), Vector2(20, 0))
+	_place(_view, UiKit.label(Locales.get_text("tab_treasures"), 30, UiKit.GOLD), Vector2(20, 0))
 	var card := _parchment(Vector2(640, 0), Vector2(900, 640))
 	var grid := GrilleObjets.new()
 	grid.index = index
@@ -752,7 +763,7 @@ func _page_journal(index: int) -> void:
 	_clear()
 	_journal_scroll = null
 	var quests := _quests()
-	_place(_view, UiKit.label("Quêtes", 30, UiKit.GOLD), Vector2(20, 0))
+	_place(_view, UiKit.label(Locales.get_text("tab_journal"), 30, UiKit.GOLD), Vector2(20, 0))
 	var card := _parchment(Vector2(640, 0), Vector2(900, 640))
 	if quests.is_empty():
 		var none := _ink("Aucune quête pour l'instant. Oswin, à l'auberge, aurait peut-être du travail.", 26, UiKit.INK_SOFT)
@@ -876,7 +887,7 @@ const SYSTEM := ["Sauvegarder", "Charger", "Écran titre", "Reprendre"]
 
 func _page_system() -> void:
 	_clear()
-	_place(_view, UiKit.label("Système", 30, UiKit.GOLD), Vector2(20, 0))
+	_place(_view, UiKit.label(Locales.get_text("tab_system"), 30, UiKit.GOLD), Vector2(20, 0))
 	var card := _parchment(Vector2(640, 0), Vector2(900, 640))
 	_place(card, _ink("Partie en cours", 32, UiKit.INK_GOLD), Vector2(56, 40))
 	var info := _ink("%s\nTemps de jeu : %s\nNiveau %d" % [Sauvegarde.place_name(), Sauvegarde.format_time(PlayerData.play_time), PlayerData.level], 26)

@@ -21,6 +21,7 @@ general/default_playback_type.web=0
 
 [autoload]
 
+Locales="*res://scripts/locales.gd"
 PlayerData="*uid://ddab6qmwc70wa"
 SceneTransition="*uid://dg5gv3rd34j3i"
 Musique="*res://scripts/musique.gd"
@@ -36,9 +37,9 @@ Tactile="*res://scripts/tactile.gd"
 window/size/viewport_width=1920
 window/size/viewport_height=1080
 window/size/mode=3
-window/size/mode.web=0
 window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"
+window/size/mode.web=0
 window/stretch/aspect.web="keep"
 
 [input]
