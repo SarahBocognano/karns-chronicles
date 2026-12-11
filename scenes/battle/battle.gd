@@ -8,7 +8,14 @@ signal _message_closed
 const BASE := Vector2(480, 270)
 const ZYLRAK_SHEET := preload("res://assets/sprites/characters/zylrak_with_cape_spridesheet.png")
 const YSOLDE_SHEET := preload("res://assets/sprites/characters/arrow_pnj_girl.png")
-const FONT := preload("res://assets/fonts/DotGothic16-Regular.ttf")
+const FONT_PATH := "res://assets/fonts/DotGothic16-Regular.ttf"
+static var _FONT: FontFile = null
+
+static func get_font() -> FontFile:
+	if _FONT == null:
+		_FONT = ResourceLoader.load(FONT_PATH)
+	return _FONT
+
 ## Interface en pixel art (agrandie en nombre entier pour rester nette) :
 ## cadre et contour des barres de « Tiny RPG – Mana Soul GUI » (tiopalada, CC0),
 ## remplissages des barres de « Pixel UI Fantasy Free » (heyheythere, CC BY 4.0), main façon SNES.
@@ -1259,7 +1266,7 @@ func _panel() -> Panel:
 func _label(text: String, size: int, color: Color) -> Label:
 	var l := Label.new()
 	l.text = text
-	l.add_theme_font_override("font", FONT)
+	l.add_theme_font_override("font", get_font())
 	l.add_theme_font_size_override("font_size", size)
 	l.add_theme_color_override("font_color", color)
 	l.add_theme_color_override("font_outline_color", Color(0.02, 0.02, 0.03))

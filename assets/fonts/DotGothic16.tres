@@ -1,0 +1,6 @@
+[gd_resource type="FontFile" format=3 uid="uid://b4wvwvh5b3n4u"]
+
+[resource]
+fallback = []
+fallback_char_substitution = true
+font_path = "res://assets/fonts/DotGothic16-Regular.ttf"

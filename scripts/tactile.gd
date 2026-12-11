@@ -10,7 +10,14 @@ extends CanvasLayer
 ## Visible d'emblée sur téléphone et tablette ; sur ordinateur, seulement après un contact du doigt.
 ## Se cache dès qu'on joue au clavier. Sur téléphone en portrait, un message demande de tourner l'appareil.
 
-const FONT := preload("res://assets/fonts/DotGothic16-Regular.ttf")
+const FONT_PATH := "res://assets/fonts/DotGothic16-Regular.ttf"
+static var _FONT: FontFile = null
+
+static func get_font() -> FontFile:
+	if _FONT == null:
+		_FONT = ResourceLoader.load(FONT_PATH)
+	return _FONT
+
 const GOLD := Color(0.78, 0.63, 0.36)
 const TEXT := Color(0.93, 0.90, 0.84)
 const FILL := Color(0.04, 0.05, 0.10, 0.3)

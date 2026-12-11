@@ -3,7 +3,13 @@ class_name UiKit
 ## Briques d'interface communes aux menus (même style que les combats) : cadre Mana Soul à fond
 ## bleu nuit, textes en Cinzel avec contour, couleurs.
 
-const FONT := preload("res://assets/fonts/DotGothic16-Regular.ttf")
+const FONT_PATH := "res://assets/fonts/DotGothic16-Regular.ttf"
+static var FONT: FontFile = null
+
+static func get_font() -> FontFile:
+	if FONT == null:
+		FONT = ResourceLoader.load(FONT_PATH)
+	return FONT
 const FRAME := preload("res://assets/ui/mana_soul/cadre.png")
 const HAND := preload("res://assets/ui/main_curseur.png")
 const FRAME_MARGIN_X := 26   # largeur des volutes des coins (pixels de l'image d'origine)
@@ -156,7 +162,7 @@ static func px(tex: Texture2D, k: int) -> Texture2D:
 static func label(text: String, size: int = 30, color: Color = TEXT) -> Label:
 	var l := Label.new()
 	l.text = text
-	l.add_theme_font_override("font", FONT)
+	l.add_theme_font_override("font", get_font())
 	l.add_theme_font_size_override("font_size", size)
 	l.add_theme_color_override("font_color", color)
 	l.add_theme_color_override("font_outline_color", Color(0.02, 0.02, 0.03))
