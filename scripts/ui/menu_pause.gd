@@ -61,6 +61,7 @@ func _build() -> void:
 	var shade := ColorRect.new()
 	shade.color = Color(0, 0, 0, 0.55)
 	shade.set_anchors_preset(Control.PRESET_FULL_RECT)
+	shade.mouse_filter = Control.MOUSE_FILTER_IGNORE  # l'ombre de fond ne capture pas les clics
 	_root.add_child(shade)
 	_tabs_box = HBoxContainer.new()
 	_tabs_box.position = off + FRAME_POS + Vector2(70, -58)
