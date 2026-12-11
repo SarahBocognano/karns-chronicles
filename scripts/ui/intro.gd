@@ -1,11 +1,11 @@
 extends Node2D
 
-## Introduction d'une nouvelle partie (après « Nouvelle partie » sur l'écran titre), à la manière des vieux RPG 2D : un prologue qui
-## s'écrit lettre par lettre, sur les vraies cartes du jeu filmées en plans lents (bandes noires
-## de cinéma). Il raconte la Bête que les Yrenn ont scellée dans quatre temples il y a mille ans,
+## Introduction d'une nouvelle partie (après « Nouvelle partie » sur l'écran titre), à la manière des vieux RPG 2D : un prologue
+## qui s'affiche par blocs sur les vraies cartes du jeu filmées en plans lents (bandes noires de cinéma).
+## Il raconte la Bête que les Yrenn ont scellée dans quatre temples il y a mille ans,
 ## le retour de la lune noire et des créatures de l'Outre-Lune, le chariot, puis l'arrivée de
 ## Zylrak au village ; enfin les quatre symboles des Yrenn.
-## Entrée ou Échap : passer l'intro. Ensuite, la partie commence dans l'auberge.
+## Entrée ou Suppr : passer l'intro. Ensuite, la partie commence dans l'auberge.
 ##
 ## Les cartes sont chargées sans leur logique (musique, PNJ, rencontres, scènes, sorties) :
 ## seuls le décor, le vent, la brume et le sceau restent animés.
@@ -91,7 +91,7 @@ func _text_label(size: int, rect: Rect2) -> Label:
 	return l
 
 func _unhandled_input(event: InputEvent) -> void:
-	if event.is_action_pressed("interact") or event.is_action_pressed("ui_accept") or event.is_action_pressed("ui_cancel"):
+	if event.is_action_pressed("interact") or event.is_action_pressed("ui_accept") or event.is_action_pressed("close_menu"):
 		get_viewport().set_input_as_handled()
 		_leave(0.5)
 
@@ -175,12 +175,10 @@ func _say_center(text: String, seconds: float) -> void:
 func _type(l: Label, text: String, seconds: float, color: Color) -> void:
 	l.text = text
 	l.add_theme_color_override("font_color", color)
-	l.modulate.a = 1.0
-	l.visible_ratio = 0.0
-	var typing := minf(text.length() * 0.035, seconds * 0.6)
+	l.modulate.a = 0.0
 	var tw := create_tween()
-	tw.tween_property(l, "visible_ratio", 1.0, typing)
-	tw.tween_interval(maxf(0.2, seconds - typing - 0.5))
+	tw.tween_property(l, "modulate:a", 1.0, 0.3)
+	tw.tween_interval(maxf(0.2, seconds - 0.8))
 	tw.tween_property(l, "modulate:a", 0.0, 0.5)
 	await tw.finished
 

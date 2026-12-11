@@ -3,14 +3,14 @@ extends CanvasLayer
 ## Contrôles tactiles (téléphone, tablette) : une croix directionnelle à gauche, les boutons
 ## A (agir, valider), B (retour), Carte et Grimoire à droite.
 ##
-## Chaque bouton envoie au jeu la même touche que le clavier (flèches, Entrée, Échap, M) :
+## Chaque bouton envoie au jeu la même touche que le clavier (flèches, Entrée, Suppr, M, Espace) :
 ## le jeu ne fait aucune différence entre un doigt et une touche, et aucun script n'a besoin
 ## de connaître le tactile.
 ##
 ## Visible d'emblée sur téléphone et tablette ; sur ordinateur, seulement après un contact du doigt.
 ## Se cache dès qu'on joue au clavier. Sur téléphone en portrait, un message demande de tourner l'appareil.
 
-const FONT := preload("res://assets/fonts/Cinzel-VariableFont_wght.ttf")
+const FONT := preload("res://assets/fonts/DotGothic16-Regular.ttf")
 const GOLD := Color(0.78, 0.63, 0.36)
 const TEXT := Color(0.93, 0.90, 0.84)
 const FILL := Color(0.04, 0.05, 0.10, 0.3)
@@ -28,9 +28,9 @@ const DEAD_ZONE := 0.22
 var _buttons := {
 	"a": {"key": KEY_ENTER, "label": "A", "radius": BUTTON_RADIUS, "pos": Vector2.ZERO},
 	# B revient en arrière ou ferme un menu, mais n'ouvre pas le grimoire (scripts/ui/menu_pause.gd).
-	"b": {"key": KEY_ESCAPE, "label": "B", "radius": BUTTON_RADIUS, "pos": Vector2.ZERO, "retour_seul": true},
+	"b": {"key": KEY_DELETE, "label": "B", "radius": BUTTON_RADIUS, "pos": Vector2.ZERO, "retour_seul": true},
 	"carte": {"key": KEY_M, "label": "Carte", "radius": SMALL_RADIUS, "pos": Vector2.ZERO},
-	"grimoire": {"key": KEY_ESCAPE, "label": "Grimoire", "radius": SMALL_RADIUS, "pos": Vector2.ZERO},
+	"grimoire": {"key": KEY_SPACE, "label": "Grimoire", "radius": SMALL_RADIUS, "pos": Vector2.ZERO},
 }
 
 var _view: Control
@@ -39,6 +39,7 @@ var _pad_touch := -1            # doigt posé sur la croix (-1 : aucun)
 var _dirs: Array[int] = []      # flèches actuellement enfoncées par la croix
 var _held := {}                 # doigt -> bouton tenu ("a", "b", "carte")
 var _active := false
+var _grimoire_hint: Label       # indicateur "Espace : Grimoire" sur PC
 
 func _ready() -> void:
 	layer = 98   # au-dessus des menus (50) et de la mini-carte (40), sous les fondus (99, 100)
@@ -48,17 +49,23 @@ func _ready() -> void:
 	_view.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	_view.draw.connect(_draw_controls)
 	add_child(_view)
+	# Indicateur de grimoire sur PC
+	_grimoire_hint = UiKit.label("Espace : Grimoire", 24, TEXT)
+	_grimoire_hint.add_theme_color_override("font_color", GOLD)
+	_grimoire_hint.add_theme_color_override("font_outline_color", Color(0.02, 0.02, 0.03, 0.9))
+	_grimoire_hint.add_theme_constant_override("outline_size", 4)
+	add_child(_grimoire_hint)
 	get_viewport().size_changed.connect(_layout)
 	get_tree().root.window_input.connect(_on_window_input)
 	_layout()
 	visible = false
 	_set_active(_mobile())
 
-## Aide à l'écran adaptée aux contrôles : au tactile, « Entrée » devient A et « Échap » devient B.
+## Aide à l'écran adaptée aux contrôles : au tactile, « Entrée » devient A et « Suppr » devient B.
 func hint(text: String) -> String:
 	if not _active:
 		return text
-	return text.replace("Entrée", "A").replace("Échap", "B")
+	return text.replace("Entrée", "A").replace("Suppr", "B")
 
 func _set_active(on: bool) -> void:
 	if on == _active:
@@ -67,6 +74,13 @@ func _set_active(on: bool) -> void:
 	visible = on
 	if not on:
 		_release_all()
+	update_grimoire_hint()
+
+func update_grimoire_hint() -> void:
+	# Afficher l'indicateur du grimoire sur PC (non-tactile) quand le grimoire n'est pas ouvert
+	if _grimoire_hint:
+		var show := not _active and not MenuPause.is_open
+		_grimoire_hint.visible = show
 
 func _layout() -> void:
 	var size := _screen_size()
@@ -77,8 +91,12 @@ func _layout() -> void:
 	# Grimoire au-dessus, entre A et B, Carte au-dessus de A : les quatre boutons forment un arc.
 	_buttons["grimoire"]["pos"] = a + Vector2(-64.0, -72.0)
 	_buttons["carte"]["pos"] = a + Vector2(4.0, -130.0)
+	# Indicateur PC en bas à droite
+	if _grimoire_hint:
+		_grimoire_hint.position = Vector2(size.x - 320, size.y - 50)
 	if _view:
 		_view.queue_redraw()
+	update_grimoire_hint()
 
 func _screen_size() -> Vector2:
 	return get_viewport().get_visible_rect().size

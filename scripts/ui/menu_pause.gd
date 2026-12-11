@@ -1,11 +1,11 @@
 extends CanvasLayer
 
-## Le grimoire de l'Ashwarden (autoload « MenuPause »), ouvert avec Échap sur les cartes (hors combat,
+## Le grimoire de l'Ashwarden (autoload « MenuPause »), ouvert avec Espace sur les cartes (hors combat,
 ## dialogue ou scène automatique). Le jeu est en pause tant qu'il est ouvert.
-## Style : pack Dark Ages UI (cadre orné, parchemin, cases, onglets, barres), police Cinzel.
+## Style : pack Dark Ages UI (cadre orné, parchemin, cases, onglets, barres), police DotGothic16.
 ##
 ## Onglets : Équipe, Équipement, Objets, Précieux, Journal, Système.
-## ← → : changer d'onglet · Entrée ou ↓ : entrer dans l'onglet · Échap : revenir, puis fermer.
+## ← → : changer d'onglet · Entrée ou ↓ : entrer dans l'onglet · Suppr : revenir, puis fermer.
 
 signal _tab_signal(action: String)
 signal _back
@@ -93,11 +93,11 @@ func _unhandled_input(event: InputEvent) -> void:
 	if not is_open:
 		# Le bouton B des contrôles tactiles revient en arrière sans ouvrir le grimoire
 		# (le bouton Grimoire, lui, l'ouvre) : voir scripts/tactile.gd.
-		if event.is_action_pressed("ui_cancel") and not event.has_meta("retour_seul") and _can_open():
+		if event.is_action_pressed("open_grimoire") and not event.has_meta("retour_seul") and _can_open():
 			get_viewport().set_input_as_handled()
 			open()
 		return
-	if _waiting_back and (event.is_action_pressed("ui_cancel") or event.is_action_pressed("interact") or event.is_action_pressed("ui_accept")):
+	if _waiting_back and (event.is_action_pressed("close_menu") or event.is_action_pressed("interact") or event.is_action_pressed("ui_accept")):
 		get_viewport().set_input_as_handled()
 		_back.emit()
 		return
@@ -110,7 +110,7 @@ func _unhandled_input(event: InputEvent) -> void:
 		action = "right"
 	elif event.is_action_pressed("interact") or event.is_action_pressed("ui_accept") or event.is_action_pressed("move_down") or event.is_action_pressed("ui_down"):
 		action = "enter"
-	elif event.is_action_pressed("ui_cancel"):
+	elif event.is_action_pressed("close_menu"):
 		action = "close"
 	if action != "":
 		get_viewport().set_input_as_handled()
@@ -129,6 +129,7 @@ func open() -> void:
 	_build()
 	_root.visible = true
 	Sons.play("ouvrir")
+	Tactile.update_grimoire_hint()
 	_run()
 
 func close() -> void:
@@ -138,13 +139,14 @@ func close() -> void:
 	_focus = "tabs"
 	get_tree().paused = false
 	PlayerData.controls_locked = false
+	Tactile.update_grimoire_hint()
 
 func _run() -> void:
 	while is_open:
 		_focus = "tabs"
 		_draw_tabs()
 		_show_page(tab)
-		_footer_right.text = Tactile.hint("← →  onglets      Entrée  ouvrir      Échap  fermer")
+		_footer_right.text = Tactile.hint("← →  onglets      Entrée  ouvrir      Suppr  fermer")
 		var action: String = await _tab_signal
 		var tabs := _get_tabs()
 		match action:
@@ -156,7 +158,7 @@ func _run() -> void:
 				close()
 			"enter":
 				_focus = "page"
-				_footer_right.text = Tactile.hint("Flèches  choisir      Entrée  valider      Échap  revenir")
+				_footer_right.text = Tactile.hint("Flèches  choisir      Entrée  valider      Suppr  revenir")
 				if await _enter_page(tab):
 					return   # partie chargée, écran titre ou reprise
 
