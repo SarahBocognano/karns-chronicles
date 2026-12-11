@@ -3,7 +3,7 @@ class_name UiKit
 ## Briques d'interface communes aux menus (même style que les combats) : cadre Mana Soul à fond
 ## bleu nuit, textes en Cinzel avec contour, couleurs.
 
-const FONT := preload("res://assets/fonts/Cinzel-VariableFont_wght.ttf")
+const FONT := preload("res://assets/fonts/DotGothic16-Regular.ttf")
 const FRAME := preload("res://assets/ui/mana_soul/cadre.png")
 const HAND := preload("res://assets/ui/main_curseur.png")
 const FRAME_MARGIN_X := 26   # largeur des volutes des coins (pixels de l'image d'origine)
