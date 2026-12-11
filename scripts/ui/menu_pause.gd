@@ -92,6 +92,8 @@ func _build() -> void:
 # --- Ouverture / fermeture ---
 
 func _unhandled_input(event: InputEvent) -> void:
+	if event is InputEventMouseButton or event is InputEventMouseMotion:
+		print("MenuPause mouse event: ", event)
 	if not is_open:
 		# Le bouton B des contrôles tactiles revient en arrière sans ouvrir le grimoire
 		# (le bouton Grimoire, lui, l'ouvre) : voir scripts/tactile.gd.
