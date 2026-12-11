@@ -22,6 +22,12 @@ var items: Array[Dictionary] = []
 var _cursor: TextureRect
 var _mouse_enabled := true  # accepter les clics souris
 
+## ui_accept sans Espace : réservé au grimoire
+static func _is_accept(event: InputEvent) -> bool:
+	if not event.is_action_pressed("ui_accept"):
+		return false
+	return not (event is InputEventKey and (event as InputEventKey).physical_keycode == KEY_SPACE)
+
 func _init() -> void:
 	mouse_filter = Control.MOUSE_FILTER_STOP  # accepter les clics et hover
 
@@ -114,7 +120,7 @@ func _unhandled_input(event: InputEvent) -> void:
 		d = Vector2i(0, -1)
 	elif event.is_action_pressed("move_down") or event.is_action_pressed("ui_down"):
 		d = Vector2i(0, 1)
-	var accept := event.is_action_pressed("interact") or ListeMenu.is_accept(event)
+	var accept := event.is_action_pressed("interact") or _is_accept(event)
 	var cancel := event.is_action_pressed("close_menu") or event.is_action_pressed("ui_cancel")
 	if d == Vector2i.ZERO and not accept and not cancel:
 		return
