@@ -67,6 +67,7 @@ func _build() -> void:
 	_tabs_box.add_theme_constant_override("separation", 10)
 	_root.add_child(_tabs_box)
 	_frame = UiKit.da_panel(UiKit.DA_FRAME, 20, off + FRAME_POS, FRAME_SIZE)
+	_frame.mouse_filter = Control.MOUSE_FILTER_PASS  # accepter les clics et les passer aux enfants
 	_root.add_child(_frame)
 	_content = Control.new()
 	_content.position = CONTENT_POS
