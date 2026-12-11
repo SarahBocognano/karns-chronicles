@@ -111,8 +111,14 @@ func wait_key() -> void:
 
 var _waiting := false
 
+## ui_accept sans Espace : réservé au grimoire
+static func _is_accept(event: InputEvent) -> bool:
+	if not event.is_action_pressed("ui_accept"):
+		return false
+	return not (event is InputEventKey and (event as InputEventKey).physical_keycode == KEY_SPACE)
+
 func _unhandled_input(event: InputEvent) -> void:
-	if _waiting and (event.is_action_pressed("interact") or ListeMenu.is_accept(event) or event.is_action_pressed("close_menu") or event.is_action_pressed("ui_cancel")):
+	if _waiting and (event.is_action_pressed("interact") or _is_accept(event) or event.is_action_pressed("close_menu") or event.is_action_pressed("ui_cancel")):
 		get_viewport().set_input_as_handled()
 		_waiting = false
 		_key.emit()
