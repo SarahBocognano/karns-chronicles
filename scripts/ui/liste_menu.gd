@@ -91,6 +91,7 @@ func _unhandled_input(event: InputEvent) -> void:
 		return
 	# Gestion souris
 	if _mouse_enabled and event is InputEventMouseButton:
+		print("ListeMenu click event! pos=", event.position, " local=", get_local_mouse_position())
 		if event.pressed and event.button_index == MOUSE_BUTTON_LEFT:
 			var clicked_index := _get_index_at_position(get_local_mouse_position())
 			if clicked_index >= 0:
