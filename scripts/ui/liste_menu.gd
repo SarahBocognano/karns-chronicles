@@ -114,7 +114,7 @@ func _unhandled_input(event: InputEvent) -> void:
 	var up := event.is_action_pressed("move_up") or event.is_action_pressed("ui_up")
 	var down := event.is_action_pressed("move_down") or event.is_action_pressed("ui_down")
 	var accept := event.is_action_pressed("interact") or event.is_action_pressed("ui_accept")
-	var cancel := event.is_action_pressed("ui_cancel")
+	var cancel := event.is_action_pressed("close_menu") or event.is_action_pressed("ui_cancel")
 	if not (up or down or accept or cancel):
 		return
 	# Marquer la touche comme traitée avant d'émettre : celui qui attend le choix peut retirer la liste.

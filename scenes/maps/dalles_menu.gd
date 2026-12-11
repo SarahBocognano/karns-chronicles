@@ -146,7 +146,7 @@ func _unhandled_input(event: InputEvent) -> void:
 		_cursor = mini(_hand.size() - 1, _cursor + 1)
 	elif event.is_action_pressed("interact") or event.is_action_pressed("ui_accept"):
 		_place()
-	elif event.is_action_pressed("ui_cancel"):
+	elif event.is_action_pressed("close_menu") or event.is_action_pressed("ui_cancel"):
 		_take_back()
 	else:
 		return

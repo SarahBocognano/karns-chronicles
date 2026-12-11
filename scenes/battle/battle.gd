@@ -418,7 +418,7 @@ func _input(event: InputEvent) -> void:
 		return
 	# Gestion clavier
 	var accept := event.is_action_pressed("ui_accept") or event.is_action_pressed("interact")
-	var cancel := event.is_action_pressed("ui_cancel")
+	var cancel := event.is_action_pressed("close_menu") or event.is_action_pressed("ui_cancel")
 	var up := event.is_action_pressed("ui_up") or event.is_action_pressed("move_up")
 	var down := event.is_action_pressed("ui_down") or event.is_action_pressed("move_down")
 	var left := event.is_action_pressed("ui_left") or event.is_action_pressed("move_left")
