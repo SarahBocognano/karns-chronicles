@@ -1,10 +1,10 @@
-[gd_resource type="Resource" script_class="DialogueConversation" format=3]
+[gd_resource type="Resource" script_class="DialogueConversation" format=3 uid="uid://c3t1cstn1q33n"]
 
-[ext_resource type="Script" path="res://scenes/Dialog/dialog_lines.gd" id="1_lines"]
-[ext_resource type="Script" path="res://scenes/Dialog/dialogue_conversation.gd" id="2_conv"]
-[ext_resource type="Texture2D" path="res://assets/portrait/zylrak_determiné.tres" id="p0"]
-[ext_resource type="Texture2D" path="res://assets/portrait/pepin_excite.tres" id="p1"]
-[ext_resource type="Texture2D" path="res://assets/portrait/pepin_rire.tres" id="p2"]
+[ext_resource type="Script" uid="uid://d30cvftsqiqkj" path="res://scenes/Dialog/dialog_lines.gd" id="1_lines"]
+[ext_resource type="Script" uid="uid://cr5skyw35upow" path="res://scenes/Dialog/dialogue_conversation.gd" id="2_conv"]
+[ext_resource type="Texture2D" uid="uid://b82h2yree0n6j" path="res://assets/portrait/zylrak_determiné.tres" id="p0"]
+[ext_resource type="Texture2D" uid="uid://da3hkf44120u1" path="res://assets/portrait/pepin_excite.tres" id="p1"]
+[ext_resource type="Texture2D" uid="uid://rcd22x0de3il" path="res://assets/portrait/pepin_rire.tres" id="p2"]
 
 [sub_resource type="Resource" id="Resource_l0"]
 script = ExtResource("1_lines")

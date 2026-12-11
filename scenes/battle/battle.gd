@@ -8,7 +8,7 @@ signal _message_closed
 const BASE := Vector2(480, 270)
 const ZYLRAK_SHEET := preload("res://assets/sprites/characters/zylrak_with_cape_spridesheet.png")
 const YSOLDE_SHEET := preload("res://assets/sprites/characters/arrow_pnj_girl.png")
-const FONT := preload("res://assets/fonts/DotGothic16-Regular.ttf")
+const FONT := preload("res://assets/fonts/Cinzel-VariableFont_wght.ttf")
 ## Interface en pixel art (agrandie en nombre entier pour rester nette) :
 ## cadre et contour des barres de « Tiny RPG – Mana Soul GUI » (tiopalada, CC0),
 ## remplissages des barres de « Pixel UI Fantasy Free » (heyheythere, CC BY 4.0), main façon SNES.

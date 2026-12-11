@@ -1,14 +1,14 @@
 [gd_resource type="Resource" script_class="DialogueConversation" format=3 uid="uid://bs8gv6vwvyjsw"]
 
-[ext_resource type="Script" path="res://scenes/Dialog/dialog_lines.gd" id="1_085tv"]
-[ext_resource type="Texture2D" path="res://assets/portrait/oswin_surpris.tres" id="2_mh4cq"]
-[ext_resource type="Texture2D" path="res://assets/portrait/zylrak_reflexion.tres" id="3_268ky"]
-[ext_resource type="Texture2D" path="res://assets/portrait/oswin_triste.tres" id="4_gm2sm"]
-[ext_resource type="Texture2D" path="res://assets/portrait/zylrak_determiné.tres" id="5_vkicf"]
-[ext_resource type="Texture2D" path="res://assets/portrait/oswin_inquiet.tres" id="6_quk3f"]
-[ext_resource type="Texture2D" path="res://assets/portrait/oswin_determine.tres" id="7_5d27r"]
-[ext_resource type="Texture2D" path="res://assets/portrait/zylrak_sourire_en_coin.tres" id="8_4potf"]
-[ext_resource type="Script" path="res://scenes/Dialog/dialogue_conversation.gd" id="9_oyp1x"]
+[ext_resource type="Script" uid="uid://d30cvftsqiqkj" path="res://scenes/Dialog/dialog_lines.gd" id="1_085tv"]
+[ext_resource type="Texture2D" uid="uid://cbm76snh0mlr1" path="res://assets/portrait/oswin_surpris.tres" id="2_mh4cq"]
+[ext_resource type="Texture2D" uid="uid://6if08xlylmun" path="res://assets/portrait/zylrak_reflexion.tres" id="3_268ky"]
+[ext_resource type="Texture2D" uid="uid://g35qhp4eijfg" path="res://assets/portrait/oswin_triste.tres" id="4_gm2sm"]
+[ext_resource type="Texture2D" uid="uid://b82h2yree0n6j" path="res://assets/portrait/zylrak_determiné.tres" id="5_vkicf"]
+[ext_resource type="Texture2D" uid="uid://b7v12a3l41kgr" path="res://assets/portrait/oswin_inquiet.tres" id="6_quk3f"]
+[ext_resource type="Texture2D" uid="uid://cp37hw3o38tt2" path="res://assets/portrait/oswin_determine.tres" id="7_5d27r"]
+[ext_resource type="Texture2D" uid="uid://cpluhr7ep0qqy" path="res://assets/portrait/zylrak_sourire_en_coin.tres" id="8_4potf"]
+[ext_resource type="Script" uid="uid://cr5skyw35upow" path="res://scenes/Dialog/dialogue_conversation.gd" id="9_oyp1x"]
 
 [sub_resource type="Resource" id="Resource_m3cgc"]
 script = ExtResource("1_085tv")

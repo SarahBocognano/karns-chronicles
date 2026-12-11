@@ -2,7 +2,7 @@ extends CanvasLayer
 
 ## Le grimoire de l'Ashwarden (autoload « MenuPause »), ouvert avec Espace sur les cartes (hors combat,
 ## dialogue ou scène automatique). Le jeu est en pause tant qu'il est ouvert.
-## Style : pack Dark Ages UI (cadre orné, parchemin, cases, onglets, barres), police DotGothic16.
+## Style : pack Dark Ages UI (cadre orné, parchemin, cases, onglets, barres), police Cinzel.
 ##
 ## Onglets : Équipe, Équipement, Objets, Précieux, Journal, Système.
 ## ← → : changer d'onglet · Entrée ou ↓ : entrer dans l'onglet · Suppr : revenir, puis fermer.

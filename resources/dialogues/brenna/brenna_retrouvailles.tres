@@ -1,13 +1,13 @@
-[gd_resource type="Resource" script_class="DialogueConversation" format=3]
+[gd_resource type="Resource" script_class="DialogueConversation" format=3 uid="uid://b4the4r4emwvx"]
 
-[ext_resource type="Script" path="res://scenes/Dialog/dialog_lines.gd" id="1_lines"]
-[ext_resource type="Script" path="res://scenes/Dialog/dialogue_conversation.gd" id="2_conv"]
-[ext_resource type="Texture2D" path="res://assets/portrait/brenna_surprise.tres" id="p0"]
-[ext_resource type="Texture2D" path="res://assets/portrait/brenna_timide.tres" id="p1"]
-[ext_resource type="Texture2D" path="res://assets/portrait/zylrak_sourire_en_coin.tres" id="p2"]
-[ext_resource type="Texture2D" path="res://assets/portrait/brenna_malicieuse.tres" id="p3"]
-[ext_resource type="Texture2D" path="res://assets/portrait/zylrak_embarrassé.tres" id="p4"]
-[ext_resource type="Texture2D" path="res://assets/portrait/brenna_rire.tres" id="p5"]
+[ext_resource type="Script" uid="uid://d30cvftsqiqkj" path="res://scenes/Dialog/dialog_lines.gd" id="1_lines"]
+[ext_resource type="Script" uid="uid://cr5skyw35upow" path="res://scenes/Dialog/dialogue_conversation.gd" id="2_conv"]
+[ext_resource type="Texture2D" uid="uid://c6t2luxeyoqcy" path="res://assets/portrait/brenna_surprise.tres" id="p0"]
+[ext_resource type="Texture2D" uid="uid://b6ihvptd1t3iv" path="res://assets/portrait/brenna_timide.tres" id="p1"]
+[ext_resource type="Texture2D" uid="uid://cpluhr7ep0qqy" path="res://assets/portrait/zylrak_sourire_en_coin.tres" id="p2"]
+[ext_resource type="Texture2D" uid="uid://d3n20nd4cot58" path="res://assets/portrait/brenna_malicieuse.tres" id="p3"]
+[ext_resource type="Texture2D" uid="uid://di7mlxwll8ovy" path="res://assets/portrait/zylrak_embarrassé.tres" id="p4"]
+[ext_resource type="Texture2D" uid="uid://7u07244vqfxq" path="res://assets/portrait/brenna_rire.tres" id="p5"]
 
 [sub_resource type="Resource" id="Resource_l0"]
 script = ExtResource("1_lines")

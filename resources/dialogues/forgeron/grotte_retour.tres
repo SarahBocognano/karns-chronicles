@@ -1,13 +1,13 @@
-[gd_resource type="Resource" script_class="DialogueConversation" format=3]
+[gd_resource type="Resource" script_class="DialogueConversation" format=3 uid="uid://reedyxjuibdq"]
 
-[ext_resource type="Script" path="res://scenes/Dialog/dialog_lines.gd" id="1_lines"]
-[ext_resource type="Script" path="res://scenes/Dialog/dialogue_conversation.gd" id="2_conv"]
-[ext_resource type="Texture2D" path="res://assets/portrait/forgeron_serieux.tres" id="p0"]
-[ext_resource type="Texture2D" path="res://assets/portrait/zylrak_sourire_en_coin.tres" id="p1"]
-[ext_resource type="Texture2D" path="res://assets/portrait/forgeron_rire.tres" id="p2"]
-[ext_resource type="Texture2D" path="res://assets/portrait/forgeron_sourire.tres" id="p3"]
-[ext_resource type="Texture2D" path="res://assets/portrait/zylrak_fier.tres" id="p4"]
-[ext_resource type="Texture2D" path="res://assets/portrait/forgeron_hautain.tres" id="p5"]
+[ext_resource type="Script" uid="uid://d30cvftsqiqkj" path="res://scenes/Dialog/dialog_lines.gd" id="1_lines"]
+[ext_resource type="Script" uid="uid://cr5skyw35upow" path="res://scenes/Dialog/dialogue_conversation.gd" id="2_conv"]
+[ext_resource type="Texture2D" uid="uid://dilotqhifwwtw" path="res://assets/portrait/forgeron_serieux.tres" id="p0"]
+[ext_resource type="Texture2D" uid="uid://cpluhr7ep0qqy" path="res://assets/portrait/zylrak_sourire_en_coin.tres" id="p1"]
+[ext_resource type="Texture2D" uid="uid://4hfxo72j05ca" path="res://assets/portrait/forgeron_rire.tres" id="p2"]
+[ext_resource type="Texture2D" uid="uid://b3305xiapaaa0" path="res://assets/portrait/forgeron_sourire.tres" id="p3"]
+[ext_resource type="Texture2D" uid="uid://ci4k1gnvpyv2b" path="res://assets/portrait/zylrak_fier.tres" id="p4"]
+[ext_resource type="Texture2D" uid="uid://bvhvb206xxyln" path="res://assets/portrait/forgeron_hautain.tres" id="p5"]
 
 [sub_resource type="Resource" id="Resource_l0"]
 script = ExtResource("1_lines")

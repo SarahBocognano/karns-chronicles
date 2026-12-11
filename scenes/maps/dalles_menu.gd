@@ -12,7 +12,7 @@ signal slots_changed(order: Array)
 signal done(order: Array)
 signal cancelled
 
-const FONT := preload("res://assets/fonts/DotGothic16-Regular.ttf")
+const FONT := preload("res://assets/fonts/Cinzel-VariableFont_wght.ttf")
 const FRAME := preload("res://assets/ui/mana_soul/cadre.png")
 const FRAME_MARGIN_X := 26
 const FRAME_MARGIN_Y := 18

@@ -1,12 +1,12 @@
 [gd_resource type="Resource" script_class="DialogueConversation" format=3 uid="uid://v73wxabgg1dd"]
 
-[ext_resource type="Script" path="res://scenes/Dialog/dialog_lines.gd" id="1_xb5ih"]
-[ext_resource type="Texture2D" path="res://assets/portrait/zylrak_reflexion.tres" id="2_kkwq5"]
-[ext_resource type="Texture2D" path="res://assets/portrait/ysolde_neutre.tres" id="3_ge8dw"]
-[ext_resource type="Texture2D" path="res://assets/portrait/zylrak_determiné.tres" id="4_qiuio"]
-[ext_resource type="Texture2D" path="res://assets/portrait/ysolde_surprise.tres" id="5_mdqhr"]
-[ext_resource type="Texture2D" path="res://assets/portrait/zylrak_normal.tres" id="6_yy8uj"]
-[ext_resource type="Script" path="res://scenes/Dialog/dialogue_conversation.gd" id="7_yqdgk"]
+[ext_resource type="Script" uid="uid://d30cvftsqiqkj" path="res://scenes/Dialog/dialog_lines.gd" id="1_xb5ih"]
+[ext_resource type="Texture2D" uid="uid://6if08xlylmun" path="res://assets/portrait/zylrak_reflexion.tres" id="2_kkwq5"]
+[ext_resource type="Texture2D" uid="uid://csu8vnqga2wqd" path="res://assets/portrait/ysolde_neutre.tres" id="3_ge8dw"]
+[ext_resource type="Texture2D" uid="uid://b82h2yree0n6j" path="res://assets/portrait/zylrak_determiné.tres" id="4_qiuio"]
+[ext_resource type="Texture2D" uid="uid://db7dja2brnbal" path="res://assets/portrait/ysolde_surprise.tres" id="5_mdqhr"]
+[ext_resource type="Texture2D" uid="uid://bl2ddbq03v35k" path="res://assets/portrait/zylrak_normal.tres" id="6_yy8uj"]
+[ext_resource type="Script" uid="uid://cr5skyw35upow" path="res://scenes/Dialog/dialogue_conversation.gd" id="7_yqdgk"]
 
 [sub_resource type="Resource" id="Resource_8nrun"]
 script = ExtResource("1_xb5ih")
