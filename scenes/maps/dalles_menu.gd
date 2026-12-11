@@ -12,7 +12,14 @@ signal slots_changed(order: Array)
 signal done(order: Array)
 signal cancelled
 
-const FONT := preload("res://assets/fonts/Cinzel-VariableFont_wght.ttf")
+const FONT_PATH := "res://assets/fonts/DotGothic16-Regular.ttf"
+static var _FONT: FontFile = null
+
+static func get_font() -> FontFile:
+	if _FONT == null:
+		_FONT = ResourceLoader.load(FONT_PATH)
+	return _FONT
+
 const FRAME := preload("res://assets/ui/mana_soul/cadre.png")
 const FRAME_MARGIN_X := 26
 const FRAME_MARGIN_Y := 18
@@ -191,7 +198,7 @@ func _label(text: String, size: int, color: Color) -> Label:
 	var l := Label.new()
 	l.text = text
 	l.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
-	l.add_theme_font_override("font", FONT)
+	l.add_theme_font_override("font", get_font())
 	l.add_theme_font_size_override("font_size", size)
 	l.add_theme_color_override("font_color", color)
 	l.add_theme_color_override("font_outline_color", Color(0.02, 0.02, 0.03))
