@@ -5,7 +5,7 @@
 [ext_resource type="Script" uid="uid://ck0mhy55uhjg2" path="res://scenes/Dialog/dialog_box.gd" id="1_q25dq"]
 [ext_resource type="Texture2D" uid="uid://b83aq7t4yhnx" path="res://assets/ui/image_dd73c3e9-removebg-preview.png" id="2_bgph5"]
 [ext_resource type="Script" uid="uid://bqtbivv6oqg84" path="res://scenes/Dialog/continue_arrow.gd" id="3_bjokd"]
-[ext_resource type="FontFile" uid="uid://qetvw6d7ohye" path="res://assets/fonts/Cinzel-VariableFont_wght.ttf" id="4_bgph5"]
+[ext_resource type="FontFile" uid="uid://qetvw6d7ohye" path="res://assets/fonts/DotGothic16-Regular.ttf" id="4_bgph5"]
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_tafph"]
 texture = ExtResource("1_e2pbm")
@@ -89,6 +89,7 @@ layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
+offset_left = 37.0
 offset_top = 68.0
 offset_right = -37.0
 offset_bottom = -75.0

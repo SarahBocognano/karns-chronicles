@@ -66,9 +66,9 @@ func _ready() -> void:
 	_fade.color = Color.BLACK
 	_fade.size = screen
 	ui.add_child(_fade)
-	_caption = _text_label(38, Rect2(160, screen.y - BAR - 10, screen.x - 320, BAR))
+	_caption = _text_label(52, Rect2(200, screen.y / 2.0 - 100, screen.x - 400, 200))
 	ui.add_child(_caption)
-	_center = _text_label(46, Rect2(200, screen.y / 2.0 - 200, screen.x - 400, 400))
+	_center = _text_label(60, Rect2(200, screen.y / 2.0 - 250, screen.x - 400, 500))
 	ui.add_child(_center)
 	_skip_hint = UiKit.label(Tactile.hint("Entrée : passer"), 20, Color(1, 1, 1, 0.4))
 	_skip_hint.position = Vector2(screen.x - 220, screen.y - 40)
@@ -84,10 +84,9 @@ func _text_label(size: int, rect: Rect2) -> Label:
 	l.add_theme_constant_override("outline_size", 6)
 	l.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	l.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
-	l.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	l.position = rect.position
 	l.size = rect.size
-	l.visible_ratio = 0.0
+	l.modulate.a = 0.0
 	return l
 
 func _unhandled_input(event: InputEvent) -> void:
@@ -109,8 +108,8 @@ func _play() -> void:
 	await _fade_to(0.0, 1.2)
 	_pan(Vector2(14, 9.6) * T, 25.0)
 	await _say("Les Yrenn, peuple d'elfes magiciens aujourd'hui disparus, furent appelés pour terrasser la Bête.", 7.4)
-	await _say("Ne réussissant pas à la détruire totalement, ils fragmentèrent son âme et la scellèrent dans quatre temples.", 8.2)
-	await _say("Pour renforcer les sceaux, ils y lièrent leurs propres âmes. Des centaines d'années passèrent, et le peuple des Yrenn disparut.", 9.4)
+	await _say("Ne réussissant pas à la détruire totalement, ils sacrifièrent leurs âmes et fragmentèrent celle de la bête pour la sceller dans quatre temples.", 8.2)
+	await _say("Des centaines d'années passèrent, et le peuple des Yrenn disparut.", 9.4)
 	await _fade_to(1.0, 1.0)
 	# La forêt, la nuit : des yeux rouges entre les arbres
 	_show_map("lisiere", Color(0.30, 0.36, 0.62))
@@ -164,7 +163,7 @@ func _frame(pos: Vector2, zoom: float = ZOOM) -> void:
 	_cam.position = pos
 	_cam.zoom = Vector2(zoom, zoom)
 
-## Légende en bas de l'écran : elle s'écrit lettre par lettre, reste, puis s'efface.
+## Légende au centre de l'écran : elle s'écrit lettre par lettre, reste, puis s'efface.
 func _say(text: String, seconds: float, color := CREAM) -> void:
 	await _type(_caption, text, seconds, color)
 
@@ -177,9 +176,9 @@ func _type(l: Label, text: String, seconds: float, color: Color) -> void:
 	l.add_theme_color_override("font_color", color)
 	l.modulate.a = 0.0
 	var tw := create_tween()
-	tw.tween_property(l, "modulate:a", 1.0, 0.3)
-	tw.tween_interval(maxf(0.2, seconds - 0.8))
-	tw.tween_property(l, "modulate:a", 0.0, 0.5)
+	tw.tween_property(l, "modulate:a", 1.0, 0.8)
+	tw.tween_interval(maxf(0.2, seconds - 1.3))
+	tw.tween_property(l, "modulate:a", 0.0, 0.8)
 	await tw.finished
 
 # --- Cartes ---

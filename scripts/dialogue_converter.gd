@@ -11,27 +11,35 @@ static func convert_dialogues() -> void:
 	var file_count = 0
 
 	# Scanner tous les dossiers de personnages
-	for char_dir in DirAccess.get_directories_absolute(dialogues_dir):
-		var char_name = char_dir.get_file()
-		output[char_name] = {}
+	var da := DirAccess.open(dialogues_dir)
+	if not da:
+		return
+	da.list_dir_begin()
+	var char_dir = da.get_next()
+	while char_dir != "":
+		if not char_dir.begins_with(".") and da.current_is_dir():
+			var char_name = char_dir.get_file()
+			output[char_name] = {}
 
-		# Scanner tous les fichiers .tres dans ce dossier
-		var dir := DirAccess.open(char_dir)
-		if dir:
-			dir.list_dir_begin()
-			var file_name = dir.get_next()
-			while file_name != "":
-				if file_name.ends_with(".tres"):
-					var tres_path = char_dir.path_join(file_name)
-					var dialogue_key = file_name.trim_suffix(".tres")
+			# Scanner tous les fichiers .tres dans ce dossier
+			var full_path = dialogues_dir.path_join(char_dir)
+			var dir := DirAccess.open(full_path)
+			if dir:
+				dir.list_dir_begin()
+				var file_name = dir.get_next()
+				while file_name != "":
+					if file_name.ends_with(".tres"):
+						var tres_path = full_path.path_join(file_name)
+						var dialogue_key = file_name.trim_suffix(".tres")
 
-					# Parser le fichier .tres
-					var dialogue = load(tres_path)
-					if dialogue and dialogue.lines:
-						output[char_name][dialogue_key] = _extract_lines(dialogue.lines)
-						file_count += 1
+						# Parser le fichier .tres
+						var dialogue = load(tres_path)
+						if dialogue and dialogue.lines:
+							output[char_name][dialogue_key] = _extract_lines(dialogue.lines)
+							file_count += 1
 
-				file_name = dir.get_next()
+					file_name = dir.get_next()
+		char_dir = da.get_next()
 
 	# Sauvegarder en JSON
 	var json_path = "res://resources/dialogues.json"

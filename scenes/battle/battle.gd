@@ -8,13 +8,7 @@ signal _message_closed
 const BASE := Vector2(480, 270)
 const ZYLRAK_SHEET := preload("res://assets/sprites/characters/zylrak_with_cape_spridesheet.png")
 const YSOLDE_SHEET := preload("res://assets/sprites/characters/arrow_pnj_girl.png")
-const FONT_PATH := "res://assets/fonts/DotGothic16-Regular.ttf"
-static var _FONT: FontFile = null
-
-static func get_font() -> FontFile:
-	if _FONT == null:
-		_FONT = ResourceLoader.load(FONT_PATH)
-	return _FONT
+const FONT := preload("res://assets/fonts/DotGothic16.tres")
 
 ## Interface en pixel art (agrandie en nombre entier pour rester nette) :
 ## cadre et contour des barres de « Tiny RPG – Mana Soul GUI » (tiopalada, CC0),
@@ -367,11 +361,7 @@ func _hide_menu() -> void:
 	_menu_cursor.visible = false
 
 func _update_menu_description() -> void:
-	if menu_index >= 0 and menu_index < _menu_descriptions.size() and _menu_descriptions[menu_index] != "":
-		_menu_desc_label.text = _menu_descriptions[menu_index]
-		_menu_desc_label.visible = true
-	else:
-		_menu_desc_label.visible = false
+	_menu_desc_label.visible = false
 
 func _choose_target() -> Dictionary:
 	var alive := _alive_foes()
@@ -1215,6 +1205,7 @@ func _build_ui() -> void:
 	_message_label = _label("", _font_size(), TEXT)
 	_message_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	_message_label.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
+	_message_label.autowrap_mode = TextServer.AUTOWRAP_WORD
 	_message_panel.add_child(_message_label)
 	_message_panel.visible = false
 
@@ -1240,7 +1231,7 @@ func _layout() -> void:
 	_hero_panel.position = Vector2(m * 3 + screen.x * 0.56, y)
 	_hero_panel.size = Vector2(screen.x - (m * 4 + screen.x * 0.56), h)
 	_message_panel.position = Vector2(screen.x * 0.2, m)
-	_message_panel.size = Vector2(screen.x * 0.6, max(screen.y * 0.09, FRAME_MARGIN_Y * UI_SCALE * 2 + 16))
+	_message_panel.size = Vector2(screen.x * 0.6, max(screen.y * 0.15, FRAME_MARGIN_Y * UI_SCALE * 2 + 32))
 	for p in [_foe_panel, _menu_panel, _hero_panel, _message_panel]:
 		var child: Control = p.get_child(0)
 		# Texte entre les volutes dorées du haut et du bas, avec la place de la main à gauche.
@@ -1266,7 +1257,7 @@ func _panel() -> Panel:
 func _label(text: String, size: int, color: Color) -> Label:
 	var l := Label.new()
 	l.text = text
-	l.add_theme_font_override("font", get_font())
+	l.add_theme_font_override("font", FONT)
 	l.add_theme_font_size_override("font_size", size)
 	l.add_theme_color_override("font_color", color)
 	l.add_theme_color_override("font_outline_color", Color(0.02, 0.02, 0.03))
