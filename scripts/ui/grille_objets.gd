@@ -86,7 +86,7 @@ func _unhandled_input(event: InputEvent) -> void:
 	elif event.is_action_pressed("move_down") or event.is_action_pressed("ui_down"):
 		d = Vector2i(0, 1)
 	var accept := event.is_action_pressed("interact") or event.is_action_pressed("ui_accept")
-	var cancel := event.is_action_pressed("ui_cancel")
+	var cancel := event.is_action_pressed("ui_cancel") or event.is_action_pressed("close_menu")
 	if d == Vector2i.ZERO and not accept and not cancel:
 		return
 	get_viewport().set_input_as_handled()

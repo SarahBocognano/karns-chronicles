@@ -252,14 +252,14 @@ func _draw_controls() -> void:
 		_view.draw_arc(b["pos"], b["radius"], 0.0, TAU, 48, Color(GOLD, 0.55), 2.0, true)
 		var fs := 40 if b["radius"] >= BUTTON_RADIUS else 18
 		# Le libellé tient dans le rond (« Grimoire » est plus long que « Carte »).
-		var w := FONT.get_string_size(b["label"], HORIZONTAL_ALIGNMENT_LEFT, -1, fs).x
+		var w := get_font().get_string_size(b["label"], HORIZONTAL_ALIGNMENT_LEFT, -1, fs).x
 		var room: float = b["radius"] * 1.7
 		if w > room:
 			fs = int(fs * room / w)
 		_text(b["label"], b["pos"], fs, Color(TEXT, 0.9))
 
 func _text(s: String, center: Vector2, font_size: int, color: Color) -> void:
-	var w := FONT.get_string_size(s, HORIZONTAL_ALIGNMENT_LEFT, -1, font_size)
-	var pos := center + Vector2(-w.x / 2.0, FONT.get_ascent(font_size) / 2.0 - 4.0)
-	_view.draw_string_outline(FONT, pos, s, HORIZONTAL_ALIGNMENT_LEFT, -1, font_size, 4, Color(0.02, 0.02, 0.03, 0.8))
-	_view.draw_string(FONT, pos, s, HORIZONTAL_ALIGNMENT_LEFT, -1, font_size, color)
+	var w := get_font().get_string_size(s, HORIZONTAL_ALIGNMENT_LEFT, -1, font_size)
+	var pos := center + Vector2(-w.x / 2.0, get_font().get_ascent(font_size) / 2.0 - 4.0)
+	_view.draw_string_outline(get_font(), pos, s, HORIZONTAL_ALIGNMENT_LEFT, -1, font_size, 4, Color(0.02, 0.02, 0.03, 0.8))
+	_view.draw_string(get_font(), pos, s, HORIZONTAL_ALIGNMENT_LEFT, -1, font_size, color)
