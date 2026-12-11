@@ -1,13 +1,13 @@
-[gd_resource type="Resource" script_class="DialogueConversation" format=3]
+[gd_resource type="Resource" script_class="DialogueConversation" format=3 uid="uid://tinmou15m4um"]
 
-[ext_resource type="Script" path="res://scenes/Dialog/dialog_lines.gd" id="1_lines"]
-[ext_resource type="Script" path="res://scenes/Dialog/dialogue_conversation.gd" id="2_conv"]
+[ext_resource type="Script" uid="uid://d30cvftsqiqkj" path="res://scenes/Dialog/dialog_lines.gd" id="1_lines"]
+[ext_resource type="Script" uid="uid://cr5skyw35upow" path="res://scenes/Dialog/dialogue_conversation.gd" id="2_conv"]
 [ext_resource type="Texture2D" path="res://assets/portrait/aldric_blesse.tres" id="p0"]
-[ext_resource type="Texture2D" path="res://assets/portrait/zylrak_sourire_en_coin.tres" id="p1"]
+[ext_resource type="Texture2D" uid="uid://cpluhr7ep0qqy" path="res://assets/portrait/zylrak_sourire_en_coin.tres" id="p1"]
 [ext_resource type="Texture2D" path="res://assets/portrait/aldric_sourire.tres" id="p2"]
-[ext_resource type="Texture2D" path="res://assets/portrait/zylrak_determiné.tres" id="p3"]
+[ext_resource type="Texture2D" uid="uid://b82h2yree0n6j" path="res://assets/portrait/zylrak_determiné.tres" id="p3"]
 [ext_resource type="Texture2D" path="res://assets/portrait/aldric_neutre.tres" id="p4"]
-[ext_resource type="Texture2D" path="res://assets/portrait/zylrak_colère.tres" id="p5"]
+[ext_resource type="Texture2D" uid="uid://3fdfomk8sevn" path="res://assets/portrait/zylrak_colère.tres" id="p5"]
 
 [sub_resource type="Resource" id="Resource_l0"]
 script = ExtResource("1_lines")
