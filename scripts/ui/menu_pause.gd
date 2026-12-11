@@ -98,9 +98,17 @@ func _unhandled_input(event: InputEvent) -> void:
 			open()
 		return
 	# Grimoire ouvert : SPACE ou DELETE/BACKSPACE ferme (ou revient en arrière si dans une page)
-	if event.is_action_pressed("open_grimoire"):
+	if event.is_action_pressed("open_grimoire") or event.is_action_pressed("ui_accept"):
 		get_viewport().set_input_as_handled()
-		close()
+		if event.is_action_pressed("close_menu"):
+			# Si DELETE/BACKSPACE (qui est aussi ui_accept?) : revenir ou fermer
+			if _waiting_back:
+				_back.emit()
+			else:
+				close()
+		else:
+			# Si SPACE (open_grimoire) : fermer
+			close()
 		return
 	if event.is_action_pressed("close_menu"):
 		get_viewport().set_input_as_handled()
