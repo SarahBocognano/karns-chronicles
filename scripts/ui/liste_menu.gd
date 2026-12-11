@@ -86,6 +86,12 @@ func _get_index_at_position(pos: Vector2) -> int:
 			return i
 	return -1
 
+## ui_accept sans Espace : Godot y range Espace par défaut, mais Espace est réservé au grimoire.
+static func is_accept(event: InputEvent) -> bool:
+	if not event.is_action_pressed("ui_accept"):
+		return false
+	return not (event is InputEventKey and (event as InputEventKey).physical_keycode == KEY_SPACE)
+
 func _unhandled_input(event: InputEvent) -> void:
 	if not active or not is_visible_in_tree() or _enabled.is_empty():
 		return
@@ -113,8 +119,8 @@ func _unhandled_input(event: InputEvent) -> void:
 	# Gestion clavier
 	var up := event.is_action_pressed("move_up") or event.is_action_pressed("ui_up")
 	var down := event.is_action_pressed("move_down") or event.is_action_pressed("ui_down")
-	var accept := event.is_action_pressed("interact") or event.is_action_pressed("ui_accept")
-	var cancel := event.is_action_pressed("ui_cancel")
+	var accept := event.is_action_pressed("interact") or is_accept(event)
+	var cancel := event.is_action_pressed("close_menu") or event.is_action_pressed("ui_cancel")
 	if not (up or down or accept or cancel):
 		return
 	# Marquer la touche comme traitée avant d'émettre : celui qui attend le choix peut retirer la liste.

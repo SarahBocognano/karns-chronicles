@@ -35,7 +35,6 @@ const RED := Color("#e07a62")
 var is_open := false
 var tab := EQUIPE
 var _root: Control
-var _skip_space_close := false  # Évite que SPACE ne ferme le grimoire juste après l'avoir ouvert
 var _frame: Panel
 var _tabs_box: HBoxContainer
 var _content: Control     # zone de la page : _view (dessin, redessiné à volonté) + listes par-dessus
@@ -98,20 +97,22 @@ func _unhandled_input(event: InputEvent) -> void:
 			get_viewport().set_input_as_handled()
 			open()
 		return
-	# Grimoire ouvert : SPACE ou DELETE/BACKSPACE ferme (ou revient en arrière si dans une page)
-	# Bloquer SPACE (physical_keycode 32) pour ne pas valider les menus
-	var is_space: bool = event is InputEventKey and (event as InputEventKey).physical_keycode == 32
-	if is_space or event.is_action_pressed("close_menu"):
+	# Grimoire ouvert : Espace ferme, où qu'on soit.
+	if event.is_action_pressed("open_grimoire"):
 		get_viewport().set_input_as_handled()
-		if event.is_action_pressed("close_menu"):
-			# DELETE/BACKSPACE : revenir ou fermer
-			if _waiting_back:
-				_back.emit()
-			else:
-				close()
-		elif is_space and not _skip_space_close:
-			# SPACE : fermer (sauf si grimoire vient d'être ouvert)
+		close()
+		return
+	# Suppr : revient en arrière (les listes le gèrent elles-mêmes), ou ferme depuis les onglets.
+	if event.is_action_pressed("close_menu") or event.is_action_pressed("ui_cancel"):
+		get_viewport().set_input_as_handled()
+		if _waiting_back:
+			_back.emit()
+		elif _focus == "tabs":
 			close()
+		return
+	if _waiting_back and (event.is_action_pressed("interact") or ListeMenu.is_accept(event)):
+		get_viewport().set_input_as_handled()
+		_back.emit()
 		return
 	if _focus != "tabs":
 		return
@@ -120,10 +121,8 @@ func _unhandled_input(event: InputEvent) -> void:
 		action = "left"
 	elif event.is_action_pressed("move_right") or event.is_action_pressed("ui_right"):
 		action = "right"
-	elif event.is_action_pressed("interact") or event.is_action_pressed("ui_accept") or event.is_action_pressed("move_down") or event.is_action_pressed("ui_down"):
+	elif event.is_action_pressed("interact") or ListeMenu.is_accept(event) or event.is_action_pressed("move_down") or event.is_action_pressed("ui_down"):
 		action = "enter"
-	elif event.is_action_pressed("close_menu"):
-		action = "close"
 	if action != "":
 		get_viewport().set_input_as_handled()
 		_tab_signal.emit(action)
@@ -135,8 +134,6 @@ func _can_open() -> bool:
 
 func open() -> void:
 	is_open = true
-	_skip_space_close = true
-	call_deferred("set", "_skip_space_close", false)  # Réactive après cet événement
 	get_tree().paused = true
 	PlayerData.controls_locked = true
 	tab = EQUIPE
