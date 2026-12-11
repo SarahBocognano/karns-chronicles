@@ -112,7 +112,7 @@ func wait_key() -> void:
 var _waiting := false
 
 func _unhandled_input(event: InputEvent) -> void:
-	if _waiting and (event.is_action_pressed("interact") or event.is_action_pressed("ui_accept") or event.is_action_pressed("ui_cancel")):
+	if _waiting and (event.is_action_pressed("interact") or ListeMenu.is_accept(event) or event.is_action_pressed("close_menu") or event.is_action_pressed("ui_cancel")):
 		get_viewport().set_input_as_handled()
 		_waiting = false
 		_key.emit()

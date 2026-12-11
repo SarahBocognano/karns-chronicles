@@ -20,9 +20,10 @@ var active := false
 var items: Array[Dictionary] = []
 
 var _cursor: TextureRect
+var _mouse_enabled := true  # accepter les clics souris
 
 func _init() -> void:
-	mouse_filter = Control.MOUSE_FILTER_IGNORE
+	mouse_filter = Control.MOUSE_FILTER_STOP  # accepter les clics et hover
 
 func set_items(list: Array) -> void:
 	items.assign(list)
@@ -58,6 +59,15 @@ func set_items(list: Array) -> void:
 func _cell_pos(i: int) -> Vector2:
 	return Vector2(i % cols, i / cols) * (CELL + Vector2(GAP, GAP))
 
+func _get_index_at_position(pos: Vector2) -> int:
+	# Retourne l'index de la case à la position donnée (en coordonnées locales), ou -1
+	var col := int(pos.x / (CELL.x + GAP))
+	var row := int(pos.y / (CELL.y + GAP))
+	var i := row * cols + col
+	if col >= cols or row >= rows or i >= items.size():
+		return -1
+	return i
+
 func _place_cursor() -> void:
 	_cursor.visible = active and not items.is_empty()
 	var big := UiKit.DA_SLOT_SELECTED.size * UiKit.DA
@@ -74,8 +84,27 @@ func choose() -> int:
 	return i
 
 func _unhandled_input(event: InputEvent) -> void:
-	if not active or not is_visible_in_tree():
+	if not active or not is_visible_in_tree() or items.is_empty():
 		return
+	# Gestion souris
+	if _mouse_enabled and event is InputEventMouseButton:
+		if event.pressed and event.button_index == MOUSE_BUTTON_LEFT:
+			var clicked_index := _get_index_at_position(get_local_mouse_position())
+			if clicked_index >= 0:
+				get_viewport().set_input_as_handled()
+				Sons.play("valider")
+				_done.emit(clicked_index)
+		return
+	# Gestion mouvement souris (hover)
+	if _mouse_enabled and event is InputEventMouseMotion:
+		var hovered_index := _get_index_at_position(get_local_mouse_position())
+		if hovered_index >= 0 and hovered_index != index:
+			index = hovered_index
+			_place_cursor()
+			moved.emit(index)
+		get_viewport().set_input_as_handled()
+		return
+	# Gestion clavier
 	var d := Vector2i.ZERO
 	if event.is_action_pressed("move_left") or event.is_action_pressed("ui_left"):
 		d = Vector2i(-1, 0)
@@ -85,8 +114,8 @@ func _unhandled_input(event: InputEvent) -> void:
 		d = Vector2i(0, -1)
 	elif event.is_action_pressed("move_down") or event.is_action_pressed("ui_down"):
 		d = Vector2i(0, 1)
-	var accept := event.is_action_pressed("interact") or event.is_action_pressed("ui_accept")
-	var cancel := event.is_action_pressed("ui_cancel")
+	var accept := event.is_action_pressed("interact") or ListeMenu.is_accept(event)
+	var cancel := event.is_action_pressed("close_menu") or event.is_action_pressed("ui_cancel")
 	if d == Vector2i.ZERO and not accept and not cancel:
 		return
 	get_viewport().set_input_as_handled()
@@ -95,7 +124,7 @@ func _unhandled_input(event: InputEvent) -> void:
 	elif accept:
 		if index < items.size():
 			_done.emit(index)
-	elif not items.is_empty():
+	else:
 		var x := clampi(index % cols + d.x, 0, cols - 1)
 		var y := clampi(index / cols + d.y, 0, rows - 1)
 		var next := mini(y * cols + x, items.size() - 1)
