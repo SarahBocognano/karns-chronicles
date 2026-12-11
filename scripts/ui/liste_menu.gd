@@ -3,6 +3,7 @@ class_name ListeMenu
 
 ## Liste de choix verticale avec la main-curseur des combats.
 ## ↑ ↓ : se déplacer (les entrées grisées sont sautées) · Entrée : choisir · Échap : annuler.
+## Souris : hover pour naviguer, clic gauche pour choisir.
 ## Usage : `var i := await liste.choose()` (renvoie -1 si on annule).
 
 signal moved(index: int)
@@ -22,9 +23,10 @@ var _hand: TextureRect
 var _enabled: Array[bool] = []
 ## true une fois qu'on a choisi dans cette liste : la main reste affichée, grisée, pendant la suite.
 var _chosen_once := false
+var _mouse_enabled := true  # accepter les clics souris
 
 func _init() -> void:
-	mouse_filter = Control.MOUSE_FILTER_IGNORE
+	mouse_filter = Control.MOUSE_FILTER_STOP  # accepter les clics et hover
 	_box = VBoxContainer.new()
 	_box.position = Vector2(52, 0)
 	add_child(_box)
@@ -74,9 +76,41 @@ func _place_hand() -> void:
 	var l := _box.get_child(index) as Control
 	_hand.position = _box.position + l.position + Vector2(-_hand.texture.get_width() - 10, (l.size.y - _hand.texture.get_height()) / 2.0)
 
+func _get_index_at_position(pos: Vector2) -> int:
+	# Retourne l'index du label à la position donnée (en coordonnées locales), ou -1
+	var box_local := pos - _box.position
+	for i in _box.get_child_count():
+		var label := _box.get_child(i) as Control
+		var label_rect := Rect2(label.position, label.size)
+		if label_rect.has_point(box_local):
+			return i
+	return -1
+
 func _unhandled_input(event: InputEvent) -> void:
 	if not active or not is_visible_in_tree() or _enabled.is_empty():
 		return
+	# Gestion souris
+	if _mouse_enabled and event is InputEventMouseButton:
+		if event.pressed and event.button_index == MOUSE_BUTTON_LEFT:
+			var clicked_index := _get_index_at_position(get_local_mouse_position())
+			if clicked_index >= 0:
+				get_viewport().set_input_as_handled()
+				if _enabled[clicked_index]:
+					Sons.play("valider")
+					_done.emit(clicked_index)
+				else:
+					Sons.play("erreur")
+		return
+	# Gestion mouvement souris (hover)
+	if _mouse_enabled and event is InputEventMouseMotion:
+		var hovered_index := _get_index_at_position(get_local_mouse_position())
+		if hovered_index >= 0 and hovered_index != index:
+			index = hovered_index
+			_place_hand()
+			moved.emit(index)
+		get_viewport().set_input_as_handled()
+		return
+	# Gestion clavier
 	var up := event.is_action_pressed("move_up") or event.is_action_pressed("ui_up")
 	var down := event.is_action_pressed("move_down") or event.is_action_pressed("ui_down")
 	var accept := event.is_action_pressed("interact") or event.is_action_pressed("ui_accept")

@@ -385,6 +385,38 @@ func _choose_target() -> Dictionary:
 	return alive[i]
 
 func _input(event: InputEvent) -> void:
+	# Gestion souris
+	if event is InputEventMouseButton and event.pressed and event.button_index == MOUSE_BUTTON_LEFT:
+		if state == "menu" and _menu_panel.visible:
+			var clicked_index := _get_menu_index_at_position(event.position)
+			if clicked_index >= 0 and _menu_enabled[clicked_index]:
+				Sons.play("valider")
+				_menu_done.emit(clicked_index)
+				get_viewport().set_input_as_handled()
+		elif state == "cible":
+			var clicked_index := _get_target_index_at_position(event.position)
+			if clicked_index >= 0:
+				Sons.play("valider")
+				_menu_done.emit(clicked_index)
+				get_viewport().set_input_as_handled()
+		return
+	# Hover souris pour navigation
+	if event is InputEventMouseMotion:
+		if state == "menu" and _menu_panel.visible:
+			var hovered_index := _get_menu_index_at_position(event.position)
+			if hovered_index >= 0 and hovered_index != menu_index:
+				menu_index = hovered_index
+				_place_menu_cursor()
+				_update_menu_description()
+				get_viewport().set_input_as_handled()
+		elif state == "cible":
+			var hovered_index := _get_target_index_at_position(event.position)
+			if hovered_index >= 0 and hovered_index != _target_index:
+				_target_index = hovered_index
+				_place_target_cursor()
+				get_viewport().set_input_as_handled()
+		return
+	# Gestion clavier
 	var accept := event.is_action_pressed("ui_accept") or event.is_action_pressed("interact")
 	var cancel := event.is_action_pressed("ui_cancel")
 	var up := event.is_action_pressed("ui_up") or event.is_action_pressed("move_up")
@@ -1346,6 +1378,22 @@ func _place_target_cursor() -> void:
 		var l: Control = labels[_target_index]
 		_menu_cursor.visible = true
 		_menu_cursor.position = l.global_position + Vector2(-34, l.size.y / 2.0)
+
+func _get_menu_index_at_position(global_pos: Vector2) -> int:
+	# Détecte quel label du menu est à la position donnée
+	for i in _menu_box.get_child_count():
+		var label := _menu_box.get_child(i) as Control
+		if label.get_global_rect().has_point(global_pos):
+			return i
+	return -1
+
+func _get_target_index_at_position(global_pos: Vector2) -> int:
+	# Détecte quel label d'ennemi est à la position donnée
+	for i in _foe_names.get_child_count():
+		var label := _foe_names.get_child(i) as Control
+		if label.get_global_rect().has_point(global_pos):
+			return i
+	return -1
 
 # =============================================================== messages et effets
 ## Affiche un message. `duration` < 0 : attend que le joueur appuie sur Entrée.
