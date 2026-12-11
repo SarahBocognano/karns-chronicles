@@ -5,7 +5,7 @@ extends CanvasLayer
 ## Style : pack Dark Ages UI (cadre orné, parchemin, cases, onglets, barres), police Cinzel.
 ##
 ## Onglets : Équipe, Équipement, Objets, Précieux, Journal, Système.
-## ← → : changer d'onglet · Entrée ou ↓ : entrer dans l'onglet · Suppr : revenir, puis fermer.
+## ← → : changer d'onglet · Entrée : entrer dans l'onglet · Suppr : revenir, puis fermer.
 
 signal _tab_signal(action: String)
 signal _back
@@ -121,7 +121,7 @@ func _unhandled_input(event: InputEvent) -> void:
 		action = "left"
 	elif event.is_action_pressed("move_right") or event.is_action_pressed("ui_right"):
 		action = "right"
-	elif event.is_action_pressed("interact") or ListeMenu.is_accept(event) or event.is_action_pressed("move_down") or event.is_action_pressed("ui_down"):
+	elif event.is_action_pressed("interact") or ListeMenu.is_accept(event):
 		action = "enter"
 	if action != "":
 		get_viewport().set_input_as_handled()
