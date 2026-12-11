@@ -856,7 +856,7 @@ class JournalReader extends Node:
 			if is_instance_valid(scroll):
 				scroll.scroll_vertical += -70 if up else 70
 			get_viewport().set_input_as_handled()
-		elif event.is_action_pressed("close_menu") or event.is_action_pressed("ui_cancel") or ListeMenu.is_accept(event) or event.is_action_pressed("interact"):
+		elif event.is_action_pressed("close_menu") or event.is_action_pressed("ui_cancel") or event.is_action_pressed("ui_accept") or event.is_action_pressed("interact"):
 			get_viewport().set_input_as_handled()
 			Sons.play("retour")
 			done.emit()
