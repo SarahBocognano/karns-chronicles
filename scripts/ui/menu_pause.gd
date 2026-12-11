@@ -37,6 +37,7 @@ var tab := EQUIPE
 var _root: Control
 var _frame: Panel
 var _tabs_box: HBoxContainer
+var _hero_tabs_box: HBoxContainer     # onglets des personnages (affichés seulement dans Team)
 var _content: Control     # zone de la page : _view (dessin, redessiné à volonté) + listes par-dessus
 var _view: Control
 var _footer_left: Label
@@ -201,6 +202,10 @@ func _clear() -> void:
 	for c in _view.get_children():
 		_view.remove_child(c)
 		c.queue_free()
+	if _hero_tabs_box and _hero_tabs_box.get_parent() == _root:
+		_root.remove_child(_hero_tabs_box)
+		_hero_tabs_box.queue_free()
+		_hero_tabs_box = null
 
 ## Retire les listes posées par-dessus la page.
 func _drop_lists() -> void:
@@ -231,6 +236,8 @@ func _show_page(i: int) -> void:
 func _enter_page(i: int) -> bool:
 	var closed := false
 	match i:
+		EQUIPE:
+			await _team_loop()
 		EQUIPEMENT:
 			await _gear_loop()
 		OBJETS:
@@ -348,11 +355,13 @@ func _confirm(question: String) -> bool:
 
 # --- Équipe ---
 
+
 func _page_team() -> void:
 	var heroes := _heroes()
 	for k in heroes.size():
 		var x := 0.0 if heroes.size() > 1 else 395.0
 		_hero_card(heroes[k], Vector2(x + k * 790, 0))
+
 
 func _hero_card(h: String, pos: Vector2) -> void:
 	var card := _parchment(pos, Vector2(750, 640))
@@ -394,21 +403,249 @@ func _hero_card(h: String, pos: Vector2) -> void:
 	var skills := VBoxContainer.new()
 	skills.add_theme_constant_override("separation", 10)
 	skills.add_child(_ink("Signes" if h == "zylrak" else "Talents", 28, UiKit.INK_GOLD))
-	# Attaque simple
 	var attaque_box := VBoxContainer.new()
 	attaque_box.add_theme_constant_override("separation", 2)
 	attaque_box.add_child(_ink(Locales.get_text("attack"), 24))
-	attaque_box.add_child(_ink("Coup simple, un ennemi" if h == "zylrak" else "Un coup d'arc, un ennemi", 18, UiKit.INK_SOFT))
 	skills.add_child(attaque_box)
-	# Autres compétences
 	var list: Array = PlayerData.known_signs() if h == "zylrak" else BattleCatalog.TALENTS
 	for t in list:
-		var skill_box := VBoxContainer.new()
-		skill_box.add_theme_constant_override("separation", 2)
-		skill_box.add_child(_ink("%s   %d PM" % [t.nom, t.cout] if t.cout > 0 else t.nom, 24))
-		skill_box.add_child(_ink(t.desc, 18, UiKit.INK_SOFT))
-		skills.add_child(skill_box)
+		var t_text: String = "%s   %d PM" % [t.nom, t.cout] if t.cout > 0 else t.nom
+		skills.add_child(_ink(t_text, 24))
 	_place(card, skills, Vector2(400, 310))
+
+
+
+func _team_loop() -> void:
+	var heroes := _heroes()
+	if heroes.is_empty():
+		return
+	var hero_i := 0
+	while true:
+		_page_team_hero_selection(heroes, hero_i)
+		var action: String = await _team_choose_hero_action()
+		if action == "back":
+			return
+		elif action == "left":
+			hero_i = posmod(hero_i - 1, heroes.size())
+		elif action == "right":
+			hero_i = posmod(hero_i + 1, heroes.size())
+		elif action == "enter":
+			await _team_detail_loop(heroes[hero_i], heroes, hero_i)
+
+func _page_team_hero_selection(heroes: Array[String], selected_i: int) -> void:
+	_clear()
+	for k in heroes.size():
+		var x := 0.0 if heroes.size() > 1 else 395.0
+		var is_selected := k == selected_i
+		var card := _parchment(Vector2(x + k * 790, 0), Vector2(750, 640))
+		if is_selected:
+			var highlight := ColorRect.new()
+			highlight.color = Color(1, 1, 1, 0.1)
+			highlight.size = Vector2(750, 640)
+			card.add_child(highlight)
+		_place(card, _portrait(heroes[k], 200), Vector2(36, 36))
+		var name_line := HBoxContainer.new()
+		name_line.add_theme_constant_override("separation", 24)
+		name_line.add_child(_ink(_hero_name(heroes[k]), 42, UiKit.INK_GOLD))
+		name_line.add_child(_ink("Niv. %d" % PlayerData.level, 30))
+		_place(card, name_line, Vector2(260, 40))
+		if is_selected:
+			var hand := _ink("☞", 60, UiKit.GOLD)
+			_place(card, hand, Vector2(60, 520))
+		_place(card, _ink("Ashwarden de l'Ordre des Cendres" if heroes[k] == "zylrak" else "Archère", 22, UiKit.INK_SOFT), Vector2(262, 96))
+		if PlayerData.is_poisoned(heroes[k]):
+			_place(card, _ink("Empoisonné", 24, Color("#4f7a2a")), Vector2(600, 96))
+		var hp := _hp(heroes[k])
+		var mp := _mp(heroes[k])
+		var lvl := PlayerData.level
+		var xp_from := PlayerData.xp_for_level(lvl)
+		var xp_to := PlayerData.xp_for_level(lvl + 1)
+		var rows := [["PV", "%d / %d" % [hp.x, hp.y], float(hp.x) / hp.y, UiKit.DA_FILL_HP],
+			["PM", "%d / %d" % [mp.x, mp.y], float(mp.x) / mp.y, UiKit.DA_FILL_MP],
+			["XP", "%d / %d" % [PlayerData.xp, xp_to], float(PlayerData.xp - xp_from) / maxf(1.0, xp_to - xp_from), UiKit.DA_FILL_XP]]
+		for r in rows.size():
+			var y := 140.0 + r * 34
+			_place(card, _ink(rows[r][0], 24, UiKit.INK_GOLD), Vector2(262, y - 6))
+			_place(card, UiKit.da_bar(rows[r][2], rows[r][3], 300), Vector2(312, y + 4))
+			_place(card, _ink(rows[r][1], 22), Vector2(630, y - 4))
+		var div := UiKit.da_image(UiKit.DA_DIVIDER)
+		div.modulate = Color(0.45, 0.35, 0.2)
+		_place(card, div, Vector2((750 - UiKit.DA_DIVIDER.size.x * UiKit.DA) / 2.0, 262))
+		var grid := GridContainer.new()
+		grid.columns = 3
+		grid.add_theme_constant_override("h_separation", 18)
+		grid.add_theme_constant_override("v_separation", 6)
+		for s in _stats_of(heroes[k]):
+			grid.add_child(_ink(BattleCatalog.STAT_NAMES[s], 26, UiKit.INK_SOFT))
+			grid.add_child(_ink(str(PlayerData.stat(heroes[k], s)), 26))
+			var bonus := PlayerData.gear_bonus(heroes[k], s)
+			grid.add_child(_ink("(+%d)" % bonus if bonus > 0 else "", 22, UiKit.INK_GOLD))
+		_place(card, grid, Vector2(48, 310))
+
+class HeroChoiceInputHandler extends Node:
+	signal action_triggered(action: String)
+	func _ready() -> void:
+		process_mode = Node.PROCESS_MODE_ALWAYS
+	func _unhandled_input(event: InputEvent) -> void:
+		var action := ""
+		if event.is_action_pressed("close_menu") or event.is_action_pressed("ui_cancel"):
+			action = "back"
+		elif event.is_action_pressed("move_left") or event.is_action_pressed("ui_left"):
+			action = "left"
+		elif event.is_action_pressed("move_right") or event.is_action_pressed("ui_right"):
+			action = "right"
+		elif event.is_action_pressed("interact") or ListeMenu.is_accept(event):
+			action = "enter"
+		if action != "":
+			get_viewport().set_input_as_handled()
+			action_triggered.emit(action)
+			queue_free()
+
+func _team_choose_hero_action() -> String:
+	var handler := HeroChoiceInputHandler.new()
+	add_child(handler)
+	var result: String = await handler.action_triggered
+	return result
+
+func _team_detail_loop(h: String, heroes: Array[String], hero_i: int) -> void:
+	var current_hero := h
+	var current_hero_i := hero_i
+	while true:
+		var talents: Array[Dictionary] = PlayerData.known_signs() if current_hero == "zylrak" else BattleCatalog.TALENTS
+		_page_team_with_selection(current_hero, talents, -1, heroes, current_hero_i)
+		var action: String = await _team_choose_action()
+		if action == "back":
+			return
+		elif action == "left":
+			current_hero_i = posmod(current_hero_i - 1, heroes.size())
+			current_hero = heroes[current_hero_i]
+		elif action == "right":
+			current_hero_i = posmod(current_hero_i + 1, heroes.size())
+			current_hero = heroes[current_hero_i]
+
+func _page_team_with_selection(h: String, talents: Array[Dictionary], talent_index: int, heroes: Array[String], hero_i: int) -> void:
+	_clear()
+	var tabs_box := HBoxContainer.new()
+	tabs_box.add_theme_constant_override("separation", 10)
+	for i in heroes.size():
+		var tab := Panel.new()
+		var is_active := i == hero_i
+		tab.add_theme_stylebox_override("panel", UiKit.da_style(UiKit.DA_TAB_ACTIVE if is_active else UiKit.DA_TAB, 5))
+		tab.texture_filter = CanvasItem.TEXTURE_FILTER_NEAREST
+		tab.custom_minimum_size = Vector2(220, 58)
+		var label := UiKit.label(_hero_name(heroes[i]), 26, UiKit.GOLD.lightened(0.25) if is_active else UiKit.GREY)
+		label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+		label.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
+		label.size = tab.custom_minimum_size
+		tab.add_child(label)
+		tabs_box.add_child(tab)
+	_hero_tabs_box = tabs_box
+	var abs_pos := _frame.position + CONTENT_POS + Vector2(50, -20)
+	_place(_root, _hero_tabs_box, abs_pos)
+	_root.move_child(_hero_tabs_box, _root.get_child_count() - 1)
+	var card := _parchment(Vector2(0, 0), Vector2(1540, 640))
+	_place(card, _portrait(h, 150), Vector2(30, 70))
+	_place(card, _ink(_hero_name(h), 40, UiKit.INK_GOLD), Vector2(200, 90))
+	_place(card, _ink("Niv. %d" % PlayerData.level, 26), Vector2(202, 150))
+	_place(card, _ink("Ashwarden de l'Ordre des Cendres" if h == "zylrak" else "Archère", 22, UiKit.INK_SOFT), Vector2(202, 190))
+	if PlayerData.is_poisoned(h):
+		_place(card, _ink("Empoisonné", 24, Color("#4f7a2a")), Vector2(600, 96))
+	var hp := _hp(h)
+	var mp := _mp(h)
+	var lvl := PlayerData.level
+	var xp_from := PlayerData.xp_for_level(lvl)
+	var xp_to := PlayerData.xp_for_level(lvl + 1)
+	var rows := [["PV", "%d / %d" % [hp.x, hp.y], float(hp.x) / hp.y, UiKit.DA_FILL_HP],
+		["PM", "%d / %d" % [mp.x, mp.y], float(mp.x) / mp.y, UiKit.DA_FILL_MP],
+		["XP", "%d / %d" % [PlayerData.xp, xp_to], float(PlayerData.xp - xp_from) / maxf(1.0, xp_to - xp_from), UiKit.DA_FILL_XP]]
+	for r in rows.size():
+		var y := 140.0 + r * 34
+		_place(card, _ink(rows[r][0], 24, UiKit.INK_GOLD), Vector2(900, y - 6))
+		_place(card, UiKit.da_bar(rows[r][2], rows[r][3], 300), Vector2(950, y + 4))
+		_place(card, _ink(rows[r][1], 22), Vector2(1300, y - 4))
+	var div := UiKit.da_image(UiKit.DA_DIVIDER)
+	div.modulate = Color(0.45, 0.35, 0.2)
+	_place(card, div, Vector2((750 - UiKit.DA_DIVIDER.size.x * UiKit.DA) / 2.0, 262))
+	var grid := GridContainer.new()
+	grid.columns = 3
+	grid.add_theme_constant_override("h_separation", 18)
+	grid.add_theme_constant_override("v_separation", 6)
+	for s in _stats_of(h):
+		grid.add_child(_ink(BattleCatalog.STAT_NAMES[s], 26, UiKit.INK_SOFT))
+		grid.add_child(_ink(str(PlayerData.stat(h, s)), 26))
+		var bonus := PlayerData.gear_bonus(h, s)
+		grid.add_child(_ink("(+%d)" % bonus if bonus > 0 else "", 22, UiKit.INK_GOLD))
+	_place(card, grid, Vector2(48, 310))
+	var skills := VBoxContainer.new()
+	skills.add_theme_constant_override("separation", 6)
+	skills.add_child(_ink("Signes" if h == "zylrak" else "Talents", 28, UiKit.INK_GOLD))
+	var talents_grid := HBoxContainer.new()
+	talents_grid.add_theme_constant_override("separation", 24)
+	var col1 := VBoxContainer.new()
+	col1.add_theme_constant_override("separation", 10)
+	var col2 := VBoxContainer.new()
+	col2.add_theme_constant_override("separation", 10)
+	var attaque_box := VBoxContainer.new()
+	attaque_box.add_theme_constant_override("separation", 2)
+	attaque_box.add_child(_ink(Locales.get_text("attack"), 24, UiKit.TEXT))
+	attaque_box.add_child(_ink("Coup simple, un ennemi" if h == "zylrak" else "Un coup d'arc, un ennemi", 18, UiKit.INK_SOFT))
+	col1.add_child(attaque_box)
+	for i in talents.size():
+		var t: Dictionary = talents[i]
+		var t_box := VBoxContainer.new()
+		t_box.add_theme_constant_override("separation", 2)
+		var t_text: String = "%s   %d PM" % [t.nom, t.cout] if t.cout > 0 else t.nom
+		t_box.add_child(_ink(t_text, 24, UiKit.TEXT))
+		t_box.add_child(_ink(t.desc, 18, UiKit.INK_SOFT))
+		if i < (talents.size() + 1) / 2:
+			col1.add_child(t_box)
+		else:
+			col2.add_child(t_box)
+	talents_grid.add_child(col1)
+	talents_grid.add_child(col2)
+	skills.add_child(talents_grid)
+	_place(card, skills, Vector2(400, 310))
+
+class TeamInputHandler extends Node:
+	signal action_triggered(action: String)
+	func _ready() -> void:
+		process_mode = Node.PROCESS_MODE_ALWAYS
+	func _unhandled_input(event: InputEvent) -> void:
+		var action := ""
+		if event.is_action_pressed("close_menu") or event.is_action_pressed("ui_cancel"):
+			action = "back"
+		elif event.is_action_pressed("move_left") or event.is_action_pressed("ui_left"):
+			action = "left"
+		elif event.is_action_pressed("move_right") or event.is_action_pressed("ui_right"):
+			action = "right"
+		elif event.is_action_pressed("move_up") or event.is_action_pressed("ui_up"):
+			action = "up"
+		elif event.is_action_pressed("move_down") or event.is_action_pressed("ui_down"):
+			action = "down"
+		elif event.is_action_pressed("interact") or ListeMenu.is_accept(event):
+			action = "enter"
+		if action != "":
+			get_viewport().set_input_as_handled()
+			action_triggered.emit(action)
+			queue_free()
+
+func _team_choose_action() -> String:
+	var handler := TeamInputHandler.new()
+	add_child(handler)
+	var result: String = await handler.action_triggered
+	return result
+
+func _team_talent_description(h: String, talent_name: String, talent_desc: String) -> void:
+	_drop_lists()
+	_clear()
+	var popup := _parchment(Vector2(320, 200), Vector2(900, 400))
+	var title := _ink(talent_name, 36, UiKit.INK_GOLD)
+	_place(popup, title, Vector2(50, 30))
+	var desc := _ink(talent_desc, 28, UiKit.INK)
+	desc.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+	desc.size = Vector2(800, 250)
+	_place(popup, desc, Vector2(50, 100))
+	await _wait_back()
 
 # --- Équipement ---
 
@@ -788,7 +1025,7 @@ func _page_journal(index: int) -> void:
 	titles.add_theme_constant_override("separation", 14)
 	for k in quests.size():
 		titles.add_child(UiKit.label(quests[k].titre, 30, UiKit.TEXT if k == index else UiKit.GREY))
-	_place(_view, titles, Vector2(72, 70))
+	_place(_view, titles, Vector2(20, 70))
 	var q: Dictionary = quests[clampi(index, 0, quests.size() - 1)]
 	var scroll := ScrollContainer.new()
 	scroll.horizontal_scroll_mode = ScrollContainer.SCROLL_MODE_DISABLED
@@ -910,7 +1147,7 @@ func _page_system() -> void:
 	preview.add_theme_constant_override("separation", 12)
 	for k in SYSTEM.size():
 		preview.add_child(UiKit.label(SYSTEM[k], 32, UiKit.TEXT if k != 1 or Sauvegarde.has_any_save() else UiKit.GREY))
-	_place(_view, preview, Vector2(72, 80))
+	_place(_view, preview, Vector2(20, 80))
 
 ## true si le menu s'est fermé (partie chargée, écran titre ou reprise).
 func _system_loop() -> bool:
