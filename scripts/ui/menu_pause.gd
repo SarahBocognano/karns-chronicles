@@ -99,7 +99,7 @@ func _unhandled_input(event: InputEvent) -> void:
 		return
 	# Grimoire ouvert : SPACE ou DELETE/BACKSPACE ferme (ou revient en arrière si dans une page)
 	# Bloquer SPACE (physical_keycode 32) pour ne pas valider les menus
-	var is_space := event is InputEventKey and event.physical_keycode == 32
+	var is_space: bool = event is InputEventKey and (event as InputEventKey).physical_keycode == 32
 	if is_space or event.is_action_pressed("close_menu"):
 		get_viewport().set_input_as_handled()
 		if event.is_action_pressed("close_menu"):
