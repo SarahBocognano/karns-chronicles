@@ -35,7 +35,7 @@ const RED := Color("#e07a62")
 var is_open := false
 var tab := EQUIPE
 var _root: Control
-var _frame_just_opened := 0  # Évite que SPACE ne ferme le grimoire juste après l'avoir ouvert
+var _skip_space_close := false  # Évite que SPACE ne ferme le grimoire juste après l'avoir ouvert
 var _frame: Panel
 var _tabs_box: HBoxContainer
 var _content: Control     # zone de la page : _view (dessin, redessiné à volonté) + listes par-dessus
@@ -109,8 +109,8 @@ func _unhandled_input(event: InputEvent) -> void:
 				_back.emit()
 			else:
 				close()
-		elif is_space and get_tree().get_frame() != _frame_just_opened:
-			# SPACE : fermer (sauf si grimoire vient d'être ouvert cette frame)
+		elif is_space and not _skip_space_close:
+			# SPACE : fermer (sauf si grimoire vient d'être ouvert)
 			close()
 		return
 	if _focus != "tabs":
@@ -135,7 +135,8 @@ func _can_open() -> bool:
 
 func open() -> void:
 	is_open = true
-	_frame_just_opened = get_tree().get_frame()
+	_skip_space_close = true
+	call_deferred("set", "_skip_space_close", false)  # Réactive après cet événement
 	get_tree().paused = true
 	PlayerData.controls_locked = true
 	tab = EQUIPE
