@@ -92,7 +92,7 @@ func _unhandled_input(event: InputEvent) -> void:
 	# Gestion souris
 	if _mouse_enabled and event is InputEventMouseButton:
 		if event.pressed and event.button_index == MOUSE_BUTTON_LEFT:
-			var local_pos := to_local(event.position)
+			var local_pos: Vector2 = get_global_transform().affine_inverse() * event.position
 			var clicked_index := _get_index_at_position(local_pos)
 			if clicked_index >= 0:
 				get_viewport().set_input_as_handled()
@@ -104,7 +104,7 @@ func _unhandled_input(event: InputEvent) -> void:
 		return
 	# Gestion mouvement souris (hover)
 	if _mouse_enabled and event is InputEventMouseMotion:
-		var local_pos := to_local(event.position)
+		var local_pos: Vector2 = get_global_transform().affine_inverse() * event.position
 		var hovered_index := _get_index_at_position(local_pos)
 		if hovered_index >= 0 and hovered_index != index:
 			index = hovered_index
