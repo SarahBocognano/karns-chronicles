@@ -1,13 +1,15 @@
 extends Node
 
 ## Sauvegardes (autoload « Sauvegarde ») : 3 emplacements, un fichier JSON chacun dans
-## user://sauvegardes/. On peut sauvegarder partout depuis le menu (hors combat et hors scène).
+## user://sauvegardes/[UUID]/. Chaque utilisateur (navigateur) a un UUID unique qui isole
+## ses sauvegardes des autres. On peut sauvegarder partout depuis le menu (hors combat et hors scène).
 ## Une sauvegarde retient l'état de Zylrak et d'Ysolde (voir PlayerData.to_dict), la carte et
 ## la position exacte de Zylrak, le temps de jeu et la date.
 ## S'occupe aussi de la nouvelle partie et du retour à l'écran titre.
 
 const SLOTS := 3
 const DIR := "user://sauvegardes/"
+const PLAYER_ID_FILE := "user://player_id.txt"
 const VERSION := 1
 const TITLE_SCENE := "res://scenes/EcranTitre.tscn"
 ## Nouvelle partie : l'intro, puis Zylrak arrive au village par la route de la forêt et marche
@@ -42,11 +44,42 @@ const PLACES := {
 
 ## Dossier des sauvegardes (les tests en utilisent un autre).
 var dir := DIR
+## UUID unique pour ce joueur (isolement des sauvegardes par navigateur).
+var _player_id := ""
 ## État de départ (pour « Nouvelle partie »), pris au lancement du jeu.
 var _defaults := {}
 
 func _ready() -> void:
+	_player_id = _load_or_create_player_id()
+	dir = DIR + _player_id + "/"
 	_defaults = PlayerData.to_dict()
+
+## Génère un UUID v4 (aléatoire).
+static func _generate_uuid() -> String:
+	var uuid := ""
+	for i in range(32):
+		if i in [8, 12, 16, 20]:
+			uuid += "-"
+		uuid += "%x" % randi_range(0, 15)
+	return uuid
+
+## Charge l'UUID existant ou en génère un nouveau et le sauvegarde.
+func _load_or_create_player_id() -> String:
+	if FileAccess.file_exists(PLAYER_ID_FILE):
+		var content := FileAccess.get_file_as_string(PLAYER_ID_FILE)
+		if content.is_empty():
+			return _create_and_save_player_id()
+		return content.strip_edges()
+	return _create_and_save_player_id()
+
+func _create_and_save_player_id() -> String:
+	var id := _generate_uuid()
+	var f := FileAccess.open(PLAYER_ID_FILE, FileAccess.WRITE)
+	if f == null:
+		push_warning("Impossible de sauvegarder l'UUID joueur : %s" % error_string(FileAccess.get_open_error()))
+		return id
+	f.store_string(id)
+	return id
 
 func _process(delta: float) -> void:
 	# Le temps de jeu avance sur les cartes (pas sur l'écran titre, ni menu ouvert : l'arbre est en pause).
