@@ -164,8 +164,10 @@ func _run() -> void:
 		match action:
 			"left":
 				tab = posmod(tab - 1, tabs.size())
+				await get_tree().create_timer(0.15).timeout
 			"right":
 				tab = posmod(tab + 1, tabs.size())
+				await get_tree().create_timer(0.15).timeout
 			"close":
 				close()
 			"enter":

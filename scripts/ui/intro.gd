@@ -84,6 +84,7 @@ func _text_label(size: int, rect: Rect2) -> Label:
 	l.add_theme_constant_override("outline_size", 6)
 	l.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	l.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
+	l.autowrap_mode = TextServer.AUTOWRAP_WORD
 	l.position = rect.position
 	l.size = rect.size
 	l.modulate.a = 0.0

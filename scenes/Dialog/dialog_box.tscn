@@ -5,7 +5,7 @@
 [ext_resource type="Script" uid="uid://ck0mhy55uhjg2" path="res://scenes/Dialog/dialog_box.gd" id="1_q25dq"]
 [ext_resource type="Texture2D" uid="uid://b83aq7t4yhnx" path="res://assets/ui/image_dd73c3e9-removebg-preview.png" id="2_bgph5"]
 [ext_resource type="Script" uid="uid://bqtbivv6oqg84" path="res://scenes/Dialog/continue_arrow.gd" id="3_bjokd"]
-[ext_resource type="FontFile" uid="uid://qetvw6d7ohye" path="res://assets/fonts/DotGothic16-Regular.ttf" id="4_bgph5"]
+[ext_resource type="FontFile" uid="uid://cr2gqms01gsyt" path="res://assets/fonts/DotGothic16-Regular.ttf" id="6_q25dq"]
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_tafph"]
 texture = ExtResource("1_e2pbm")
@@ -75,11 +75,11 @@ script = ExtResource("3_bjokd")
 [node name="NameLabel" type="Label" parent="Root/Panel" unique_id=642102149]
 layout_mode = 0
 offset_left = 1.0
-offset_top = 4.0
 offset_right = 198.0
-offset_bottom = 27.0
+offset_bottom = 35.0
 theme_override_colors/font_color = Color(0.9098039, 0.8509804, 0.6901961, 1)
-theme_override_fonts/font = ExtResource("4_bgph5")
+theme_override_fonts/font = ExtResource("6_q25dq")
+theme_override_font_sizes/font_size = 24
 text = "Zylrak"
 horizontal_alignment = 1
 vertical_alignment = 1
@@ -97,7 +97,7 @@ grow_horizontal = 2
 grow_vertical = 2
 pivot_offset = Vector2(40, 50)
 theme_override_colors/default_color = Color(0.92941177, 0.9019608, 0.8392157, 1)
-theme_override_fonts/normal_font = ExtResource("4_bgph5")
-theme_override_fonts/bold_font = ExtResource("4_bgph5")
-theme_override_font_sizes/normal_font_size = 22
-theme_override_font_sizes/bold_font_size = 22
+theme_override_fonts/normal_font = ExtResource("6_q25dq")
+theme_override_fonts/bold_font = ExtResource("6_q25dq")
+theme_override_font_sizes/normal_font_size = 28
+theme_override_font_sizes/bold_font_size = 28
