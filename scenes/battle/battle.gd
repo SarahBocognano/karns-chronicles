@@ -1472,8 +1472,11 @@ func _distinct_names() -> int:
 		names[f.data.display_name] = true
 	return names.size()
 
+## Monstres dont le nom est féminin (« Une goule surgit ! ») ; les autres prennent « Un ».
+const FEMININE_FOES := ["Araignée", "Araignée géante", "Goule", "Goule des brumes"]
+
 func _with_article(name: String) -> String:
 	if Locales.get_locale() == "en":
 		var en := tr(name).to_lower()
 		return ("An " if en.left(1) in ["a", "e", "i", "o", "u"] else "A ") + en
-	return "Une " + name.to_lower() if name.ends_with("e") else "Un " + name.to_lower()
+	return ("Une " if name in FEMININE_FOES else "Un ") + name.to_lower()
