@@ -15,6 +15,12 @@
 [ext_resource type="Script" uid="uid://5dw03yihmhnb" path="res://scenes/maps/npc_dialogue.gd" id="12_qymji"]
 [ext_resource type="Script" uid="uid://d30cvftsqiqkj" path="res://scenes/Dialog/dialog_lines.gd" id="14_dtot8"]
 [ext_resource type="Texture2D" uid="uid://etwphlxbu6he" path="res://assets/sprites/characters/forgeron_spritesheet.png" id="15_dtot8"]
+[ext_resource type="Resource" uid="uid://b7c4hngk5als2" path="res://resources/dialogues/forgeron/grotte_fin.tres" id="conv_fin"]
+[ext_resource type="Resource" uid="uid://cq25rn4evkssg" path="res://resources/dialogues/forgeron/grotte_rappel.tres" id="conv_rappel"]
+[ext_resource type="Resource" uid="uid://reedyxjuibdq" path="res://resources/dialogues/forgeron/grotte_retour.tres" id="conv_retour"]
+[ext_resource type="Script" uid="uid://cr5skyw35upow" path="res://scenes/Dialog/dialogue_conversation.gd" id="conv_script"]
+[ext_resource type="Resource" uid="uid://cjhexlhr7lv75" path="res://resources/dialogues/forgeron/grotte_torche.tres" id="conv_torche"]
+[ext_resource type="AudioStream" uid="uid://chslk7g7tgi0m" path="res://assets/audio/musique/forge.wav" id="musique_carte"]
 [ext_resource type="Texture2D" uid="uid://cjanpgjy417vl" path="res://assets/portrait/forgeron_agace.tres" id="p_f_agace"]
 [ext_resource type="Texture2D" uid="uid://m5xvhlfx5vsw" path="res://assets/portrait/forgeron_boit.tres" id="p_f_boit"]
 [ext_resource type="Texture2D" uid="uid://b46lueihbj56a" path="res://assets/portrait/forgeron_colere.tres" id="p_f_colere"]
@@ -29,13 +35,7 @@
 [ext_resource type="Texture2D" uid="uid://ci4k1gnvpyv2b" path="res://assets/portrait/zylrak_fier.tres" id="p_z_fier"]
 [ext_resource type="Texture2D" uid="uid://da38gcltks54f" path="res://assets/portrait/zylrak_rire.tres" id="p_z_rire"]
 [ext_resource type="Texture2D" uid="uid://cpluhr7ep0qqy" path="res://assets/portrait/zylrak_sourire_en_coin.tres" id="p_z_sourire_en_coin"]
-[ext_resource type="AudioStream" uid="uid://chslk7g7tgi0m" path="res://assets/audio/musique/forge.wav" id="musique_carte"]
 
-[ext_resource type="Script" path="res://scenes/Dialog/dialogue_conversation.gd" id="conv_script"]
-[ext_resource type="Resource" path="res://resources/dialogues/forgeron/grotte_retour.tres" id="conv_retour"]
-[ext_resource type="Resource" path="res://resources/dialogues/forgeron/grotte_torche.tres" id="conv_torche"]
-[ext_resource type="Resource" path="res://resources/dialogues/forgeron/grotte_rappel.tres" id="conv_rappel"]
-[ext_resource type="Resource" path="res://resources/dialogues/forgeron/grotte_fin.tres" id="conv_fin"]
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_0ggv5"]
 texture = ExtResource("1_pppad")
 texture_region_size = Vector2i(32, 32)

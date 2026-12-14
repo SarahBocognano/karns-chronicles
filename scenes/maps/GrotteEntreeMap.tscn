@@ -7,7 +7,7 @@
 [ext_resource type="Texture2D" uid="uid://c5jdodxa8b04f" path="res://assets/sprites/tilesets/Caves/decorative.png" id="6_e0yu4"]
 [ext_resource type="Script" uid="uid://cd066m5563hct" path="res://scenes/maps/map_exit.gd" id="7_g7adf"]
 [ext_resource type="Script" uid="uid://b3vb5amsnb413" path="res://scenes/maps/grotte_scenario.gd" id="8_yjk6b"]
-[ext_resource type="Resource" path="res://resources/dialogues/grotte/arrivee_entree.tres" id="9_ttmiv"]
+[ext_resource type="Resource" uid="uid://c8yp0acaxr2sb" path="res://resources/dialogues/grotte/arrivee_entree.tres" id="9_ttmiv"]
 [ext_resource type="Script" uid="uid://d0o4v7vpl7d5c" path="res://scenes/maps/encounter_zone.gd" id="10_46vlu"]
 [ext_resource type="Script" uid="uid://b6rfqg4b2460u" path="res://scripts/battle/monster_data.gd" id="11_g7s7j"]
 [ext_resource type="Resource" path="res://resources/monsters/araignee.tres" id="12_hrqkk"]
