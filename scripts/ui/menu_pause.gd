@@ -28,13 +28,13 @@ func _get_tabs() -> Array:
 func _get_system() -> Array:
 	return [
 		Locales.get_text("save"),
-		Locales.get_text("language"),
 		Locales.get_text("load"),
 		Locales.get_text("title_screen"),
 		Locales.get_text("resume"),
+		Locales.get_text("language"),
 	]
 enum { EQUIPE, EQUIPEMENT, OBJETS, PRECIEUX, JOURNAL, SYSTEME }
-enum { SAVE, LANGUAGE, LOAD, TITLE, RESUME }
+enum { SAVE, LOAD, TITLE, RESUME, LANGUAGE }
 const FRAME_POS := Vector2(110, 150)
 const FRAME_SIZE := Vector2(1700, 830)
 const CONTENT_POS := Vector2(80, 76)      # dans le cadre
@@ -1149,8 +1149,8 @@ func _page_system() -> void:
 	_clear()
 	_place(_view, UiKit.label(Locales.get_text("tab_system"), 30, UiKit.GOLD), Vector2(20, 0))
 	var card := _parchment(Vector2(640, 0), Vector2(900, 640))
-	_place(card, _ink("Partie en cours", 32, UiKit.INK_GOLD), Vector2(56, 40))
-	var info := _ink("%s\nTemps de jeu : %s\nNiveau %d" % [Sauvegarde.place_name(), Sauvegarde.format_time(PlayerData.play_time), PlayerData.level], 26)
+	_place(card, _ink(Locales.get_text("game_in_progress"), 32, UiKit.INK_GOLD), Vector2(56, 40))
+	var info := _ink("%s\n%s : %s\n%s %d" % [Sauvegarde.place_name(), Locales.get_text("playtime"), Sauvegarde.format_time(PlayerData.play_time), Locales.get_text("level"), PlayerData.level], 26)
 	_place(card, info, Vector2(58, 100))
 	# aperçu : les commandes, sans la main
 	var system := _get_system()
@@ -1166,10 +1166,10 @@ func _system_loop() -> bool:
 	while true:
 		_page_system()
 		var system := _get_system()
-		var list := _list(system, Vector2(20, 80), [true, true, Sauvegarde.has_any_save(), true, true], false, 32)
+		var list := _list(system, Vector2(20, 80), [true, Sauvegarde.has_any_save(), true, true, true], false, 32)
 		list.text_color = Color(0, 0, 0, 0)
 		list.disabled_color = Color(0, 0, 0, 0)
-		list.set_entries(system, [true, true, Sauvegarde.has_any_save(), true, true])
+		list.set_entries(system, [true, Sauvegarde.has_any_save(), true, true, true])
 		list.index = cursor
 		var k := await list.choose()
 		list.queue_free()
@@ -1203,10 +1203,10 @@ func _language_selection() -> void:
 	var card := _parchment(Vector2(640, 0), Vector2(900, 640))
 	var current := Locales.get_locale()
 	var lang_text := Locales.get_text("french") if current == "fr" else Locales.get_text("english")
-	_place(card, _ink("Langue actuelle : %s" % lang_text, 32, UiKit.INK_GOLD), Vector2(56, 40))
+	_place(card, _ink("%s : %s" % [Locales.get_text("language"), lang_text], 32, UiKit.INK_GOLD), Vector2(56, 40))
 
 	var languages := [Locales.get_text("french"), Locales.get_text("english")]
-	var list := _list(languages, Vector2(20, 80), [true, true], false, 32)
+	var list := _list(languages, Vector2(100, 150), [true, true], false, 32)
 	var selected := 0 if current == "fr" else 1
 	list.index = selected
 	var k := await list.choose()

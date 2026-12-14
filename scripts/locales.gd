@@ -47,6 +47,9 @@ func _load_translations() -> void:
 			"load": "Charger",
 			"title_screen": "Écran titre",
 			"resume": "Reprendre",
+			"game_in_progress": "Partie en cours",
+			"playtime": "Temps de jeu",
+			"level": "Niveau",
 
 			# Combat
 			"attack": "Attaque",
@@ -86,6 +89,9 @@ func _load_translations() -> void:
 			"load": "Load",
 			"title_screen": "Title Screen",
 			"resume": "Resume",
+			"game_in_progress": "Game in Progress",
+			"playtime": "Play Time",
+			"level": "Level",
 
 			# Combat
 			"attack": "Attack",
