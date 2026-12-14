@@ -8,10 +8,10 @@
   --ember: #d9644a;
   --text: #ede6d6;
   --muted: #a8a091;
-  --radius: 10px;
+  --radius: 8px;
   --max: 1120px;
-  --serif: "Crimson Pro", Georgia, serif;
-  --title: "Cinzel", "Trajan Pro", Georgia, serif;
+  --serif: Georgia, serif;
+  --title: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
 }
 
 * { box-sizing: border-box; }
@@ -61,7 +61,7 @@ h3 { font-size: 1.2rem; letter-spacing: 0.02em; }
   transform: scale(1.04);
   animation: drift 40s ease-in-out infinite alternate;
 }
-@keyframes drift { to { transform: scale(1.1) translate(-1.5%, 1%); } }
+@keyframes drift { to { transform: scale(1.05) translate(-0.5%, 0.5%); } }
 @media (prefers-reduced-motion: reduce) { .hero__bg { animation: none; } }
 
 .nav {
@@ -97,8 +97,9 @@ h3 { font-size: 1.2rem; letter-spacing: 0.02em; }
 .hero h1 {
   font-size: clamp(2.6rem, 9vw, 5.4rem);
   color: var(--gold-bright);
-  text-shadow: 0 2px 0 #3b2a12, 0 0 40px rgba(217, 100, 74, 0.35);
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.5);
   letter-spacing: 0.02em;
+  font-weight: 700;
 }
 .hero__subtitle {
   font-family: var(--title);
@@ -113,7 +114,7 @@ h3 { font-size: 1.2rem; letter-spacing: 0.02em; }
   color: #ddd5c4;
   margin: 0 auto 2.2rem;
   max-width: 600px;
-  text-shadow: 0 1px 8px rgba(0, 0, 0, 0.8);
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.5);
 }
 .hero__actions { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
 
@@ -134,9 +135,10 @@ h3 { font-size: 1.2rem; letter-spacing: 0.02em; }
 .btn--primary {
   background: linear-gradient(180deg, var(--gold-bright), var(--gold));
   color: #24180a;
-  box-shadow: 0 6px 24px rgba(200, 161, 92, 0.35);
+  box-shadow: 0 4px 12px rgba(200, 161, 92, 0.25);
+  font-weight: 600;
 }
-.btn--primary:hover { color: #24180a; box-shadow: 0 8px 30px rgba(227, 194, 127, 0.5); }
+.btn--primary:hover { color: #24180a; box-shadow: 0 6px 16px rgba(227, 194, 127, 0.3); }
 .btn--ghost { border: 1px solid var(--line); color: var(--text); background: rgba(14, 16, 23, 0.45); }
 .btn--ghost:hover { border-color: var(--gold); color: var(--text); }
 
@@ -168,14 +170,13 @@ h3 { font-size: 1.2rem; letter-spacing: 0.02em; }
 .section--player { padding-top: 0; margin-top: -3rem; position: relative; }
 .player {
   aspect-ratio: 16 / 9;
-  /* Sans plein écran (iPhone, refus du navigateur), le jeu tient dans la hauteur de l'écran. */
   width: min(100%, calc(100svh * 16 / 9));
   margin-inline: auto;
   background: #000;
   border: 1px solid var(--line);
   border-radius: var(--radius);
   overflow: hidden;
-  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.6), 0 0 0 6px rgba(200, 161, 92, 0.06);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
 }
 .player iframe { width: 100%; height: 100%; border: 0; display: block; }
 .player__poster { position: relative; width: 100%; height: 100%; }
@@ -211,11 +212,11 @@ h3 { font-size: 1.2rem; letter-spacing: 0.02em; }
   border-radius: 50%;
   fill: #24180a;
   background: linear-gradient(180deg, var(--gold-bright), var(--gold));
-  box-shadow: 0 0 0 10px rgba(200, 161, 92, 0.18), 0 10px 40px rgba(0, 0, 0, 0.6);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
   transition: transform 0.15s, box-shadow 0.15s;
 }
 .player__start:hover svg,
-.player__start:focus-visible svg { transform: scale(1.06); box-shadow: 0 0 0 14px rgba(200, 161, 92, 0.25), 0 10px 40px rgba(0, 0, 0, 0.6); }
+.player__start:focus-visible svg { transform: scale(1.05); box-shadow: 0 6px 20px rgba(0, 0, 0, 0.5); }
 .player__note {
   position: absolute;
   left: 0; right: 0; bottom: 1rem;
@@ -289,13 +290,12 @@ h3 { font-size: 1.2rem; letter-spacing: 0.02em; }
 @media (max-width: 960px) { .features { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 520px) { .features { grid-template-columns: 1fr; } }
 .features li {
-  background: var(--night-2);
+  background: rgba(26, 31, 44, 0.5);
   border: 1px solid var(--line);
   border-radius: var(--radius);
   padding: 1.3rem;
 }
-.features__icon { font-size: 1.6rem; display: block; margin-bottom: 0.6rem; }
-.features h3 { color: var(--gold-bright); margin-bottom: 0.4rem; font-size: 1.05rem; }
+.features h3 { color: var(--gold-bright); margin-bottom: 0.4rem; font-size: 1.1rem; font-weight: 600; }
 .features p { margin: 0; color: var(--muted); font-size: 1.05rem; line-height: 1.5; }
 
 .gallery {
