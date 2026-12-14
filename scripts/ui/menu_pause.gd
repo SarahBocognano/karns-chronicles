@@ -24,7 +24,17 @@ func _get_tabs() -> Array:
 		Locales.get_text("tab_journal"),
 		Locales.get_text("tab_system"),
 	]
+
+func _get_system() -> Array:
+	return [
+		Locales.get_text("save"),
+		Locales.get_text("language"),
+		Locales.get_text("load"),
+		Locales.get_text("title_screen"),
+		Locales.get_text("resume"),
+	]
 enum { EQUIPE, EQUIPEMENT, OBJETS, PRECIEUX, JOURNAL, SYSTEME }
+enum { SAVE, LANGUAGE, LOAD, TITLE, RESUME }
 const FRAME_POS := Vector2(110, 150)
 const FRAME_SIZE := Vector2(1700, 830)
 const CONTENT_POS := Vector2(80, 76)      # dans le cadre
@@ -1135,8 +1145,6 @@ func _journal_loop() -> void:
 
 # --- Système ---
 
-const SYSTEM := ["Sauvegarder", "Charger", "Écran titre", "Reprendre"]
-
 func _page_system() -> void:
 	_clear()
 	_place(_view, UiKit.label(Locales.get_text("tab_system"), 30, UiKit.GOLD), Vector2(20, 0))
@@ -1145,10 +1153,11 @@ func _page_system() -> void:
 	var info := _ink("%s\nTemps de jeu : %s\nNiveau %d" % [Sauvegarde.place_name(), Sauvegarde.format_time(PlayerData.play_time), PlayerData.level], 26)
 	_place(card, info, Vector2(58, 100))
 	# aperçu : les commandes, sans la main
+	var system := _get_system()
 	var preview := VBoxContainer.new()
 	preview.add_theme_constant_override("separation", 12)
-	for k in SYSTEM.size():
-		preview.add_child(UiKit.label(SYSTEM[k], 32, UiKit.TEXT if k != 1 or Sauvegarde.has_any_save() else UiKit.GREY))
+	for k in system.size():
+		preview.add_child(UiKit.label(system[k], 32, UiKit.TEXT if k != LOAD or Sauvegarde.has_any_save() else UiKit.GREY))
 	_place(_view, preview, Vector2(20, 80))
 
 ## true si le menu s'est fermé (partie chargée, écran titre ou reprise).
@@ -1156,10 +1165,11 @@ func _system_loop() -> bool:
 	var cursor := 0
 	while true:
 		_page_system()
-		var list := _list(SYSTEM, Vector2(20, 80), [true, Sauvegarde.has_any_save(), true, true], false, 32)
+		var system := _get_system()
+		var list := _list(system, Vector2(20, 80), [true, true, Sauvegarde.has_any_save(), true, true], false, 32)
 		list.text_color = Color(0, 0, 0, 0)
 		list.disabled_color = Color(0, 0, 0, 0)
-		list.set_entries(SYSTEM, [true, Sauvegarde.has_any_save(), true, true])
+		list.set_entries(system, [true, true, Sauvegarde.has_any_save(), true, true])
 		list.index = cursor
 		var k := await list.choose()
 		list.queue_free()
@@ -1168,21 +1178,44 @@ func _system_loop() -> bool:
 		match k:
 			-1:
 				return false
-			0:
+			SAVE:
 				await _save_screen()
-			1:
+			LANGUAGE:
+				await _language_selection()
+			LOAD:
 				if await _load_screen():
 					return true
-			2:
+			TITLE:
 				if await _confirm("Retourner à l'écran titre ? Ce qui n'est pas sauvegardé sera perdu."):
 					close()
 					PlayerData.controls_locked = true
 					Sauvegarde.to_title()
 					return true
-			3:
+			RESUME:
 				close()
 				return true
 	return false
+
+func _language_selection() -> void:
+	_drop_lists()
+	_clear()
+	_place(_view, UiKit.label(Locales.get_text("language"), 30, UiKit.GOLD), Vector2(20, 0))
+	var card := _parchment(Vector2(640, 0), Vector2(900, 640))
+	var current := Locales.get_locale()
+	var lang_text := Locales.get_text("french") if current == "fr" else Locales.get_text("english")
+	_place(card, _ink("Langue actuelle : %s" % lang_text, 32, UiKit.INK_GOLD), Vector2(56, 40))
+
+	var languages := [Locales.get_text("french"), Locales.get_text("english")]
+	var list := _list(languages, Vector2(20, 80), [true, true], false, 32)
+	var selected := 0 if current == "fr" else 1
+	list.index = selected
+	var k := await list.choose()
+	list.queue_free()
+
+	if k >= 0 and k != selected:
+		var new_locale := "fr" if k == 0 else "en"
+		Locales.set_locale(new_locale)
+		Sons.play("ouvrir")
 
 func _slot_list(title: String, only_used: bool, start: int) -> ListeMenu:
 	_drop_lists()

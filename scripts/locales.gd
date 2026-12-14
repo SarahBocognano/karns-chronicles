@@ -7,15 +7,22 @@ var _current_locale: String = "en"
 var _translations: Dictionary = {}
 
 func _ready() -> void:
-	_detect_locale()
 	_load_translations()
+	_detect_locale()
 
 func _detect_locale() -> void:
-	var system_locale: String = OS.get_locale()
-	if system_locale.begins_with("fr"):
-		_current_locale = "fr"
+	# Si l'utilisateur a une préférence sauvegardée, l'utiliser
+	if PlayerData.preferred_locale != "":
+		_current_locale = PlayerData.preferred_locale
 	else:
-		_current_locale = "en"
+		# Sinon, détecter la langue du système
+		var system_locale: String = OS.get_locale()
+		if system_locale.begins_with("fr"):
+			_current_locale = "fr"
+		else:
+			_current_locale = "en"
+		# Sauvegarder le choix auto-détecté
+		PlayerData.preferred_locale = _current_locale
 	print("Locale detected: %s" % _current_locale)
 
 func _load_translations() -> void:
@@ -33,6 +40,13 @@ func _load_translations() -> void:
 			"precious_items": "Objets précieux",
 			"equipment_slot": "Équipement · %s",
 			"item_in_reserve": "Objet · %d en réserve",
+			"language": "Langue",
+			"french": "Français",
+			"english": "English",
+			"save": "Sauvegarder",
+			"load": "Charger",
+			"title_screen": "Écran titre",
+			"resume": "Reprendre",
 
 			# Combat
 			"attack": "Attaque",
@@ -65,6 +79,13 @@ func _load_translations() -> void:
 			"precious_items": "Precious Items",
 			"equipment_slot": "Equipment · %s",
 			"item_in_reserve": "Item · %d in reserve",
+			"language": "Language",
+			"french": "Français",
+			"english": "English",
+			"save": "Save",
+			"load": "Load",
+			"title_screen": "Title Screen",
+			"resume": "Resume",
 
 			# Combat
 			"attack": "Attack",
@@ -103,6 +124,7 @@ func get_locale() -> String:
 func set_locale(locale: String) -> void:
 	if locale in _translations:
 		_current_locale = locale
+		PlayerData.preferred_locale = locale
 		print("Locale changed to: %s" % _current_locale)
 	else:
 		push_error("Unsupported locale: %s" % locale)
