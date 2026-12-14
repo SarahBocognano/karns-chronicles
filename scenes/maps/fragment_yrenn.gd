@@ -89,11 +89,11 @@ func _pick_up() -> void:
 	PlayerData.controls_locked = true
 	var cs := Cutscene.new()
 	get_tree().current_scene.add_child(cs)
-	var lines: Array[DialogueLine] = [_line("Zylrak", "zylrak_reflexion", "Un éclat de pierre, gravé d'%s... Il brille d'une drôle de lueur bleue." % ENGRAVED[symbol])]
+	var lines: Array[DialogueLine] = [_line("Zylrak", "zylrak_reflexion", tr("Un éclat de pierre, gravé d'%s... Il brille d'une drôle de lueur bleue.") % tr(ENGRAVED[symbol]))]
 	PlayerData.set_flag(flag_for(symbol), true)
 	var n := found_count()
 	if n < SYMBOLS.size():
-		lines.append(_line("Zylrak", "zylrak_normal", "Et de %d. Il en reste %d à trouver pour les encoches de la porte." % [n, SYMBOLS.size() - n]))
+		lines.append(_line("Zylrak", "zylrak_normal", tr("Et de %d. Il en reste %d à trouver pour les encoches de la porte.") % [n, SYMBOLS.size() - n]))
 	else:
 		lines.append(_line("Ysolde", "ysolde_sourire", "C'est la dernière ! Retournons à la porte du temple."))
 	await cs.say(lines)

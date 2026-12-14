@@ -51,7 +51,7 @@ func _ready() -> void:
 	_view.draw.connect(_draw_controls)
 	add_child(_view)
 	# Indicateur de grimoire sur PC
-	_grimoire_hint = UiKit.label("Espace : Grimoire", 24, TEXT)
+	_grimoire_hint = UiKit.label(tr("Espace : Grimoire"), 24, TEXT)
 	_grimoire_hint.add_theme_color_override("font_color", GOLD)
 	_grimoire_hint.add_theme_color_override("font_outline_color", Color(0.02, 0.02, 0.03, 0.9))
 	_grimoire_hint.add_theme_constant_override("outline_size", 4)
@@ -64,9 +64,10 @@ func _ready() -> void:
 
 ## Aide à l'écran adaptée aux contrôles : au tactile, « Entrée » devient A et « Suppr » devient B.
 func hint(text: String) -> String:
+	text = tr(text)
 	if not _active:
 		return text
-	return text.replace("Entrée", "A").replace("Suppr", "B")
+	return text.replace("Entrée", "A").replace("Suppr", "B").replace("Enter", "A").replace("Del", "B")
 
 func _set_active(on: bool) -> void:
 	if on == _active:
@@ -223,8 +224,8 @@ func _draw_controls() -> void:
 	var size := _screen_size()
 	if _portrait():
 		_view.draw_rect(Rect2(Vector2.ZERO, size), Color(0.02, 0.02, 0.04, 0.92))
-		_text("Tourne ton appareil", size / 2.0 - Vector2(0, 30), 64, GOLD)
-		_text("pour jouer en paysage", size / 2.0 + Vector2(0, 50), 44, TEXT)
+		_text(tr("Tourne ton appareil"), size / 2.0 - Vector2(0, 30), 64, GOLD)
+		_text(tr("pour jouer en paysage"), size / 2.0 + Vector2(0, 50), 44, TEXT)
 		return
 	# Croix
 	_view.draw_circle(_pad_center, PAD_RADIUS, FILL)
@@ -246,11 +247,12 @@ func _draw_controls() -> void:
 		_view.draw_arc(b["pos"], b["radius"], 0.0, TAU, 48, Color(GOLD, 0.55), 2.0, true)
 		var fs := 40 if b["radius"] >= BUTTON_RADIUS else 18
 		# Le libellé tient dans le rond (« Grimoire » est plus long que « Carte »).
-		var w := FONT.get_string_size(b["label"], HORIZONTAL_ALIGNMENT_LEFT, -1, fs).x
+		var label: String = tr(b["label"])
+		var w := FONT.get_string_size(label, HORIZONTAL_ALIGNMENT_LEFT, -1, fs).x
 		var room: float = b["radius"] * 1.7
 		if w > room:
 			fs = int(fs * room / w)
-		_text(b["label"], b["pos"], fs, Color(TEXT, 0.9))
+		_text(label, b["pos"], fs, Color(TEXT, 0.9))
 
 func _text(s: String, center: Vector2, font_size: int, color: Color) -> void:
 	var w := FONT.get_string_size(s, HORIZONTAL_ALIGNMENT_LEFT, -1, font_size)

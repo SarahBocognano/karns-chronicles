@@ -17,21 +17,21 @@ const PORTRAITS := {
 
 func _get_tabs() -> Array:
 	return [
-		Locales.get_text("tab_team"),
-		Locales.get_text("tab_equipment"),
-		Locales.get_text("tab_items"),
-		Locales.get_text("tab_treasures"),
-		Locales.get_text("tab_journal"),
-		Locales.get_text("tab_system"),
+		tr("Équipe"),
+		tr("Équipement"),
+		tr("Objets"),
+		tr("Précieux"),
+		tr("Journal"),
+		tr("Système"),
 	]
 
 func _get_system() -> Array:
 	return [
-		Locales.get_text("save"),
-		Locales.get_text("load"),
-		Locales.get_text("title_screen"),
-		Locales.get_text("resume"),
-		Locales.get_text("language"),
+		tr("Sauvegarder"),
+		tr("Charger"),
+		tr("Écran titre"),
+		tr("Reprendre"),
+		tr("Langue"),
 	]
 enum { EQUIPE, EQUIPEMENT, OBJETS, PRECIEUX, JOURNAL, SYSTEME }
 enum { SAVE, LOAD, TITLE, RESUME, LANGUAGE }
@@ -168,7 +168,7 @@ func _run() -> void:
 		_focus = "tabs"
 		_draw_tabs()
 		_show_page(tab)
-		_footer_right.text = Tactile.hint("← →  onglets      Entrée  ouvrir      Suppr  fermer")
+		_footer_right.text = Tactile.hint(tr("← →  onglets      Entrée  ouvrir      Suppr  fermer"))
 		var action: String = await _tab_signal
 		var tabs := _get_tabs()
 		match action:
@@ -182,7 +182,7 @@ func _run() -> void:
 				close()
 			"enter":
 				_focus = "page"
-				_footer_right.text = Tactile.hint("Flèches  choisir      Entrée  valider      Suppr  revenir")
+				_footer_right.text = Tactile.hint(tr("Flèches  choisir      Entrée  valider      Suppr  revenir"))
 				if await _enter_page(tab):
 					return   # partie chargée, écran titre ou reprise
 
@@ -207,7 +207,7 @@ func _draw_tabs() -> void:
 			orn.position = Vector2((220 - UiKit.DA_TAB_ORNAMENT.size.x * UiKit.DA) / 2.0, -22)
 			t.add_child(orn)
 		_tabs_box.add_child(t)
-	_footer_left.text = "%s      ·      %s      ·      %d écus" % [Sauvegarde.place_name(), Sauvegarde.format_time(PlayerData.play_time), PlayerData.ecus]
+	_footer_left.text = tr("%s      ·      %s      ·      %d écus") % [tr(Sauvegarde.place_name()), Sauvegarde.format_time(PlayerData.play_time), PlayerData.ecus]
 
 ## Efface le dessin de la page (les listes posées par-dessus restent).
 func _clear() -> void:
@@ -359,7 +359,7 @@ func _confirm(question: String) -> bool:
 	q.position = Vector2(50, 50)
 	q.size = Vector2(800, 120)
 	p.add_child(q)
-	var yes_no := _list(["Oui", "Non"], Vector2(320 + 380, 160 + 180), [], true)
+	var yes_no := _list([tr("Oui"), tr("Non")], Vector2(320 + 380, 160 + 180), [], true)
 	yes_no.index = 1
 	var ok := await yes_no.choose() == 0
 	yes_no.queue_free()
@@ -381,19 +381,19 @@ func _hero_card(h: String, pos: Vector2) -> void:
 	var name_line := HBoxContainer.new()
 	name_line.add_theme_constant_override("separation", 24)
 	name_line.add_child(_ink(_hero_name(h), 42, UiKit.INK_GOLD))
-	name_line.add_child(_ink("Niv. %d" % PlayerData.level, 30))
+	name_line.add_child(_ink(tr("Niv. %d") % PlayerData.level, 30))
 	_place(card, name_line, Vector2(260, 40))
-	_place(card, _ink("Ashwarden de l'Ordre des Cendres" if h == "zylrak" else "Archère", 22, UiKit.INK_SOFT), Vector2(262, 96))
+	_place(card, _ink(tr("Ashwarden de l'Ordre des Cendres") if h == "zylrak" else tr("Archère"), 22, UiKit.INK_SOFT), Vector2(262, 96))
 	if PlayerData.is_poisoned(h):
-		_place(card, _ink("Empoisonné", 24, Color("#4f7a2a")), Vector2(600, 96))
+		_place(card, _ink(tr("Empoisonné"), 24, Color("#4f7a2a")), Vector2(600, 96))
 	var hp := _hp(h)
 	var mp := _mp(h)
 	var lvl := PlayerData.level
 	var xp_from := PlayerData.xp_for_level(lvl)
 	var xp_to := PlayerData.xp_for_level(lvl + 1)
-	var rows := [["PV", "%d / %d" % [hp.x, hp.y], float(hp.x) / hp.y, UiKit.DA_FILL_HP],
-		["PM", "%d / %d" % [mp.x, mp.y], float(mp.x) / mp.y, UiKit.DA_FILL_MP],
-		["XP", "%d / %d" % [PlayerData.xp, xp_to], float(PlayerData.xp - xp_from) / maxf(1.0, xp_to - xp_from), UiKit.DA_FILL_XP]]
+	var rows := [[tr("PV"), "%d / %d" % [hp.x, hp.y], float(hp.x) / hp.y, UiKit.DA_FILL_HP],
+		[tr("PM"), "%d / %d" % [mp.x, mp.y], float(mp.x) / mp.y, UiKit.DA_FILL_MP],
+		[tr("XP"), "%d / %d" % [PlayerData.xp, xp_to], float(PlayerData.xp - xp_from) / maxf(1.0, xp_to - xp_from), UiKit.DA_FILL_XP]]
 	for r in rows.size():
 		var y := 140.0 + r * 34
 		_place(card, _ink(rows[r][0], 24, UiKit.INK_GOLD), Vector2(262, y - 6))
@@ -407,21 +407,21 @@ func _hero_card(h: String, pos: Vector2) -> void:
 	grid.add_theme_constant_override("h_separation", 18)
 	grid.add_theme_constant_override("v_separation", 6)
 	for s in _stats_of(h):
-		grid.add_child(_ink(BattleCatalog.STAT_NAMES[s], 26, UiKit.INK_SOFT))
+		grid.add_child(_ink(tr(BattleCatalog.STAT_NAMES[s]), 26, UiKit.INK_SOFT))
 		grid.add_child(_ink(str(PlayerData.stat(h, s)), 26))
 		var bonus := PlayerData.gear_bonus(h, s)
 		grid.add_child(_ink("(+%d)" % bonus if bonus > 0 else "", 22, UiKit.INK_GOLD))
 	_place(card, grid, Vector2(48, 310))
 	var skills := VBoxContainer.new()
 	skills.add_theme_constant_override("separation", 10)
-	skills.add_child(_ink("Signes" if h == "zylrak" else "Talents", 28, UiKit.INK_GOLD))
+	skills.add_child(_ink(tr("Signes") if h == "zylrak" else tr("Talents"), 28, UiKit.INK_GOLD))
 	var attaque_box := VBoxContainer.new()
 	attaque_box.add_theme_constant_override("separation", 2)
-	attaque_box.add_child(_ink(Locales.get_text("attack"), 24))
+	attaque_box.add_child(_ink(tr("Attaque"), 24))
 	skills.add_child(attaque_box)
 	var list: Array = PlayerData.known_signs() if h == "zylrak" else BattleCatalog.TALENTS
 	for t in list:
-		var t_text: String = "%s   %d PM" % [t.nom, t.cout] if t.cout > 0 else t.nom
+		var t_text: String = tr("%s   %d PM") % [tr(t.nom), t.cout] if t.cout > 0 else tr(t.nom)
 		skills.add_child(_ink(t_text, 24))
 	_place(card, skills, Vector2(400, 310))
 
@@ -459,22 +459,22 @@ func _page_team_hero_selection(heroes: Array[String], selected_i: int) -> void:
 		var name_line := HBoxContainer.new()
 		name_line.add_theme_constant_override("separation", 24)
 		name_line.add_child(_ink(_hero_name(heroes[k]), 42, UiKit.INK_GOLD))
-		name_line.add_child(_ink("Niv. %d" % PlayerData.level, 30))
+		name_line.add_child(_ink(tr("Niv. %d") % PlayerData.level, 30))
 		_place(card, name_line, Vector2(260, 40))
 		if is_selected:
 			var hand := _ink("☞", 60, UiKit.GOLD)
 			_place(card, hand, Vector2(60, 520))
-		_place(card, _ink("Ashwarden de l'Ordre des Cendres" if heroes[k] == "zylrak" else "Archère", 22, UiKit.INK_SOFT), Vector2(262, 96))
+		_place(card, _ink(tr("Ashwarden de l'Ordre des Cendres") if heroes[k] == "zylrak" else tr("Archère"), 22, UiKit.INK_SOFT), Vector2(262, 96))
 		if PlayerData.is_poisoned(heroes[k]):
-			_place(card, _ink("Empoisonné", 24, Color("#4f7a2a")), Vector2(600, 96))
+			_place(card, _ink(tr("Empoisonné"), 24, Color("#4f7a2a")), Vector2(600, 96))
 		var hp := _hp(heroes[k])
 		var mp := _mp(heroes[k])
 		var lvl := PlayerData.level
 		var xp_from := PlayerData.xp_for_level(lvl)
 		var xp_to := PlayerData.xp_for_level(lvl + 1)
-		var rows := [["PV", "%d / %d" % [hp.x, hp.y], float(hp.x) / hp.y, UiKit.DA_FILL_HP],
-			["PM", "%d / %d" % [mp.x, mp.y], float(mp.x) / mp.y, UiKit.DA_FILL_MP],
-			["XP", "%d / %d" % [PlayerData.xp, xp_to], float(PlayerData.xp - xp_from) / maxf(1.0, xp_to - xp_from), UiKit.DA_FILL_XP]]
+		var rows := [[tr("PV"), "%d / %d" % [hp.x, hp.y], float(hp.x) / hp.y, UiKit.DA_FILL_HP],
+			[tr("PM"), "%d / %d" % [mp.x, mp.y], float(mp.x) / mp.y, UiKit.DA_FILL_MP],
+			[tr("XP"), "%d / %d" % [PlayerData.xp, xp_to], float(PlayerData.xp - xp_from) / maxf(1.0, xp_to - xp_from), UiKit.DA_FILL_XP]]
 		for r in rows.size():
 			var y := 140.0 + r * 34
 			_place(card, _ink(rows[r][0], 24, UiKit.INK_GOLD), Vector2(262, y - 6))
@@ -488,7 +488,7 @@ func _page_team_hero_selection(heroes: Array[String], selected_i: int) -> void:
 		grid.add_theme_constant_override("h_separation", 18)
 		grid.add_theme_constant_override("v_separation", 6)
 		for s in _stats_of(heroes[k]):
-			grid.add_child(_ink(BattleCatalog.STAT_NAMES[s], 26, UiKit.INK_SOFT))
+			grid.add_child(_ink(tr(BattleCatalog.STAT_NAMES[s]), 26, UiKit.INK_SOFT))
 			grid.add_child(_ink(str(PlayerData.stat(heroes[k], s)), 26))
 			var bonus := PlayerData.gear_bonus(heroes[k], s)
 			grid.add_child(_ink("(+%d)" % bonus if bonus > 0 else "", 22, UiKit.INK_GOLD))
@@ -558,18 +558,18 @@ func _page_team_with_selection(h: String, talents: Array[Dictionary], talent_ind
 	var card := _parchment(Vector2(0, 0), Vector2(1540, 640))
 	_place(card, _portrait(h, 150), Vector2(30, 70))
 	_place(card, _ink(_hero_name(h), 40, UiKit.INK_GOLD), Vector2(200, 90))
-	_place(card, _ink("Niv. %d" % PlayerData.level, 26), Vector2(202, 150))
-	_place(card, _ink("Ashwarden de l'Ordre des Cendres" if h == "zylrak" else "Archère", 22, UiKit.INK_SOFT), Vector2(202, 190))
+	_place(card, _ink(tr("Niv. %d") % PlayerData.level, 26), Vector2(202, 150))
+	_place(card, _ink(tr("Ashwarden de l'Ordre des Cendres") if h == "zylrak" else tr("Archère"), 22, UiKit.INK_SOFT), Vector2(202, 190))
 	if PlayerData.is_poisoned(h):
-		_place(card, _ink("Empoisonné", 24, Color("#4f7a2a")), Vector2(600, 96))
+		_place(card, _ink(tr("Empoisonné"), 24, Color("#4f7a2a")), Vector2(600, 96))
 	var hp := _hp(h)
 	var mp := _mp(h)
 	var lvl := PlayerData.level
 	var xp_from := PlayerData.xp_for_level(lvl)
 	var xp_to := PlayerData.xp_for_level(lvl + 1)
-	var rows := [["PV", "%d / %d" % [hp.x, hp.y], float(hp.x) / hp.y, UiKit.DA_FILL_HP],
-		["PM", "%d / %d" % [mp.x, mp.y], float(mp.x) / mp.y, UiKit.DA_FILL_MP],
-		["XP", "%d / %d" % [PlayerData.xp, xp_to], float(PlayerData.xp - xp_from) / maxf(1.0, xp_to - xp_from), UiKit.DA_FILL_XP]]
+	var rows := [[tr("PV"), "%d / %d" % [hp.x, hp.y], float(hp.x) / hp.y, UiKit.DA_FILL_HP],
+		[tr("PM"), "%d / %d" % [mp.x, mp.y], float(mp.x) / mp.y, UiKit.DA_FILL_MP],
+		[tr("XP"), "%d / %d" % [PlayerData.xp, xp_to], float(PlayerData.xp - xp_from) / maxf(1.0, xp_to - xp_from), UiKit.DA_FILL_XP]]
 	for r in rows.size():
 		var y := 140.0 + r * 34
 		_place(card, _ink(rows[r][0], 24, UiKit.INK_GOLD), Vector2(900, y - 6))
@@ -583,14 +583,14 @@ func _page_team_with_selection(h: String, talents: Array[Dictionary], talent_ind
 	grid.add_theme_constant_override("h_separation", 18)
 	grid.add_theme_constant_override("v_separation", 6)
 	for s in _stats_of(h):
-		grid.add_child(_ink(BattleCatalog.STAT_NAMES[s], 26, UiKit.INK_SOFT))
+		grid.add_child(_ink(tr(BattleCatalog.STAT_NAMES[s]), 26, UiKit.INK_SOFT))
 		grid.add_child(_ink(str(PlayerData.stat(h, s)), 26))
 		var bonus := PlayerData.gear_bonus(h, s)
 		grid.add_child(_ink("(+%d)" % bonus if bonus > 0 else "", 22, UiKit.INK_GOLD))
 	_place(card, grid, Vector2(48, 310))
 	var skills := VBoxContainer.new()
 	skills.add_theme_constant_override("separation", 6)
-	skills.add_child(_ink("Signes" if h == "zylrak" else "Talents", 28, UiKit.INK_GOLD))
+	skills.add_child(_ink(tr("Signes") if h == "zylrak" else tr("Talents"), 28, UiKit.INK_GOLD))
 	var talents_grid := HBoxContainer.new()
 	talents_grid.add_theme_constant_override("separation", 24)
 	var col1 := VBoxContainer.new()
@@ -599,16 +599,16 @@ func _page_team_with_selection(h: String, talents: Array[Dictionary], talent_ind
 	col2.add_theme_constant_override("separation", 10)
 	var attaque_box := VBoxContainer.new()
 	attaque_box.add_theme_constant_override("separation", 2)
-	attaque_box.add_child(_ink(Locales.get_text("attack"), 24, UiKit.TEXT))
-	attaque_box.add_child(_ink("Coup simple, un ennemi" if h == "zylrak" else "Un coup d'arc, un ennemi", 18, UiKit.INK_SOFT))
+	attaque_box.add_child(_ink(tr("Attaque"), 24, UiKit.TEXT))
+	attaque_box.add_child(_ink(tr("Coup simple, un ennemi") if h == "zylrak" else tr("Un coup d'arc, un ennemi"), 18, UiKit.INK_SOFT))
 	col1.add_child(attaque_box)
 	for i in talents.size():
 		var t: Dictionary = talents[i]
 		var t_box := VBoxContainer.new()
 		t_box.add_theme_constant_override("separation", 2)
-		var t_text: String = "%s   %d PM" % [t.nom, t.cout] if t.cout > 0 else t.nom
+		var t_text: String = tr("%s   %d PM") % [tr(t.nom), t.cout] if t.cout > 0 else tr(t.nom)
 		t_box.add_child(_ink(t_text, 24, UiKit.TEXT))
-		t_box.add_child(_ink(t.desc, 18, UiKit.INK_SOFT))
+		t_box.add_child(_ink(tr(t.desc), 18, UiKit.INK_SOFT))
 		if i < (talents.size() + 1) / 2:
 			col1.add_child(t_box)
 		else:
@@ -669,7 +669,7 @@ func _page_gear(hero_i: int, slot_i: int, preview: String) -> void:
 	var left := _parchment(Vector2(0, 0), Vector2(640, 640))
 	_place(left, _portrait(h, 150), Vector2(30, 24))
 	_place(left, _ink(_hero_name(h), 40, UiKit.INK_GOLD), Vector2(200, 40))
-	_place(left, _ink("Niv. %d" % PlayerData.level, 26), Vector2(202, 96))
+	_place(left, _ink(tr("Niv. %d") % PlayerData.level, 26), Vector2(202, 96))
 	for k in BattleCatalog.SLOTS.size():
 		var slot: String = BattleCatalog.SLOTS[k]
 		var y := 200.0 + k * 130.0
@@ -679,10 +679,10 @@ func _page_gear(hero_i: int, slot_i: int, preview: String) -> void:
 		var id: String = PlayerData.equipment[h][slot]
 		if id != "":
 			_place(left, _big_icon(UiKit.icon(id), 64), Vector2(50, y + 8))
-		_place(left, _ink(BattleCatalog.SLOT_NAMES[slot], 22, UiKit.INK_SOFT), Vector2(170, y + 2))
-		_place(left, _ink(BattleCatalog.EQUIPEMENTS[id].nom if id != "" else "—", 28), Vector2(170, y + 34))
+		_place(left, _ink(tr(BattleCatalog.SLOT_NAMES[slot]), 22, UiKit.INK_SOFT), Vector2(170, y + 2))
+		_place(left, _ink(tr(BattleCatalog.EQUIPEMENTS[id].nom) if id != "" else "—", 28), Vector2(170, y + 34))
 	# À droite : caractéristiques, avec l'effet de la pièce en aperçu
-	_place(_view, UiKit.label("Caractéristiques", 30, UiKit.GOLD), Vector2(700, 10))
+	_place(_view, UiKit.label(tr("Caractéristiques"), 30, UiKit.GOLD), Vector2(700, 10))
 	var grid := GridContainer.new()
 	grid.columns = 4
 	grid.add_theme_constant_override("h_separation", 26)
@@ -696,13 +696,13 @@ func _page_gear(hero_i: int, slot_i: int, preview: String) -> void:
 				after -= int(BattleCatalog.EQUIPEMENTS[cur].bonus.get(s, 0))
 			if preview != "-":
 				after += int(BattleCatalog.EQUIPEMENTS[preview].bonus.get(s, 0))
-		grid.add_child(UiKit.label(BattleCatalog.STAT_NAMES[s], 26, UiKit.GREY))
+		grid.add_child(UiKit.label(tr(BattleCatalog.STAT_NAMES[s]), 26, UiKit.GREY))
 		grid.add_child(UiKit.label(str(now), 26))
 		grid.add_child(UiKit.label("→" if after != now else "", 26, UiKit.GREY))
 		grid.add_child(UiKit.label(str(after) if after != now else "", 26, GREEN if after > now else RED))
 	_place(_view, grid, Vector2(700, 66))
 	if preview != "" and preview != "-":
-		var desc := UiKit.label(BattleCatalog.EQUIPEMENTS[preview].desc, 24, UiKit.TEXT)
+		var desc := UiKit.label(tr(BattleCatalog.EQUIPEMENTS[preview].desc), 24, UiKit.TEXT)
 		desc.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 		desc.size = Vector2(820, 100)
 		_place(_view, desc, Vector2(700, 270))
@@ -743,7 +743,7 @@ func _slots_loop(hero_i: int) -> void:
 		_page_gear(hero_i, slot_i, "")
 		var entries: Array[String] = []
 		for s in BattleCatalog.SLOTS:
-			entries.append("Changer : " + BattleCatalog.SLOT_NAMES[s].to_lower())
+			entries.append(tr("Changer : %s") % tr(BattleCatalog.SLOT_NAMES[s]).to_lower())
 		var slots := _list(entries, Vector2(700, 420), [], false, 28)
 		slots.index = slot_i
 		slots.moved.connect(func(k: int):
@@ -761,12 +761,12 @@ func _pick_gear(hero_i: int, h: String, slot: String, slot_i: int) -> void:
 	var entries: Array[String] = []
 	for id in _gear_choices(h, slot):
 		ids.append(id)
-		entries.append(BattleCatalog.EQUIPEMENTS[id].nom)
+		entries.append(tr(BattleCatalog.EQUIPEMENTS[id].nom))
 	if PlayerData.equipment[h][slot] != "":
 		ids.append("-")
-		entries.append("Retirer")
+		entries.append(tr("Retirer"))
 	if ids.is_empty():
-		await _message("Aucune pièce à équiper pour cet emplacement.")
+		await _message(tr("Aucune pièce à équiper pour cet emplacement."))
 		return
 	_page_gear(hero_i, slot_i, ids[0])
 	var list := _list(entries, Vector2(700, 420), [], false, 28)
@@ -791,7 +791,7 @@ func _item_entries() -> Array[Dictionary]:
 func _page_items(index: int) -> GrilleObjets:
 	_clear()
 	var entries := _item_entries()
-	_place(_view, UiKit.label(Locales.get_text("tab_items"), 30, UiKit.GOLD), Vector2(20, 0))
+	_place(_view, UiKit.label(tr("Objets"), 30, UiKit.GOLD), Vector2(20, 0))
 	var card := _parchment(Vector2(640, 0), Vector2(900, 640))
 	var grid := GrilleObjets.new()
 	grid.index = index
@@ -801,14 +801,14 @@ func _page_items(index: int) -> GrilleObjets:
 		for c in card.get_children():
 			c.queue_free()
 		if entries.is_empty():
-			_place(card, _ink("Le sac est vide.", 30, UiKit.INK_SOFT), Vector2(60, 60))
+			_place(card, _ink(tr("Le sac est vide."), 30, UiKit.INK_SOFT), Vector2(60, 60))
 			return
 		var it: Dictionary = entries[k]
 		var gear: bool = it.get("gear", false)
 		_place(card, _big_icon(it.icon, 128), Vector2(50, 50))
 		var info: Dictionary = BattleCatalog.EQUIPEMENTS[it.id] if gear else BattleCatalog.OBJETS[it.id]
-		_place(card, _ink(info.nom, 38, UiKit.INK_GOLD), Vector2(210, 60))
-		var kind: String = (Locales.get_text_formatted("equipment_slot", [BattleCatalog.SLOT_NAMES[info.type]])) if gear else (Locales.get_text_formatted("item_in_reserve", [it.count]))
+		_place(card, _ink(tr(info.nom), 38, UiKit.INK_GOLD), Vector2(210, 60))
+		var kind: String = (tr("Équipement · %s") % tr(BattleCatalog.SLOT_NAMES[info.type])) if gear else (tr("Objet · %d en réserve") % it.count)
 		_place(card, _ink(kind, 24, UiKit.INK_SOFT), Vector2(212, 116))
 		var d := _ink(_describe(it.id, gear), 26)
 		d.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
@@ -823,16 +823,16 @@ static func _describe(id: String, gear: bool) -> String:
 		var e: Dictionary = BattleCatalog.EQUIPEMENTS[id]
 		var parts: Array[String] = []
 		for s in e.bonus:
-			parts.append("+%d %s" % [e.bonus[s], BattleCatalog.STAT_NAMES[s]])
-		var who := "tous" if e.pour == "tous" else ("Zylrak" if e.pour == "zylrak" else "Ysolde")
-		return "%s\n\n%s  ·  porté par : %s.\nÀ équiper dans l'onglet Équipement." % [e.desc, ", ".join(parts), who]
+			parts.append("+%d %s" % [e.bonus[s], TranslationServer.translate(BattleCatalog.STAT_NAMES[s])])
+		var who: String = String(TranslationServer.translate("tous")) if e.pour == "tous" else ("Zylrak" if e.pour == "zylrak" else "Ysolde")
+		return String(TranslationServer.translate("%s\n\n%s  ·  porté par : %s.\nÀ équiper dans l'onglet Équipement.")) % [TranslationServer.translate(e.desc), ", ".join(parts), who]
 	var o: Dictionary = BattleCatalog.OBJETS[id]
 	if o.has("soin"):
-		return "Rend %d PV à un allié." % o.soin
+		return String(TranslationServer.translate("Rend %d PV à un allié.")) % o.soin
 	if o.has("mana"):
-		return "Rend %d PM à un allié." % o.mana
+		return String(TranslationServer.translate("Rend %d PM à un allié.")) % o.mana
 	if o.has("antidote"):
-		return "Soigne le venin d'un allié, en combat ou ici. Le venin des araignées ne part pas tout seul : tant qu'il coule, le héros perd des PV à chaque tour de combat."
+		return String(TranslationServer.translate("Soigne le venin d'un allié, en combat ou ici. Le venin des araignées ne part pas tout seul : tant qu'il coule, le héros perd des PV à chaque tour de combat."))
 	return ""
 
 func _items_loop() -> void:
@@ -855,13 +855,13 @@ func _items_loop() -> void:
 
 func _choose_hero_for() -> String:
 	var card := _parchment(Vector2(640, 400), Vector2(900, 240))
-	_place(card, _ink("Donner à :", 26, UiKit.INK_SOFT), Vector2(56, 30))
+	_place(card, _ink(tr("Donner à :"), 26, UiKit.INK_SOFT), Vector2(56, 30))
 	var heroes := _heroes()
 	var entries: Array[String] = []
 	for h in heroes:
 		var hp := _hp(h)
 		var mp := _mp(h)
-		entries.append("%s    PV %d/%d    PM %d/%d%s" % [_hero_name(h), hp.x, hp.y, mp.x, mp.y, "    (empoisonné)" if PlayerData.is_poisoned(h) else ""])
+		entries.append(tr("%s    PV %d/%d    PM %d/%d%s") % [_hero_name(h), hp.x, hp.y, mp.x, mp.y, tr("    (empoisonné)") if PlayerData.is_poisoned(h) else ""])
 	var list := _list(entries, Vector2(640 + 56, 400 + 80), [], true, 28)
 	var k := await list.choose()
 	list.queue_free()
@@ -873,31 +873,31 @@ func _use(id: String, h: String) -> String:
 	if o.has("soin"):
 		var hp := _hp(h)
 		if hp.x >= hp.y:
-			return "%s a déjà tous ses PV." % who
+			return tr("%s a déjà tous ses PV.") % who
 		var gain := mini(o.soin, hp.y - hp.x)
 		if h == "zylrak":
 			PlayerData.current_hp += gain
 		else:
 			PlayerData.ysolde_hp += gain
 		PlayerData.use_item(id)
-		return "%s récupère %d PV." % [who, gain]
+		return tr("%s récupère %d PV.") % [who, gain]
 	if o.has("mana"):
 		var mp := _mp(h)
 		if mp.x >= mp.y:
-			return "%s a déjà tous ses PM." % who
+			return tr("%s a déjà tous ses PM.") % who
 		var gain := mini(o.mana, mp.y - mp.x)
 		if h == "zylrak":
 			PlayerData.current_energy += gain
 		else:
 			PlayerData.ysolde_energy += gain
 		PlayerData.use_item(id)
-		return "%s récupère %d PM." % [who, gain]
+		return tr("%s récupère %d PM.") % [who, gain]
 	if o.has("antidote"):
 		if not PlayerData.is_poisoned(h):
-			return "%s n'est pas empoisonné." % who
+			return tr("%s n'est pas empoisonné.") % who
 		PlayerData.cure_poison(h)
 		PlayerData.use_item(id)
-		return "Le venin quitte le sang de %s." % who
+		return tr("Le venin quitte le sang de %s.") % who
 	return ""
 
 # --- Objets précieux ---
@@ -925,8 +925,8 @@ func _key_items() -> Array[Dictionary]:
 		for s in FragmentYrenn.SYMBOLS:
 			if PlayerData.get_flag(FragmentYrenn.flag_for(s)):
 				entries.append({"id": s, "icon": FragmentYrenn.icon_for(s), "count": 1, "titre": "Fragment gravé des Yrenn",
-					"sous_titre": "%d sur 4" % n,
-					"texte": KEY_ITEM_TEXT[s] + "\n\nLes quatre fragments vont dans les encoches de la porte du temple."})
+					"sous_titre": tr("%d sur 4") % n,
+					"texte": tr(KEY_ITEM_TEXT[s]) + "\n\n" + tr("Les quatre fragments vont dans les encoches de la porte du temple.")})
 	if PlayerData.get_flag("fragment_ame_lune"):
 		entries.append({"id": "fragment_ame", "icon": UiKit.icon("fragment_ame"), "count": 1, "titre": "Fragment d'âme",
 			"sous_titre": "1 sur 4", "texte": SOUL_FRAGMENT_TEXT})
@@ -947,7 +947,7 @@ func _key_items() -> Array[Dictionary]:
 func _page_key_items(index: int) -> GrilleObjets:
 	_clear()
 	var entries := _key_items()
-	_place(_view, UiKit.label(Locales.get_text("tab_treasures"), 30, UiKit.GOLD), Vector2(20, 0))
+	_place(_view, UiKit.label(tr("Précieux"), 30, UiKit.GOLD), Vector2(20, 0))
 	var card := _parchment(Vector2(640, 0), Vector2(900, 640))
 	var grid := GrilleObjets.new()
 	grid.index = index
@@ -957,12 +957,12 @@ func _page_key_items(index: int) -> GrilleObjets:
 		for c in card.get_children():
 			c.queue_free()
 		if entries.is_empty():
-			_place(card, _ink("Aucun objet précieux pour l'instant.", 28, UiKit.INK_SOFT), Vector2(60, 60))
+			_place(card, _ink(tr("Aucun objet précieux pour l'instant."), 28, UiKit.INK_SOFT), Vector2(60, 60))
 			return
 		_place(card, _big_icon(entries[k].icon, 144), Vector2(50, 40))
-		_place(card, _ink(entries[k].titre, 34, UiKit.INK_GOLD), Vector2(220, 60))
-		_place(card, _ink(entries[k].sous_titre, 24, UiKit.INK_SOFT), Vector2(222, 112))
-		var d := _ink(entries[k].texte, 26)
+		_place(card, _ink(tr(entries[k].titre), 34, UiKit.INK_GOLD), Vector2(220, 60))
+		_place(card, _ink(tr(entries[k].sous_titre), 24, UiKit.INK_SOFT), Vector2(222, 112))
+		var d := _ink(tr(entries[k].texte), 26)
 		d.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 		d.size = Vector2(780, 360)
 		_place(card, d, Vector2(56, 230))
@@ -989,9 +989,9 @@ func _quests() -> Array[Dictionary]:
 		if f.call("found_merchant_cart"):
 			steps.append(["Suivre les traces de sang jusqu'aux ruines des Yrenn.", f.call("ysolde_joined")])
 		if f.call("ysolde_joined"):
-			var door := "Trouver un moyen d'ouvrir la porte du temple."
+			var door := tr("Trouver un moyen d'ouvrir la porte du temple.")
 			if f.call("porte_temple_vue") and not f.call("temple_ouvert"):
-				door += "  (fragments : %d sur 4)" % FragmentYrenn.found_count()
+				door += tr("  (fragments : %d sur 4)") % FragmentYrenn.found_count()
 			steps.append([door, f.call("temple_ouvert")])
 		if f.call("temple_ouvert"):
 			steps.append(["Explorer le temple et retrouver le marchand.", f.call("marchand_retrouve")])
@@ -1003,7 +1003,7 @@ func _quests() -> Array[Dictionary]:
 			"etapes": [["Enfermer le fragment du premier temple dans la cendre.", f.call("fragment_ame_lune")], ["Trouver le temple du Loup, sous le lac.", false]]})
 	for c in Contrats.LIST:
 		if Contrats.accepted(c.id):
-			out.append({"titre": "Contrat : " + c.titre, "texte": "%s\nRécompense : %s." % [c.commanditaire, c.recompense],
+			out.append({"titre": tr("Contrat : %s") % tr(c.titre), "texte": tr("%s\nRécompense : %s.") % [tr(c.commanditaire), tr(c.recompense)],
 				"etapes": Contrats.steps(c.id)})
 	if f.call("aldric_quest_started"):
 		var steps: Array = [["Chercher Aldric du côté du lac, au-delà de la cascade : sa clairière est à l'ouest du lac.", f.call("aldric_traces_vues")]]
@@ -1025,10 +1025,10 @@ func _page_journal(index: int) -> void:
 	_clear()
 	_journal_scroll = null
 	var quests := _quests()
-	_place(_view, UiKit.label(Locales.get_text("tab_journal"), 30, UiKit.GOLD), Vector2(20, 0))
+	_place(_view, UiKit.label(tr("Journal"), 30, UiKit.GOLD), Vector2(20, 0))
 	var card := _parchment(Vector2(640, 0), Vector2(900, 640))
 	if quests.is_empty():
-		var none := _ink("Aucune quête pour l'instant. Oswin, à l'auberge, aurait peut-être du travail.", 26, UiKit.INK_SOFT)
+		var none := _ink(tr("Aucune quête pour l'instant. Oswin, à l'auberge, aurait peut-être du travail."), 26, UiKit.INK_SOFT)
 		none.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 		none.size = Vector2(780, 120)
 		_place(card, none, Vector2(56, 60))
@@ -1036,7 +1036,7 @@ func _page_journal(index: int) -> void:
 	var titles := VBoxContainer.new()
 	titles.add_theme_constant_override("separation", 14)
 	for k in quests.size():
-		titles.add_child(UiKit.label(quests[k].titre, 30, UiKit.TEXT if k == index else UiKit.GREY))
+		titles.add_child(UiKit.label(tr(quests[k].titre), 30, UiKit.TEXT if k == index else UiKit.GREY))
 	_place(_view, titles, Vector2(20, 70))
 	var q: Dictionary = quests[clampi(index, 0, quests.size() - 1)]
 	var scroll := ScrollContainer.new()
@@ -1049,8 +1049,8 @@ func _page_journal(index: int) -> void:
 	box.custom_minimum_size = Vector2(800, 0)
 	box.add_theme_constant_override("separation", 12)
 	scroll.add_child(box)
-	box.add_child(_ink(q.titre, 36, UiKit.INK_GOLD))
-	var t := _ink(q.texte, 24, UiKit.INK_SOFT)
+	box.add_child(_ink(tr(q.titre), 36, UiKit.INK_GOLD))
+	var t := _ink(tr(q.texte), 24, UiKit.INK_SOFT)
 	t.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	t.custom_minimum_size = Vector2(790, 0)
 	box.add_child(t)
@@ -1065,7 +1065,7 @@ func _page_journal(index: int) -> void:
 		dia.modulate = Color(0.55, 0.5, 0.45) if st[1] else Color(1, 1, 1)
 		dia.size_flags_vertical = Control.SIZE_SHRINK_BEGIN
 		row.add_child(dia)
-		var l := _ink(st[0], 26, UiKit.INK_SOFT if st[1] else UiKit.INK)
+		var l := _ink(tr(st[0]), 26, UiKit.INK_SOFT if st[1] else UiKit.INK)
 		l.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 		l.custom_minimum_size = Vector2(730, 0)
 		row.add_child(l)
@@ -1147,10 +1147,10 @@ func _journal_loop() -> void:
 
 func _page_system() -> void:
 	_clear()
-	_place(_view, UiKit.label(Locales.get_text("tab_system"), 30, UiKit.GOLD), Vector2(20, 0))
+	_place(_view, UiKit.label(tr("Système"), 30, UiKit.GOLD), Vector2(20, 0))
 	var card := _parchment(Vector2(640, 0), Vector2(900, 640))
-	_place(card, _ink(Locales.get_text("game_in_progress"), 32, UiKit.INK_GOLD), Vector2(56, 40))
-	var info := _ink("%s\n%s : %s\n%s %d" % [Sauvegarde.place_name(), Locales.get_text("playtime"), Sauvegarde.format_time(PlayerData.play_time), Locales.get_text("level"), PlayerData.level], 26)
+	_place(card, _ink(tr("Partie en cours"), 32, UiKit.INK_GOLD), Vector2(56, 40))
+	var info := _ink("%s\n%s : %s\n%s %d" % [tr(Sauvegarde.place_name()), tr("Temps de jeu"), Sauvegarde.format_time(PlayerData.play_time), tr("Niveau"), PlayerData.level], 26)
 	_place(card, info, Vector2(58, 100))
 	# aperçu : les commandes, sans la main
 	var system := _get_system()
@@ -1186,7 +1186,7 @@ func _system_loop() -> bool:
 				if await _load_screen():
 					return true
 			TITLE:
-				if await _confirm("Retourner à l'écran titre ? Ce qui n'est pas sauvegardé sera perdu."):
+				if await _confirm(tr("Retourner à l'écran titre ? Ce qui n'est pas sauvegardé sera perdu.")):
 					close()
 					PlayerData.controls_locked = true
 					Sauvegarde.to_title()
@@ -1199,13 +1199,13 @@ func _system_loop() -> bool:
 func _language_selection() -> void:
 	_drop_lists()
 	_clear()
-	_place(_view, UiKit.label(Locales.get_text("language"), 30, UiKit.GOLD), Vector2(20, 0))
+	_place(_view, UiKit.label(tr("Langue"), 30, UiKit.GOLD), Vector2(20, 0))
 	var card := _parchment(Vector2(640, 0), Vector2(900, 640))
 	var current := Locales.get_locale()
-	var lang_text := Locales.get_text("french") if current == "fr" else Locales.get_text("english")
-	_place(card, _ink("%s : %s" % [Locales.get_text("language"), lang_text], 32, UiKit.INK_GOLD), Vector2(56, 40))
+	var lang_text := "Français" if current == "fr" else "English"
+	_place(card, _ink("%s : %s" % [tr("Langue"), lang_text], 32, UiKit.INK_GOLD), Vector2(56, 40))
 
-	var languages := [Locales.get_text("french"), Locales.get_text("english")]
+	var languages := ["Français", "English"]
 	var list := _list(languages, Vector2(100, 150), [true, true], false, 32)
 	var selected := 0 if current == "fr" else 1
 	list.index = selected
@@ -1228,9 +1228,9 @@ func _slot_list(title: String, only_used: bool, start: int) -> ListeMenu:
 		var d := Sauvegarde.slot_info(i)
 		enabled.append(not only_used or not d.is_empty())
 		if d.is_empty():
-			entries.append("%d.   — vide —" % (i + 1))
+			entries.append(tr("%d.   — vide —") % (i + 1))
 		else:
-			entries.append("%d.   %s   ·   Niv. %d   ·   %s   ·   %s" % [i + 1, d.lieu, int(d.joueur.level), Sauvegarde.format_time(d.joueur.play_time), Sauvegarde.format_date(d.date)])
+			entries.append(tr("%d.   %s   ·   Niv. %d   ·   %s   ·   %s") % [i + 1, tr(d.lieu), int(d.joueur.level), Sauvegarde.format_time(d.joueur.play_time), Sauvegarde.format_date(d.date)])
 	var list := ListeMenu.new()
 	list.text_color = UiKit.INK
 	list.font_size = 30
@@ -1243,27 +1243,27 @@ func _slot_list(title: String, only_used: bool, start: int) -> ListeMenu:
 func _save_screen() -> void:
 	var cursor := 0
 	while true:
-		var list := _slot_list("Sauvegarder — choisis un emplacement", false, cursor)
+		var list := _slot_list(tr("Sauvegarder — choisis un emplacement"), false, cursor)
 		var i := await list.choose()
 		list.queue_free()
 		if i < 0:
 			return
 		cursor = i
 		if not Sauvegarde.slot_info(i).is_empty():
-			if not await _confirm("Écraser la sauvegarde de l'emplacement %d ?" % (i + 1)):
+			if not await _confirm(tr("Écraser la sauvegarde de l'emplacement %d ?") % (i + 1)):
 				continue
 		var ok := Sauvegarde.save(i)
-		await _message("Partie sauvegardée dans l'emplacement %d." % (i + 1) if ok else "La sauvegarde a échoué.")
+		await _message(tr("Partie sauvegardée dans l'emplacement %d.") % (i + 1) if ok else tr("La sauvegarde a échoué."))
 		return
 
 ## true si une partie a été chargée (le menu est alors fermé).
 func _load_screen() -> bool:
-	var list := _slot_list("Charger une partie", true, Sauvegarde.latest_slot())
+	var list := _slot_list(tr("Charger une partie"), true, Sauvegarde.latest_slot())
 	var i := await list.choose()
 	list.queue_free()
 	if i < 0:
 		return false
-	if not await _confirm("Charger cette partie ? Ce qui n'est pas sauvegardé sera perdu."):
+	if not await _confirm(tr("Charger cette partie ? Ce qui n'est pas sauvegardé sera perdu.")):
 		return false
 	close()
 	PlayerData.controls_locked = true

@@ -43,10 +43,10 @@ func _offer() -> void:
 	get_tree().current_scene.add_child(cs)
 	var duo := PlayerData.ysolde_in_party()
 	if _rested():
-		await cs.say(_lines("Un lit propre, qui sent la lavande. %s pas sommeil pour l'instant." % ("Ni Zylrak ni Ysolde n'ont" if duo else "Zylrak n'a")))
+		await cs.say(_lines(tr("Un lit propre, qui sent la lavande. Ni Zylrak ni Ysolde n'ont pas sommeil pour l'instant.") if duo else tr("Un lit propre, qui sent la lavande. Zylrak n'a pas sommeil pour l'instant.")))
 	else:
-		var ask := _narration("Un lit propre, qui sent la lavande. Oswin loue la nuit %d écus." % PRICE)
-		var choice := await cs.choose(["Dormir (%d écus)" % PRICE, "Pas maintenant"], ask)
+		var ask := _narration(tr("Un lit propre, qui sent la lavande. Oswin loue la nuit %d écus.") % PRICE)
+		var choice := await cs.choose([tr("Dormir (%d écus)") % PRICE, tr("Pas maintenant")], ask)
 		if choice == 0:
 			if PlayerData.ecus < PRICE:
 				var broke := _narration("Je n'ai pas de quoi payer la nuit...")
@@ -79,8 +79,7 @@ func _sleep(cs: Cutscene, duo: bool) -> void:
 	await cs.wait(1.2)
 	await SceneTransition.fade(0.0, 0.8)
 	Sons.play("soin")
-	var who := "Zylrak et Ysolde dorment" if duo else "Zylrak dort"
-	await cs.say(_lines("%s d'une traite. PV et PM rechargés." % who))
+	await cs.say(_lines(tr("Zylrak et Ysolde dorment d'une traite. PV et PM rechargés.") if duo else tr("Zylrak dort d'une traite. PV et PM rechargés.")))
 
 static func _narration(text: String) -> DialogueLine:
 	var l := DialogueLine.new()

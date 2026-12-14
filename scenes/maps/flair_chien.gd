@@ -61,17 +61,17 @@ func _dig() -> void:
 	var what := ""
 	if contenu == "ecus":
 		PlayerData.ecus += quantite
-		what = "%d écus" % quantite
+		what = tr("%d écus") % quantite
 	elif BattleCatalog.EQUIPEMENTS.has(contenu):
 		PlayerData.gear_bag.append(contenu)
-		what = BattleCatalog.EQUIPEMENTS[contenu].nom
+		what = tr(BattleCatalog.EQUIPEMENTS[contenu].nom)
 	else:
 		for i in quantite:
 			PlayerData.inventory.append(contenu)
-		what = BattleCatalog.OBJETS[contenu].nom + ("" if quantite == 1 else " ×%d" % quantite)
+		what = tr(BattleCatalog.OBJETS[contenu].nom) + ("" if quantite == 1 else " ×%d" % quantite)
 	Sons.play("ecus" if contenu == "ecus" else "objet")
 	var line := DialogueLine.new()
-	line.text = "Zylrak gratte la terre là où Stone aboie... et déterre : %s !" % what
+	line.text = tr("Zylrak gratte la terre là où Stone aboie... et déterre : %s !") % what
 	var lines: Array[DialogueLine] = [line]
 	PlayerData.controls_locked = true
 	var cs := Cutscene.new()

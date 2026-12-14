@@ -134,11 +134,11 @@ func _ready() -> void:
 
 # =============================================================== déroulement
 func _run() -> void:
-	var intro := "Une goule surgit !" if foes.size() == 1 else "%d goules surgissent !" % foes.size()
+	var intro := tr("Une goule surgit !") if foes.size() == 1 else tr("%d goules surgissent !") % foes.size()
 	if foes.size() > 1 and _distinct_names() > 1:
-		intro = "Des monstres surgissent !"
+		intro = tr("Des monstres surgissent !")
 	elif foes.size() == 1:
-		intro = "%s surgit !" % _with_article(foes[0].data.display_name)
+		intro = tr("%s surgit !") % _with_article(foes[0].data.display_name)
 	Sons.play("combat_debut")
 	await _say(intro, 1.2)
 	while result == "":
@@ -199,7 +199,8 @@ func _foe_turn(foe: Dictionary) -> void:
 	state = "anim"
 	var names: PackedStringArray = foe.data.attack_names
 	var attack_name: String = names[rng.randi() % names.size()] if names.size() > 0 else "Attaque"
-	_show_message("%s : %s !" % [foe.name, attack_name])
+	attack_name = tr(attack_name)
+	_show_message(tr("%s : %s !") % [foe.name, attack_name])
 	Sons.play(foe.data.cri)
 	var sprite: Node2D = foe.sprite
 	if sprite is AnimatedSprite2D:
@@ -226,13 +227,13 @@ func _foe_turn(foe: Dictionary) -> void:
 	if _hp(target) <= 0:
 		sprite_t.play("blesse")
 		await get_tree().create_timer(0.3).timeout
-		_show_message("%s est à terre !" % target.name)
+		_show_message(tr("%s est à terre !") % target.name)
 	elif foe.data.venom_chance > 0.0 and not target.get("poison", false) and rng.randf() < foe.data.venom_chance:
 		target.poison = true
 		target.venom = maxi(target.get("venom", 0), foe.data.venom_damage)
 		PlayerData.venin[target.id] = target.venom   # le venin reste après le combat
 		await get_tree().create_timer(0.3).timeout
-		_show_message("%s est empoisonné !" % target.name)
+		_show_message(tr("%s est empoisonné !") % target.name)
 		Sons.play("venin")
 		_refresh_hero()
 		await _flash(sprite_t, Color(0.7, 1.6, 0.6), 0.25)
@@ -245,7 +246,7 @@ func _venom_tick(m: Dictionary) -> void:
 		return
 	var dmg: int = maxi(1, m.get("venom", 2))
 	_set_hp(m, maxi(0, _hp(m) - dmg))
-	_show_message("Le venin ronge %s." % m.name)
+	_show_message(tr("Le venin ronge %s.") % m.name)
 	Sons.play("venin", -4.0)
 	_popup(str(dmg), m.home + Vector2(0, -48), VENOM)
 	await _flash(m.sprite, Color(0.7, 1.5, 0.6), 0.22)
@@ -253,7 +254,7 @@ func _venom_tick(m: Dictionary) -> void:
 	if _hp(m) <= 0:
 		(m.sprite as AnimatedSprite2D).play("blesse")
 		await get_tree().create_timer(0.3).timeout
-		_show_message("%s est à terre !" % m.name)
+		_show_message(tr("%s est à terre !") % m.name)
 	await get_tree().create_timer(0.6).timeout
 	_hide_message()
 	if _alive_party().is_empty():
@@ -262,8 +263,8 @@ func _venom_tick(m: Dictionary) -> void:
 # =============================================================== choix de Zylrak
 func _choose_action() -> Dictionary:
 	while true:
-		var main := ["Attaque", "Signes", "Objets", "Fuite"]
-		var main_desc := ["Un coup simple, un ennemi", "Utiliser un Signe magique", "Utiliser un objet", "Fuir le combat"]
+		var main := [tr("Attaque"), tr("Signes"), tr("Objets"), tr("Fuite")]
+		var main_desc := [tr("Un coup simple, un ennemi"), tr("Utiliser un Signe magique"), tr("Utiliser un objet"), tr("Fuir le combat")]
 		var has_items := false
 		for id in BattleCatalog.OBJETS:
 			if PlayerData.count_item(id) > 0:
@@ -280,8 +281,8 @@ func _choose_action() -> Dictionary:
 				var enabled: Array[bool] = []
 				var known := PlayerData.known_signs()
 				for s in known:
-					entries.append("%s  %d" % [s.nom, s.cout])
-					entries_desc.append(s.desc)
+					entries.append("%s  %d" % [tr(s.nom), s.cout])
+					entries_desc.append(tr(s.desc))
 					enabled.append(PlayerData.current_energy >= s.cout)
 				var k := await _menu(entries, enabled, true, entries_desc)
 				if k < 0:
@@ -307,8 +308,8 @@ func _choose_action() -> Dictionary:
 					var n := PlayerData.count_item(id)
 					if n > 0:
 						ids.append(id)
-						entries2.append("%s  ×%d" % [BattleCatalog.OBJETS[id].nom, n])
-						entries2_desc.append(BattleCatalog.OBJETS[id].get("desc", ""))
+						entries2.append("%s  ×%d" % [tr(BattleCatalog.OBJETS[id].nom), n])
+						entries2_desc.append(tr(BattleCatalog.OBJETS[id].get("desc", "")))
 						enabled2.append(true)
 				var k2 := await _menu(entries2, enabled2, true, entries2_desc)
 				if k2 < 0:
@@ -464,7 +465,7 @@ func _input(event: InputEvent) -> void:
 
 # =============================================================== actions de Zylrak
 func _hero_attack(foe: Dictionary) -> void:
-	_show_message("Zylrak attaque !")
+	_show_message(tr("Zylrak attaque !"))
 	await _hero_step(-34)
 	_hero.play("coup")
 	await get_tree().create_timer(0.22).timeout
@@ -473,7 +474,7 @@ func _hero_attack(foe: Dictionary) -> void:
 	if crit:
 		dmg = int(dmg * 1.5)
 	Sons.play("epee", 3.0 if crit else 0.0)
-	await _hit_foe(foe, dmg, Color(1, 1, 1), "Critique ! " if crit else "")
+	await _hit_foe(foe, dmg, Color(1, 1, 1), tr("Critique ! ") if crit else "")
 	# L'animation a pu se terminer pendant que la goule disparaissait.
 	if _hero.animation == "coup" and _hero.is_playing():
 		await _hero.animation_finished
@@ -483,7 +484,7 @@ func _hero_attack(foe: Dictionary) -> void:
 func _hero_sign(signe: Dictionary, target: Dictionary) -> void:
 	PlayerData.current_energy -= signe.cout
 	_refresh_hero()
-	_show_message("Signe : %s !" % signe.nom)
+	_show_message(tr("Signe : %s !") % tr(signe.nom))
 	_hero.play("sort")
 	await get_tree().create_timer(0.45).timeout
 	match signe.type:
@@ -499,7 +500,7 @@ func _hero_sign(signe: Dictionary, target: Dictionary) -> void:
 				_embers(m.home + Vector2(0, -24), Color(0.95, 0.75, 0.45))
 				_flash(m.sprite, Color(1.5, 1.25, 0.8), 0.35)
 			await get_tree().create_timer(0.35).timeout
-			_show_message("Un rempart de cendres protège Zylrak." if party.size() == 1 else "Un rempart de cendres protège l'équipe.")
+			_show_message(tr("Un rempart de cendres protège Zylrak.") if party.size() == 1 else tr("Un rempart de cendres protège l'équipe."))
 			await get_tree().create_timer(0.8).timeout
 		"soin":
 			var who: Dictionary = target if not target.is_empty() else _member("zylrak")
@@ -519,9 +520,9 @@ func _use_item(user: Dictionary, item_id: String, ally: Dictionary) -> void:
 	var item: Dictionary = BattleCatalog.OBJETS[item_id]
 	PlayerData.use_item(item_id)
 	if ally.id == user.id:
-		_show_message("%s utilise : %s." % [user.name, item.nom])
+		_show_message(tr("%s utilise : %s.") % [user.name, tr(item.nom)])
 	else:
-		_show_message("%s donne : %s à %s." % [user.name, item.nom, ally.name])
+		_show_message(tr("%s donne : %s à %s.") % [user.name, tr(item.nom), ally.name])
 	await get_tree().create_timer(0.3).timeout
 	Sons.play("potion")
 	if item.has("soin"):
@@ -534,9 +535,9 @@ func _use_item(user: Dictionary, item_id: String, ally: Dictionary) -> void:
 		if ally.get("poison", false):
 			ally.poison = false
 			PlayerData.cure_poison(ally.id)
-			_show_message("Le venin quitte le sang de %s." % ally.name)
+			_show_message(tr("Le venin quitte le sang de %s.") % ally.name)
 		else:
-			_show_message("%s n'était pas empoisonné." % ally.name)
+			_show_message(tr("%s n'était pas empoisonné.") % ally.name)
 		_refresh_hero()
 		await _flash(ally.sprite, Color(1.1, 1.5, 1.1), 0.3)
 	await get_tree().create_timer(0.6).timeout
@@ -544,7 +545,7 @@ func _use_item(user: Dictionary, item_id: String, ally: Dictionary) -> void:
 
 func _hero_flee() -> void:
 	if not can_flee:
-		await _say("Impossible de fuir : le gardien barre le passage !", 1.2)
+		await _say(tr("Impossible de fuir : le gardien barre le passage !"), 1.2)
 		return
 	var foe_speed := 0.0
 	var alive := _alive_foes()
@@ -553,7 +554,7 @@ func _hero_flee() -> void:
 	foe_speed /= max(1, alive.size())
 	var chance: float = clamp(0.5 + 0.08 * (PlayerData.stat("zylrak", "vitesse") - foe_speed), 0.2, 0.9)
 	if rng.randf() < chance:
-		_show_message("Zylrak prend la fuite !" if party.size() == 1 else "L'équipe prend la fuite !")
+		_show_message(tr("Zylrak prend la fuite !") if party.size() == 1 else tr("L'équipe prend la fuite !"))
 		Sons.play("fuite")
 		var tw := create_tween().set_parallel()
 		for m in _alive_party():
@@ -563,7 +564,7 @@ func _hero_flee() -> void:
 		await tw.finished
 		result = "fuite"
 	else:
-		await _say("Impossible de fuir !", 0.9)
+		await _say(tr("Impossible de fuir !"), 0.9)
 
 func _hero_step(dx: float) -> void:
 	_hero.play("marche")
@@ -584,7 +585,7 @@ func _hit_foe(foe: Dictionary, dmg: int, color: Color, prefix: String) -> void:
 		Sons.play("furie")
 		(foe.sprite as CanvasItem).modulate = foe.data.tint * Color(1.35, 0.75, 0.7)
 		_shake(foe.sprite, foe.home)
-		await _say("%s entre en furie : deux attaques par tour !" % foe.name, 1.4, true)
+		await _say(tr("%s entre en furie : deux attaques par tour !") % foe.name, 1.4, true)
 	if foe.hp <= 0:
 		foe.alive = false
 		Sons.play("mort_monstre")
@@ -643,8 +644,8 @@ func _ysolde_choose() -> Dictionary:
 			if PlayerData.count_item(id) > 0:
 				has_items = true
 		# Même menu que Zylrak : Attaque (un tir à l'arc), Talents (dont le Pillage), Objets, Fuite.
-		var main_ys := ["Attaque", "Talents", "Objets", "Fuite"]
-		var main_ys_desc := ["Un coup d'arc, un ennemi", "Utiliser un Talent", "Utiliser un objet", "Fuir le combat"]
+		var main_ys := [tr("Attaque"), tr("Talents"), tr("Objets"), tr("Fuite")]
+		var main_ys_desc := [tr("Un coup d'arc, un ennemi"), tr("Utiliser un Talent"), tr("Utiliser un objet"), tr("Fuir le combat")]
 		var i := await _menu(main_ys, [true, true, has_items, true], false, main_ys_desc)
 		match i:
 			0:
@@ -656,8 +657,8 @@ func _ysolde_choose() -> Dictionary:
 				var entries_desc: Array[String] = []
 				var enabled: Array[bool] = []
 				for tl in BattleCatalog.TALENTS:
-					entries.append("%s  %d" % [tl.nom, tl.cout] if tl.cout > 0 else tl.nom)
-					entries_desc.append(tl.desc)
+					entries.append("%s  %d" % [tr(tl.nom), tl.cout] if tl.cout > 0 else tr(tl.nom))
+					entries_desc.append(tr(tl.desc))
 					enabled.append(PlayerData.ysolde_energy >= tl.cout)
 				var k := await _menu(entries, enabled, true, entries_desc)
 				if k < 0:
@@ -683,8 +684,8 @@ func _ysolde_choose() -> Dictionary:
 					var n := PlayerData.count_item(id)
 					if n > 0:
 						ids.append(id)
-						entries2.append("%s  ×%d" % [BattleCatalog.OBJETS[id].nom, n])
-						entries2_desc.append(BattleCatalog.OBJETS[id].get("desc", ""))
+						entries2.append("%s  ×%d" % [tr(BattleCatalog.OBJETS[id].nom), n])
+						entries2_desc.append(tr(BattleCatalog.OBJETS[id].get("desc", "")))
 						enabled2.append(true)
 				var k2 := await _menu(entries2, enabled2, true, entries2_desc)
 				if k2 < 0:
@@ -699,21 +700,21 @@ func _ysolde_choose() -> Dictionary:
 
 ## Tir simple : Ysolde bande son arc, la flèche file vers le monstre.
 func _ysolde_shoot(foe: Dictionary) -> void:
-	_show_message("Ysolde attaque !")
+	_show_message(tr("Ysolde attaque !"))
 	await _bow_draw()
 	await _arrow(foe)
 	var dmg := _damage(PlayerData.stat("ysolde", "attaque"), foe.data.defense)
 	var crit := rng.randf() < 0.15
 	if crit:
 		dmg = int(dmg * 1.5)
-	await _hit_foe(foe, dmg, Color(1, 1, 1), "Critique ! " if crit else "")
+	await _hit_foe(foe, dmg, Color(1, 1, 1), tr("Critique ! ") if crit else "")
 	_ysolde.play("garde")
 	_hide_message()
 
 func _ysolde_talent(talent: Dictionary, target: Dictionary) -> void:
 	PlayerData.ysolde_energy -= talent.cout
 	_refresh_hero()
-	_show_message("Talent : %s !" % talent.nom)
+	_show_message(tr("Talent : %s !") % tr(talent.nom))
 	await _bow_draw()
 	match talent.type:
 		"percant":
@@ -736,7 +737,7 @@ func _ysolde_talent(talent: Dictionary, target: Dictionary) -> void:
 
 ## Pillage : Ysolde file jusqu'au monstre et lui dérobe un objet (une fois par monstre).
 func _ysolde_pillage(foe: Dictionary) -> void:
-	_show_message("Ysolde tente un pillage !")
+	_show_message(tr("Ysolde tente un pillage !"))
 	var home: Vector2 = YSOLDE_DUO
 	_ysolde.play("marche")
 	var tw := create_tween()
@@ -746,17 +747,17 @@ func _ysolde_pillage(foe: Dictionary) -> void:
 	await get_tree().create_timer(0.2).timeout
 	var text := ""
 	if foe.get("pille", false):
-		text = "Il n'y a plus rien à prendre."
+		text = tr("Il n'y a plus rien à prendre.")
 	else:
 		var chance: float = clamp(0.65 + 0.05 * (PlayerData.stat("ysolde", "vitesse") - foe.data.speed), 0.3, 0.95)
 		if rng.randf() < chance:
 			foe["pille"] = true
 			var item_id := _loot()
 			PlayerData.inventory.append(item_id)
-			text = "Ysolde dérobe : %s !" % BattleCatalog.OBJETS[item_id].nom
-			_popup(BattleCatalog.OBJETS[item_id].nom, foe.home + Vector2(0, -foe.height - 6), Color(1.0, 0.86, 0.45))
+			text = tr("Ysolde dérobe : %s !") % tr(BattleCatalog.OBJETS[item_id].nom)
+			_popup(tr(BattleCatalog.OBJETS[item_id].nom), foe.home + Vector2(0, -foe.height - 6), Color(1.0, 0.86, 0.45))
 		else:
-			text = "Raté ! %s se méfie." % foe.name
+			text = tr("Raté ! %s se méfie.") % foe.name
 	var back := create_tween()
 	back.tween_property(_ysolde, "position", home, 0.32).set_trans(Tween.TRANS_QUAD)
 	await back.finished
@@ -882,14 +883,14 @@ func _ending() -> void:
 			Sons.play("victoire")
 			await _victory_pose()
 			if party.size() == 1:
-				await _say("Victoire ! Zylrak gagne %d points d'expérience et %d écus." % [gained, coins], 2.4, true)
+				await _say(tr("Victoire ! Zylrak gagne %d points d'expérience et %d écus.") % [gained, coins], 2.4, true)
 			else:
-				await _say("Victoire ! Zylrak et Ysolde gagnent %d points d'expérience et %d écus." % [gained, coins], 2.4, true)
+				await _say(tr("Victoire ! Zylrak et Ysolde gagnent %d points d'expérience et %d écus.") % [gained, coins], 2.4, true)
 			for up in PlayerData.gain_xp(gained):
 				await _level_up(up)
 		"defaite":
 			Sons.play("defaite")
-			await _say("Zylrak s'effondre..." if party.size() == 1 else "Zylrak et Ysolde s'effondrent...", 2.2, true)
+			await _say(tr("Zylrak s'effondre...") if party.size() == 1 else tr("Zylrak et Ysolde s'effondrent..."), 2.2, true)
 		"fuite":
 			pass
 
@@ -914,31 +915,31 @@ func _level_up(up: Dictionary) -> void:
 	_embers(hero_home + Vector2(0, -20), Color(1.0, 0.85, 0.4))
 	_embers(hero_home + Vector2(0, -34), Color(1.0, 0.7, 0.3))
 	Sons.play("niveau")
-	_popup("Niveau %d !" % up.level, hero_home + Vector2(0, -62), Color(1.0, 0.86, 0.45))
+	_popup(tr("Niveau %d !") % up.level, hero_home + Vector2(0, -62), Color(1.0, 0.86, 0.45))
 	_flash(_hero, Color(1.8, 1.55, 0.9), 0.4)
-	await _say("Zylrak passe au niveau %d !" % up.level, 2.0, true)
+	await _say(tr("Zylrak passe au niveau %d !") % up.level, 2.0, true)
 	var names := {"max_hp": "PV max", "max_energy": "Mana max", "attack": "Attaque", "defense": "Défense", "magic": "Magie", "speed": "Vitesse"}
 	var parts: PackedStringArray = []
 	for key in names:
 		if up.gains[key] > 0:
-			parts.append("%s +%d" % [names[key], up.gains[key]])
+			parts.append("%s +%d" % [tr(names[key]), up.gains[key]])
 	await _say(", ".join(parts), 2.8, true)
 	for signe in up.signes:
 		_embers(hero_home + Vector2(0, -24), Color(1.0, 0.55, 0.15))
-		await _say("Zylrak apprend le Signe : %s !" % signe, 2.2, true)
+		await _say(tr("Zylrak apprend le Signe : %s !") % tr(signe), 2.2, true)
 	if _ysolde:
 		# Ysolde monte de niveau avec Zylrak : la même annonce que lui.
 		_embers(YSOLDE_DUO + Vector2(0, -20), Color(1.0, 0.85, 0.4))
 		_embers(YSOLDE_DUO + Vector2(0, -34), Color(1.0, 0.7, 0.3))
 		Sons.play("niveau")
-		_popup("Niveau %d !" % up.level, YSOLDE_DUO + Vector2(0, -62), Color(1.0, 0.86, 0.45))
+		_popup(tr("Niveau %d !") % up.level, YSOLDE_DUO + Vector2(0, -62), Color(1.0, 0.86, 0.45))
 		_flash(_ysolde, Color(1.8, 1.55, 0.9), 0.4)
-		await _say("Ysolde passe au niveau %d !" % up.level, 2.0, true)
-		var ys_parts: PackedStringArray = ["PV max +4", "Mana max +2", "Attaque +1"]
+		await _say(tr("Ysolde passe au niveau %d !") % up.level, 2.0, true)
+		var ys_parts: PackedStringArray = [tr("PV max +4"), tr("Mana max +2"), tr("Attaque +1")]
 		if (up.level - 1) % 2 == 0:
-			ys_parts.append("Défense +1")   # voir PlayerData.ysolde_defense()
+			ys_parts.append(tr("Défense +1"))   # voir PlayerData.ysolde_defense()
 		if (up.level - 1) % 3 == 0:
-			ys_parts.append("Vitesse +1")   # voir PlayerData.ysolde_speed()
+			ys_parts.append(tr("Vitesse +1"))   # voir PlayerData.ysolde_speed()
 		await _say(", ".join(ys_parts), 2.6, true)
 
 # =============================================================== construction
@@ -1006,7 +1007,7 @@ func _build_world() -> void:
 		s.modulate = data.tint
 		s.position = home
 		_world.add_child(s)
-		var label := data.display_name
+		var label := tr(data.display_name)
 		if counts[data.display_name] > 1:
 			seen[data.display_name] = seen.get(data.display_name, 0) + 1
 			label += " " + "ABC"[seen[data.display_name] - 1]
@@ -1195,8 +1196,8 @@ func _build_ui() -> void:
 		var name := _label(m.name, fs, TEXT)
 		name.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 		row.add_child(name)
-		var hp_value := _stat(row, "PV", fs, small, 3.0)
-		var mp_value := _stat(row, "PM", fs, small, 1.4)
+		var hp_value := _stat(row, tr("PV"), fs, small, 3.0)
+		var mp_value := _stat(row, tr("PM"), fs, small, 1.4)
 		var hp := _bar(BAR_RED, 1)
 		hero_box.add_child(hp)
 		m.ui = {"name": name, "hp": hp, "hp_value": hp_value, "mp_value": mp_value}
@@ -1472,4 +1473,7 @@ func _distinct_names() -> int:
 	return names.size()
 
 func _with_article(name: String) -> String:
+	if Locales.get_locale() == "en":
+		var en := tr(name).to_lower()
+		return ("An " if en.left(1) in ["a", "e", "i", "o", "u"] else "A ") + en
 	return "Une " + name.to_lower() if name.ends_with("e") else "Un " + name.to_lower()

@@ -105,7 +105,7 @@ static func format_date(iso: String) -> String:
 	var d := parts[0].split("-")
 	if d.size() != 3:
 		return iso
-	return "%s/%s/%s à %s" % [d[2], d[1], d[0], parts[1].left(5)]
+	return String(TranslationServer.translate("%s/%s/%s à %s")) % [d[2], d[1], d[0], parts[1].left(5)]
 
 func _path(slot: int) -> String:
 	return dir + "emplacement_%d.json" % (slot + 1)

@@ -93,7 +93,7 @@ func _meet(player: Node2D) -> void:
 	var last: DialogueLine = lines.pop_back()
 	await cs.say(lines)
 	PlayerData.return_purse()
-	var choice := await cs.choose(["Garder Stone", "Le laisser à Pépin"], last)
+	var choice := await cs.choose([tr("Garder Stone"), tr("Le laisser à Pépin")], last)
 	PlayerData.set_flag("voleur_goules_vaincues", true)
 	if choice == 0:
 		PlayerData.set_flag("voleur_chien_garde", true)

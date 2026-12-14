@@ -65,9 +65,9 @@ func _unhandled_input(event: InputEvent) -> void:
 func contents_label() -> String:
 	var nom: String = contenu
 	if BattleCatalog.OBJETS.has(contenu):
-		nom = BattleCatalog.OBJETS[contenu].nom
+		nom = tr(BattleCatalog.OBJETS[contenu].nom)
 	elif BattleCatalog.EQUIPEMENTS.has(contenu):
-		nom = BattleCatalog.EQUIPEMENTS[contenu].nom
+		nom = tr(BattleCatalog.EQUIPEMENTS[contenu].nom)
 	return nom + (" ×%d" % quantite if quantite > 1 else "")
 
 func _open() -> void:
@@ -89,9 +89,9 @@ func _open() -> void:
 	Sons.play("objet_rare" if gear else "objet")
 	var cs := Cutscene.new()
 	get_tree().current_scene.add_child(cs)
-	var text := "Zylrak trouve : %s." % contents_label()
+	var text := tr("Zylrak trouve : %s.") % contents_label()
 	if gear:
-		text += "  (À équiper dans le grimoire, onglet Équipement.)"
+		text += "  " + tr("(À équiper dans le grimoire, onglet Équipement.)")
 	var line := DialogueLine.new()
 	line.speaker_name = ""
 	line.text = text

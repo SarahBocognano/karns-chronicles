@@ -93,8 +93,8 @@ func _on_plates_entered(body: Node2D) -> void:
 	var n := FragmentYrenn.found_count()
 	if n < SOLUTION.size():
 		var lines: Array[DialogueLine] = [
-			_line("Zylrak", "zylrak_reflexion", "Quatre encoches..." if n == 0 else "J'ai %d pierre%s sur quatre." % [n, "" if n == 1 else "s"]),
-			_line("Ysolde", "ysolde_neutre", "Il en manque encore %d. Cherchons dans les ruines, en bas aussi." % (SOLUTION.size() - n)),
+			_line("Zylrak", "zylrak_reflexion", "Quatre encoches..." if n == 0 else ("J'ai 1 pierre sur quatre." if n == 1 else tr("J'ai %d pierres sur quatre.") % n)),
+			_line("Ysolde", "ysolde_neutre", tr("Il en manque encore %d. Cherchons dans les ruines, en bas aussi.") % (SOLUTION.size() - n)),
 		]
 		_talk(lines, body)
 		return

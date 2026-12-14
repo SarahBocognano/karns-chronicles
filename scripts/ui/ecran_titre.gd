@@ -24,13 +24,13 @@ func _ready() -> void:
 	sky.size = Vector2(1920, h)
 	_far = _layer(FAR, h - FAR.get_height() * K - 150)
 	_near = _layer(NEAR, h - NEAR.get_height() * K)
-	var title := UiKit.label("Karn's Chronicles", 120, UiKit.GOLD)
+	var title := UiKit.label(tr("Karn's Chronicles"), 120, UiKit.GOLD)
 	title.add_theme_constant_override("outline_size", 10)
 	title.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	title.size = Vector2(1920, 160)
 	title.position = Vector2(0, 150)
 	add_child(title)
-	var sub := UiKit.label("Le Serment des Cendres", 52, UiKit.TEXT)
+	var sub := UiKit.label(tr("Le Serment des Cendres"), 52, UiKit.TEXT)
 	sub.add_theme_constant_override("outline_size", 8)
 	sub.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	sub.size = Vector2(1920, 80)
@@ -43,9 +43,9 @@ func _ready() -> void:
 	_menu.position = Vector2(800, 560)
 	var saved := Sauvegarde.has_any_save()
 	# Sur le web, « Quitter » ne ferait rien : le joueur ferme simplement l'onglet.
-	var entries := ["Continuer", "Nouvelle partie", "Charger"]
+	var entries := [tr("Continuer"), tr("Nouvelle partie"), tr("Charger")]
 	if not OS.has_feature("web"):
-		entries.append("Quitter")
+		entries.append(tr("Quitter"))
 	_menu.set_entries(entries, [saved, true, saved, true].slice(0, entries.size()))
 	add_child(_menu)
 	Musique.play(MUSIC)
@@ -91,7 +91,7 @@ func _choose_slot() -> int:
 	_menu.visible = false
 	_slots_panel = UiKit.panel(Vector2(360, 500), Vector2(1200, 420))
 	add_child(_slots_panel)
-	var t := UiKit.label("Charger une partie", 34, UiKit.GOLD)
+	var t := UiKit.label(tr("Charger une partie"), 34, UiKit.GOLD)
 	t.position = Vector2(90, 58)
 	_slots_panel.add_child(t)
 	var entries: Array[String] = []
@@ -99,7 +99,7 @@ func _choose_slot() -> int:
 	for i in Sauvegarde.SLOTS:
 		var d := Sauvegarde.slot_info(i)
 		enabled.append(not d.is_empty())
-		entries.append("%d.   — vide —" % (i + 1) if d.is_empty() else "%d.   %s   ·   Niv. %d   ·   %s" % [i + 1, d.lieu, int(d.joueur.level), Sauvegarde.format_time(d.joueur.play_time)])
+		entries.append(tr("%d.   — vide —") % (i + 1) if d.is_empty() else tr("%d.   %s   ·   Niv. %d   ·   %s") % [i + 1, tr(d.lieu), int(d.joueur.level), Sauvegarde.format_time(d.joueur.play_time)])
 	var list := ListeMenu.new()
 	list.position = Vector2(90, 130)
 	list.font_size = 30

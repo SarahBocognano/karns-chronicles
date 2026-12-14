@@ -173,7 +173,7 @@ func _say_center(text: String, seconds: float) -> void:
 	await _type(_center, text, seconds, CREAM)
 
 func _type(l: Label, text: String, seconds: float, color: Color) -> void:
-	l.text = text
+	l.text = tr(text)
 	l.add_theme_color_override("font_color", color)
 	l.modulate.a = 0.0
 	var tw := create_tween()

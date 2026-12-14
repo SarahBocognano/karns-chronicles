@@ -16,7 +16,7 @@ const RED := Color("#d9644a")
 var muted := false:
 	set(v):
 		muted = v
-		tooltip_text = "Remettre la musique" if muted else "Couper la musique"
+		tooltip_text = tr("Remettre la musique") if muted else tr("Couper la musique")
 		queue_redraw()
 var _hover := false
 

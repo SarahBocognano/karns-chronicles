@@ -34,8 +34,8 @@ func _use(player: Node2D) -> void:
 			await cs.say(idle.lines)
 	else:
 		var line := DialogueLine.new()
-		line.text = question
-		var k := await cs.choose([go_label, "Rester ici"], line)
+		line.text = tr(question)
+		var k := await cs.choose([tr(go_label), tr("Rester ici")], line)
 		if k == 0:
 			await cross(player)
 	cs.queue_free()

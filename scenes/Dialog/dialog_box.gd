@@ -25,8 +25,8 @@ func show_dialogue(npc_name: String, text: String, portrait: Texture2D = null) -
 	var sons := get_node_or_null("/root/Sons")
 	if sons:
 		sons.play("dialogue")
-	name_label.text = npc_name
-	dialogue_label.text = text
+	name_label.text = tr(npc_name)
+	dialogue_label.text = tr(text)
 	if portrait:
 		portrait_display.texture = portrait
 		portrait_display.visible = true

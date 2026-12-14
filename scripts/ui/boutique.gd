@@ -16,8 +16,8 @@ var _note: Label
 
 func _ready() -> void:
 	super._ready()
-	set_title("Herbes et potions de Myrtille")
-	set_footer(Tactile.hint("↑ ↓  choisir      Entrée  acheter      Échap  sortir"))
+	set_title(tr("Herbes et potions de Myrtille"))
+	set_footer(Tactile.hint(tr("↑ ↓  choisir      Entrée  acheter      Échap  sortir")))
 	_run.call_deferred()
 
 func _run() -> void:
@@ -34,27 +34,27 @@ func _run() -> void:
 			Sons.play("achat")
 			PlayerData.inventory.append(id)
 			_refresh()
-			_show(i, "Acheté ! « Merci, et reviens vite. »")
+			_show(i, tr("Acheté ! « Merci, et reviens vite. »"))
 		else:
 			Sons.play("erreur")
-			_show(i, "Pas assez d'écus.")
+			_show(i, tr("Pas assez d'écus."))
 	close()
 
 func _refresh() -> void:
 	var names: Array = []
 	for s in STOCK:
-		names.append("%s   %d écus" % [BattleCatalog.OBJETS[s[0]].nom, s[1]])
+		names.append(tr("%s   %d écus") % [tr(BattleCatalog.OBJETS[s[0]].nom), s[1]])
 	list.set_entries(names)
-	set_side("%d écus" % PlayerData.ecus)
+	set_side(tr("%d écus") % PlayerData.ecus)
 
 func _show(k: int, note: String) -> void:
 	clear_card()
 	var id: String = STOCK[k][0]
 	var item: Dictionary = BattleCatalog.OBJETS[id]
 	icon(UiKit.icon(id), Vector2(50, 40), 128)
-	ink(item.nom, 34, Vector2(210, 56), UiKit.INK_GOLD)
-	ink("%d écus" % STOCK[k][1], 26, Vector2(212, 108), UiKit.INK_SOFT)
-	ink(DESC[id] % item.get("soin", item.get("mana", "")), 26, Vector2(56, 210), UiKit.INK, 720)
-	ink("Dans ton sac : %d" % PlayerData.inventory.count(id), 24, Vector2(56, 330), UiKit.INK_SOFT)
+	ink(tr(item.nom), 34, Vector2(210, 56), UiKit.INK_GOLD)
+	ink(tr("%d écus") % STOCK[k][1], 26, Vector2(212, 108), UiKit.INK_SOFT)
+	ink(tr(DESC[id]) % item.get("soin", item.get("mana", "")), 26, Vector2(56, 210), UiKit.INK, 720)
+	ink(tr("Dans ton sac : %d") % PlayerData.inventory.count(id), 24, Vector2(56, 330), UiKit.INK_SOFT)
 	if note != "":
 		ink(note, 26, Vector2(56, CARD_SIZE.y - 90), UiKit.INK_GOLD, 720)

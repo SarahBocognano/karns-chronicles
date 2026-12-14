@@ -42,6 +42,11 @@ window/stretch/aspect="expand"
 window/size/mode.web=0
 window/stretch/aspect.web="keep"
 
+[internationalization]
+
+locale/translations=PackedStringArray("res://translations/en.po")
+locale/fallback="fr"
+
 [input]
 
 move_up={

@@ -190,7 +190,7 @@ func _take_back() -> void:
 
 func _label(text: String, size: int, color: Color) -> Label:
 	var l := Label.new()
-	l.text = text
+	l.text = tr(text)
 	l.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	l.add_theme_font_override("font", FONT)
 	l.add_theme_font_size_override("font_size", size)

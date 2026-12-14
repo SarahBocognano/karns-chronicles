@@ -280,13 +280,10 @@ var facing: String = "down"
 ## Pas sauvegardé.
 var arrival_pending := false
 
-# --- Préférences ---
-var preferred_locale: String = ""  # "" = auto-détect, "fr" = français, "en" = anglais
-
 # --- Sauvegarde ---
 
 const SAVED_FIELDS := ["current_hp", "max_hp", "current_energy", "max_energy", "attack", "defense", "magic",
-	"speed", "level", "xp", "ysolde_hp", "ysolde_energy", "facing", "play_time", "ecus", "ecus_voles", "venin", "preferred_locale"]
+	"speed", "level", "xp", "ysolde_hp", "ysolde_energy", "facing", "play_time", "ecus", "ecus_voles", "venin"]
 
 ## Tout ce qu'une sauvegarde doit retenir de Zylrak, d'Ysolde et de la quête.
 func to_dict() -> Dictionary:

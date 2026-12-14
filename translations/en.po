@@ -1,0 +1,2407 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "    (empoisonné)"
+msgstr "    (poisoned)"
+
+msgid "  (fragments : %d sur 4)"
+msgstr "  (fragments: %d of 4)"
+
+msgid "%d goules surgissent !"
+msgstr "%d ghouls appear!"
+
+msgid "%d sur 4"
+msgstr "%d of 4"
+
+msgid "%d écus"
+msgstr "%d crowns"
+
+msgid "%d.   %s   ·   Niv. %d   ·   %s"
+msgstr "%d.   %s   ·   Lv. %d   ·   %s"
+
+msgid "%d.   %s   ·   Niv. %d   ·   %s   ·   %s"
+msgstr "%d.   %s   ·   Lv. %d   ·   %s   ·   %s"
+
+msgid "%d.   — vide —"
+msgstr "%d.   — empty —"
+
+msgid "%s\n\n%s  ·  porté par : %s.\nÀ équiper dans l'onglet Équipement."
+msgstr "%s\n\n%s  ·  worn by: %s.\nEquip it in the Equipment tab."
+
+msgid "%s\nRécompense : %s."
+msgstr "%s\nReward: %s."
+
+msgid "%s      ·      %s      ·      %d écus"
+msgstr "%s      ·      %s      ·      %d crowns"
+
+msgid "%s    PV %d/%d    PM %d/%d%s"
+msgstr "%s    HP %d/%d    MP %d/%d%s"
+
+msgid "%s   %d PM"
+msgstr "%s   %d MP"
+
+msgid "%s   %d écus"
+msgstr "%s   %d crowns"
+
+msgid "%s : %s !"
+msgstr "%s: %s!"
+
+msgid "%s a déjà tous ses PM."
+msgstr "%s already has full MP."
+
+msgid "%s a déjà tous ses PV."
+msgstr "%s already has full HP."
+
+msgid "%s donne : %s à %s."
+msgstr "%s gives: %s to %s."
+
+msgid "%s entre en furie : deux attaques par tour !"
+msgstr "%s flies into a rage: two attacks per turn!"
+
+msgid "%s est empoisonné !"
+msgstr "%s is poisoned!"
+
+msgid "%s est à terre !"
+msgstr "%s is down!"
+
+msgid "%s n'est pas empoisonné."
+msgstr "%s is not poisoned."
+
+msgid "%s n'était pas empoisonné."
+msgstr "%s wasn't poisoned."
+
+msgid "%s récupère %d PM."
+msgstr "%s recovers %d MP."
+
+msgid "%s récupère %d PV."
+msgstr "%s recovers %d HP."
+
+msgid "%s surgit !"
+msgstr "%s appears!"
+
+msgid "%s utilise : %s."
+msgstr "%s uses: %s."
+
+msgid "%s/%s/%s à %s"
+msgstr "%s/%s/%s at %s"
+
+msgid "(À équiper dans le grimoire, onglet Équipement.)"
+msgstr "(Equip it in the grimoire, Equipment tab.)"
+
+msgid "..."
+msgstr "..."
+
+msgid "... Charmant."
+msgstr "... Charming."
+
+msgid "... Comme dans la légende. Laisse tomber."
+msgstr "... Like in the legend. Never mind."
+
+msgid "... D'accord. Super. Très clair."
+msgstr "... Right. Great. Very clear."
+
+msgid "... Hmpf. Admettons."
+msgstr "... Hmpf. Fine."
+
+msgid "... Il délire. La fièvre."
+msgstr "... He's delirious. The fever."
+
+msgid "... Je viens de te voir arroser des fleurs dehors. Comment tu as fait pour arriver avant moi ?"
+msgstr "... I just saw you watering flowers outside. How did you get here before me?"
+
+msgid "... Le sang a brisé le sceau. Je retourne à elle."
+msgstr "... The blood broke the seal. I return to her."
+
+msgid "... Les traces autour du chariot. Trois griffes, et des sillons, comme si on avait traîné quelqu'un."
+msgstr "... The tracks around the cart. Three claws, and furrows, as if someone had been dragged."
+
+msgid "... Pauvre homme. Ça faisait vingt ans qu'il faisait la route jusqu'ici."
+msgstr "... Poor man. He'd been making the trip here for twenty years."
+
+msgid "... Pourquoi j'ai l'impression qu'il parlait de lui ?"
+msgstr "... Why do I get the feeling he was talking about himself?"
+
+msgid "... Tiens. Ta bourse. J'ai rien dépensé, promis. J'voulais juste lui acheter des os."
+msgstr "... Here. Your purse. I didn't spend anything, I promise. I just wanted to buy him some bones."
+
+msgid "... Touché."
+msgstr "... Touché."
+
+msgid "... Tu sais, sous la cape et la fumée, il y a juste quelqu'un qui aimerait qu'on se souvienne de lui."
+msgstr "... You know, beneath the cloak and the smoke, there's just someone who'd like to be remembered."
+
+msgid "... Zylrak."
+msgstr "... Zylrak."
+
+msgid "... c'est qu'ils ont peur qu'on les oublie."
+msgstr "... are afraid of being forgotten."
+
+msgid "... circuler dans toutes les tavernes de Karn, j'imagine. Tu n'es pas le premier à me la faire, celle-là."
+msgstr "... be echoing through every tavern in Karn, I imagine. You're not the first to try that line on me."
+
+msgid "1 sur 4"
+msgstr "1 of 4"
+
+msgid "40 écus"
+msgstr "40 crowns"
+
+msgid "???"
+msgstr "???"
+
+msgid "Accepter le contrat"
+msgstr "Accept the contract"
+
+msgid "Accessoire"
+msgstr "Accessory"
+
+msgid "Acheté ! « Merci, et reviens vite. »"
+msgstr "Bought! \"Thank you, and come back soon.\""
+
+msgid "Aelis"
+msgstr "Aelis"
+
+msgid "Aelis, celle qui loue la longue maison au sud-est de la place, s'est plainte d'un vol elle aussi. Et Godric part couper du bois à l'aube : il voit passer du monde."
+msgstr "Aelis, who rents the longhouse southeast of the square, complained of a theft too. And Godric goes out to cut wood at dawn: he sees all sorts of people pass by."
+
+msgid "Ah, c'est toi qui as décroché mon affiche ? Entre, entre ! Attention à la farine."
+msgstr "Ah, you're the one who took down my notice? Come in, come in! Mind the flour."
+
+msgid "Aldric"
+msgstr "Aldric"
+
+msgid "Aldric allait souvent couper du bois près du lac, dans la forêt au sud du village. Ramène-le-moi, Zylrak."
+msgstr "Aldric often went to cut wood near the lake, in the forest south of the village. Bring him back to me, Zylrak."
+
+msgid "Aldric coupait du bois par ici. Sa clairière doit être à l'ouest, au bout du chemin."
+msgstr "Aldric was cutting wood around here. His clearing should be to the west, at the end of the path."
+
+msgid "Aldric est rentré ! Il m'a rapporté des fleurs du lac... en boitant. Il est bête."
+msgstr "Aldric is back! He brought me flowers from the lake... limping. The fool."
+
+msgid "Aldric ne tient plus en place : il veut retourner au lac dès que sa jambe ira mieux. Les hommes de ma famille sont des têtes de mule."
+msgstr "Aldric can't sit still: he wants to go back to the lake as soon as his leg gets better. The men in my family are stubborn as mules."
+
+msgid "Aller voir la mère Margot, à sa ferme, au bout du chemin du nord-est."
+msgstr "Go see Mother Margot at her farm, at the end of the northeast path."
+
+msgid "Aller voir la mère Margot, à sa ferme."
+msgstr "Go see Mother Margot at her farm."
+
+msgid "Allez, salut, le chevalier des cheminées ! Et fais gaffe à ta bourse, y a des voleurs dans le coin, hihi !"
+msgstr "Okay, bye, Chimney Knight! And watch your purse, there are thieves around here, hehe!"
+
+msgid "Alors c'est toi, le fameux forgeron dont tout Karn parle ? J'avoue, je m'attendais à quelqu'un de plus... impressionnant."
+msgstr "So you're the famous blacksmith all of Karn is talking about? I admit, I expected someone more... impressive."
+
+msgid "Alors comme ça, Oswin t'a refilé l'histoire du marchand."
+msgstr "So Oswin pawned the merchant's story off on you."
+
+msgid "Alors on les ramasse. Et ensuite, on trouve dans quel ordre les poser."
+msgstr "Then we pick them up. And afterward, we figure out what order to place them in."
+
+msgid "Alors on suit la même piste. Pardon pour la flèche. Je m'appelle Ysolde."
+msgstr "Then we're following the same trail. Sorry about the arrow. I'm Ysolde."
+
+msgid "Alors on va le chercher."
+msgstr "Then let's go find him."
+
+msgid "Alors reviens me voir. Avec les fragments que tu trouveras, et un peu d'humilité. Surtout l'humilité."
+msgstr "Then come back to me. With the fragments you find, and a little humility. Especially the humility."
+
+msgid "Alors souviens-t'en bien, l'Ashwarden."
+msgstr "Then remember it well, Ashwarden."
+
+msgid "Alors, ce chapardeur ? Demande donc aux gens du village : quelqu'un a forcément vu quelque chose."
+msgstr "So, that pilferer? Go ask the villagers: somebody must have seen something."
+
+msgid "Alors, l'Ashwarden, une revanche ? Non ? Je comprends, je comprends..."
+msgstr "So, Ashwarden, a rematch? No? I understand, I understand..."
+
+msgid "Alors... on fait équipe ?"
+msgstr "So... shall we team up?"
+
+msgid "Amulette des Yrenn"
+msgstr "Yrenn Amulet"
+
+msgid "Anneau du marchand"
+msgstr "Merchant's Ring"
+
+msgid "Antidote"
+msgstr "Antidote"
+
+msgid "Araignée"
+msgstr "Spider"
+
+msgid "Araignée géante"
+msgstr "Giant Spider"
+
+msgid "Arc de frêne"
+msgstr "Ashwood Bow"
+
+msgid "Archère"
+msgstr "Archer"
+
+msgid "Arme"
+msgstr "Weapon"
+
+msgid "Armure"
+msgstr "Armor"
+
+msgid "Ashwarden ! Vous voilà revenu... Et le marchand ?"
+msgstr "Ashwarden! You're back... And the merchant?"
+
+msgid "Ashwarden de l'Ordre des Cendres"
+msgstr "Ashwarden of the Order of Ashes"
+
+msgid "Attaque"
+msgstr "Attack"
+
+msgid "Attaque +1"
+msgstr "Attack +1"
+
+msgid "Attends... t'en as bu combien, toi ?"
+msgstr "Wait... how many have you had?"
+
+msgid "Attention, attention ! Pardon, m'sieur le chevalier des cheminées !"
+msgstr "Look out, look out! Sorry, Mister Chimney Knight!"
+
+msgid "Au fond de la salle, la roche rougeoie comme une forge éteinte : le filon de pierre-de-braise."
+msgstr "At the back of the chamber, the rock glows like a dying forge: the emberstone vein."
+
+msgid "Aucun Ashwarden ne ferait ça. Ce cercle ne sert pas à chasser quelque chose. Il sert à l'appeler."
+msgstr "No Ashwarden would do this. This circle isn't meant to drive something away. It's meant to call it."
+
+msgid "Aucun objet précieux pour l'instant."
+msgstr "No key items yet."
+
+msgid "Aucune pièce à équiper pour cet emplacement."
+msgstr "No gear to equip in this slot."
+
+msgid "Aucune quête pour l'instant. Oswin, à l'auberge, aurait peut-être du travail."
+msgstr "No quests yet. Oswin, at the inn, might have some work."
+
+msgid "Aujourd'hui, il abat un chêne plus vite que moi. Et il ne se prive pas de me le rappeler."
+msgstr "Today he fells an oak faster than I do. And he never misses a chance to remind me."
+
+msgid "Avant-hier, à l'aube, j'allais couper du bois à la lisière. Le petit Pépin filait dans les herbes hautes, une miche sous le bras."
+msgstr "The day before yesterday, at dawn, I was going to cut wood at the edge of the forest. Little Pépin was darting through the tall grass, a loaf under his arm."
+
+msgid "Barnabé"
+msgstr "Barnabé"
+
+msgid "Barnabé ! Champion de la chope trois hivers de suite. Un concours, l'Ashwarden ? Le perdant paie la tournée."
+msgstr "Barnabé! Tankard champion three winters running. A contest, Ashwarden? Loser buys the round."
+
+msgid "Bon ! Ils dormiront dans la paille qu'il m'a déjà volée, ça fera des économies. Et Pépin m'aidera au fournil tous les matins."
+msgstr "Fine! They'll sleep in the straw he already stole from me, it'll save money. And Pépin will help me in the bakehouse every morning."
+
+msgid "Bon. Le forgeron n'exagérait pas."
+msgstr "Well. The blacksmith wasn't exaggerating."
+
+msgid "Bon. Ma bourse, Pépin. Et le pain de Margot, la paille, la couverture, le coussin..."
+msgstr "All right. My purse, Pépin. And Margot's bread, the straw, the blanket, the cushion..."
+
+msgid "Bon. À part me faire perdre mon temps à t'écouter parler de toi, qu'est-ce que tu viens chercher ici ?"
+msgstr "Right. Besides wasting my time listening to you talk about yourself, what are you here for?"
+
+msgid "Bonjour, étranger. Je suis Margot : la ferme, le fournil, et tout le pain d'Eclatvin."
+msgstr "Hello, stranger. I'm Margot: the farm, the bakehouse, and all the bread in Eclatvin."
+
+msgid "Brenna"
+msgstr "Brenna"
+
+msgid "Brenna demande de retrouver son frère Aldric, parti couper du bois près du lac et jamais revenu."
+msgstr "Brenna asks you to find her brother Aldric, who went to cut wood near the lake and never came back."
+
+msgid "Brenna. Et rassure-toi, le tien, je risque pas de l'oublier. Tu l'as crié trois fois."
+msgstr "Brenna. And don't worry, I'm not likely to forget yours. You shouted it three times."
+
+msgid "Brenna... Évidemment, Brenna. Elle a dû retourner tout le village."
+msgstr "Brenna... Of course, Brenna. She must have turned the whole village upside down."
+
+msgid "Brigandine légère"
+msgstr "Light Brigandine"
+
+msgid "C'est ce que dirait n'importe quel pilleur. Ne bouge pas. Je descends."
+msgstr "That's what any looter would say. Don't move. I'm coming down."
+
+msgid "C'est la cape de l'Ordre des Cendres, morveux."
+msgstr "It's the cape of the Order of Ashes, you brat."
+
+msgid "C'est la dernière ! Retournons à la porte du temple."
+msgstr "That's the last one! Let's go back to the temple door."
+
+msgid "C'est moi qui lui ai mis sa première hache entre les mains. Il avait huit ans, il pouvait à peine la soulever."
+msgstr "I'm the one who put his first axe in his hands. He was eight, he could barely lift it."
+
+msgid "C'est mon frère, Aldric. Il est parti couper du bois dans la forêt il y a deux jours. Il n'est jamais rentré."
+msgstr "It's my brother, Aldric. He went to cut wood in the forest two days ago. He never came back."
+
+msgid "C'est toi, Godric ? Brenna dit que c'est toi qui as élevé Aldric."
+msgstr "Is that you, Godric? Brenna says you're the one who raised Aldric."
+
+msgid "C'est vrai ?! ... Tiens, prends mon trésor, alors. C'est ce que j'ai de plus précieux."
+msgstr "Really?! ... Here, take my treasure, then. It's the most precious thing I have."
+
+msgid "Caillou porte-bonheur"
+msgstr "Lucky Pebble"
+
+msgid "Caractéristiques"
+msgstr "Stats"
+
+msgid "Carquois tressé"
+msgstr "Braided Quiver"
+
+msgid "Carte"
+msgstr "Map"
+
+msgid "Ce chemin descend vers le lac. Aldric allait souvent couper du bois par là..."
+msgstr "This path leads down to the lake. Aldric often went to cut wood that way..."
+
+msgid "Ce chien n'a que lui, et lui n'a que ce chien. Ta grange est grande, non ?"
+msgstr "That dog has only him, and he has only that dog. Your barn is big, isn't it?"
+
+msgid "Ce n'est pas le bon ordre. Il doit y avoir une logique."
+msgstr "That's not the right order. There must be some logic to it."
+
+msgid "Ce ne sont pas des goules qui font des nœuds pareils."
+msgstr "Ghouls don't tie knots like that."
+
+msgid "Ce ne sont pas les goules qui l'ont tué. Des hommes l'ont emmené là-bas pour un rituel. Ceux-là, je vais les trouver."
+msgstr "It wasn't the ghouls who killed him. Men took him there for a ritual. Those men, I'm going to find them."
+
+msgid "Ce que tout le monde chuchote ici. Ceux qui ont pris la route de l'est ces derniers jours ont entendu des cris du côté des vieilles ruines."
+msgstr "What everyone's whispering around here. Those who took the east road these past few days heard screams from the old ruins."
+
+msgid "Ce sera plus tôt que tu ne le crois."
+msgstr "That will be sooner than you think."
+
+msgid "Cette nuit, une petite silhouette a traversé la place, un panier au bras. Elle filait vers le sud, vers la forêt."
+msgstr "Last night, a small figure crossed the square with a basket on one arm. Heading south, toward the forest."
+
+msgid "Changer : %s"
+msgstr "Change: %s"
+
+msgid "Charger"
+msgstr "Load"
+
+msgid "Charger cette partie ? Ce qui n'est pas sauvegardé sera perdu."
+msgstr "Load this game? Unsaved progress will be lost."
+
+msgid "Charger une partie"
+msgstr "Load Game"
+
+msgid "Cherche gaillard pas trop froussard pour me rapporter de la pierre-de-braise, du fond de la grotte. Les araignées sont fournies, la torche aussi : passer à la forge."
+msgstr "Looking for a lad not too faint of heart to bring me ember-stone from the back of the cave. Spiders are included, and so is the torch: stop by the forge."
+
+msgid "Chercher Aldric du côté du lac, au-delà de la cascade : sa clairière est à l'ouest du lac."
+msgstr "Search for Aldric by the lake, beyond the waterfall: his clearing is west of the lake."
+
+msgid "Chevalier des cheminées ! Chevalier des cheminées ! Attrape-moi si tu peux !"
+msgstr "Chimney Knight! Chimney Knight! Catch me if you can!"
+
+msgid "Colporteur"
+msgstr "Peddler"
+
+msgid "Commanditaire : %s"
+msgstr "Client: %s"
+
+msgid "Commence par l'équiper, ta lame. Les chansons, on verra après."
+msgstr "Start by equipping your blade. We'll see about songs afterward."
+
+msgid "Continuer"
+msgstr "Continue"
+
+msgid "Contrat : %s"
+msgstr "Contract: %s"
+
+msgid "Contrat accepté : voir le journal du grimoire."
+msgstr "Contract accepted: see the grimoire's journal."
+
+msgid "Contre l'arbre mort, un homme est assis, une hache sur les genoux. Sa jambe est entourée d'un chiffon rougi."
+msgstr "Against the dead tree, a man sits with an axe across his knees. His leg is wrapped in a reddened rag."
+
+msgid "Cotte de mailles"
+msgstr "Chain Mail"
+
+msgid "Coup d'os"
+msgstr "Bone Strike"
+
+msgid "Coup de bouclier"
+msgstr "Shield Bash"
+
+msgid "Coup de poing"
+msgstr "Punch"
+
+msgid "Coup simple, un ennemi"
+msgstr "Basic strike, one enemy"
+
+msgid "Couper la musique"
+msgstr "Mute music"
+
+msgid "Critique ! "
+msgstr "Critical! "
+
+msgid "Crochets"
+msgstr "Fangs"
+
+msgid "Cuir d'Ashwarden"
+msgstr "Ashwarden Leather"
+
+msgid "Cuir renforcé de plaques de métal, usé par les routes."
+msgstr "Leather reinforced with metal plates, worn by the roads."
+
+msgid "D'Aubreval ! Une noble de la capitale, perdue au milieu des poules. Qu'est-ce qui t'amène si loin de tes salons ?"
+msgstr "D'Aubreval! A noblewoman from the capital, lost among the chickens. What brings you so far from your salons?"
+
+msgid "D'accord, l'Ashwarden. Mais tu marches devant, et tu ne te mets pas dans ma ligne de tir."
+msgstr "All right, Ashwarden. But you walk in front, and you stay out of my line of fire."
+
+msgid "D'accord. Il viendra avec moi."
+msgstr "All right. He'll come with me."
+
+msgid "D'accord. Message reçu."
+msgstr "All right. Message received."
+
+msgid "D'autres Ashwardens sont passés par ici ?"
+msgstr "Have other Ashwardens been through here?"
+
+msgid "Dame Aelis d'Aubreval. Et « la belle » va garder ses distances, merci."
+msgstr "Lady Aelis d'Aubreval. And \"fair lady\" will keep her distance, thank you."
+
+msgid "Dans la terre humide, des empreintes de goules, beaucoup. Et des pas d'homme qui filent vers la rive, en courant."
+msgstr "In the damp earth, ghoul tracks, lots of them. And a man's footprints running toward the shore."
+
+msgid "Dans le noir de la grotte"
+msgstr "In the Dark of the Cave"
+
+msgid "Dans les villages, on barricade les portes avant la nuit, on s'enferme en espérant qu'une nouvelle journée s'offrira à eux."
+msgstr "In the villages, doors are barricaded before nightfall, and people shut themselves in, hoping a new day will be granted to them."
+
+msgid "Dans ton sac : %d"
+msgstr "In your bag: %d"
+
+msgid "De la farine renversée au pied du pétrin. Dedans, de petites empreintes de pieds nus filent vers la porte."
+msgstr "Spilled flour at the foot of the kneading trough. In it, small barefoot prints race toward the door."
+
+msgid "De vous, non. Mais tout le monde connaît le symbole sur votre cape. Et on a besoin de quelqu'un comme vous."
+msgstr "About you, no. But everyone knows the symbol on your cloak. And we need someone like you."
+
+msgid "Depuis des semaines, des goules rôdent autour du village. Les routes sont coupées, et plusieurs d'entre nous ont déjà été attaqués."
+msgstr "For weeks, ghouls have been prowling around the village. The roads are cut off, and several of us have already been attacked."
+
+msgid "Depuis plusieurs nuits, quelqu'un se sert dans ma réserve : du pain, un jambon, et même la paille de ma grange ! Rien de précieux, mais je n'en dors plus. Je paierai qui m'attrapera ce chapardeur.\n\n— Margot, à la ferme au bout du chemin."
+msgstr "For several nights now, someone has been helping themselves to my pantry: bread, a ham, and even the straw from my barn! Nothing valuable, but I can't sleep a wink. I'll pay whoever catches this pilferer.\n\n— Margot, at the farm at the end of the path."
+
+msgid "Depuis, je me suis juré de ne plus jamais laisser quelqu'un disparaître sous mes yeux."
+msgstr "Since then, I've sworn never to let anyone vanish before my eyes again."
+
+msgid "Derrière les herbes hautes, un abri de bottes de paille. Une couverture de laine, un coussin brodé... et Pépin, accroupi."
+msgstr "Behind the tall grass, a shelter made of straw bales. A wool blanket, an embroidered cushion... and Pépin, crouching."
+
+msgid "Des Yrenn agenouillés devant une flamme. Leurs âmes s'élèvent vers les quatre temples. Une inscription court sous leurs pieds."
+msgstr "Yrenn kneeling before a flame. Their souls rise toward the four temples. An inscription runs beneath their feet."
+
+msgid "Des brigands ont tué ma famille, il y a des années. Ce soir-là, je suis arrivée trop tard."
+msgstr "Bandits killed my family years ago. That night, I arrived too late."
+
+msgid "Des centaines d'années passèrent, et le peuple des Yrenn disparut."
+msgstr "Hundreds of years went by, and the Yrenn people faded away."
+
+msgid "Des dizaines. Enfin... pas de poules."
+msgstr "Dozens. Well... not chickens."
+
+msgid "Des gamins qui se prennent pour des légendes, j'en vois passer tous les mois. La plupart finissent la gueule dans un caniveau."
+msgstr "Kids who think they're legends, I see them come through every month. Most end up face-down in a gutter."
+
+msgid "Des goules rôdent à deux pas, et toi, tu arroses tes plantes ?"
+msgstr "Ghouls are prowling a stone's throw away, and you're watering your plants?"
+
+msgid "Des goules, un marchand qui disparaît... Ça commence à ressembler à un contrat."
+msgstr "Ghouls, a merchant who vanishes... This is starting to sound like a contract."
+
+msgid "Des goules. Elles rôdent autour du village depuis des semaines. Le sang mène jusqu'au temple, là-haut."
+msgstr "Ghouls. They've been prowling around the village for weeks. The blood leads to the temple, up there."
+
+msgid "Des goules. Pépin, derrière moi !"
+msgstr "Ghouls. Pépin, get behind me!"
+
+msgid "Des hommes en capuche qui commandent aux goules... Ça ne me plaît pas du tout."
+msgstr "Hooded men commanding ghouls... I don't like this at all."
+
+msgid "Des hommes... Que les Cendres nous gardent. Les routes ne seront pas sûres de sitôt."
+msgstr "Men... May the Ashes keep us. The roads won't be safe for some time."
+
+msgid "Des lanières de viande séchée et salée, enveloppées dans un torchon. « On ne mène pas une enquête le ventre vide », a dit Margot."
+msgstr "Strips of dried, salted meat wrapped in a cloth. \"You don't run an investigation on an empty stomach,\" Margot said."
+
+msgid "Des marques de griffes partout sur le bois. Des goules. Et pas qu'une seule."
+msgstr "Claw marks all over the wood. Ghouls. And more than one."
+
+msgid "Des monstres surgissent !"
+msgstr "Monsters appear!"
+
+msgid "Des pieds d'enfant... Intéressant."
+msgstr "A child's feet... Interesting."
+
+msgid "Des poils de chien. Un chien n'a que faire d'un coussin brodé... sauf pour dormir dessus."
+msgstr "Dog hair. A dog has no use for an embroidered cushion... except to sleep on it."
+
+msgid "Des runes. Elles sont encore allumées, après mille ans."
+msgstr "Runes. They're still lit, after a thousand years."
+
+msgid "Des soucis ? J'en ai déjà assez comme ça, merci."
+msgstr "Worries? I have enough of those already, thanks."
+
+msgid "Des toiles couvrent les parois, épaisses comme des draps. Certaines tiennent encore leurs proies, emmaillotées."
+msgstr "Webs cover the walls, thick as bedsheets. Some still hold their prey, wrapped up tight."
+
+msgid "Descendre au fond de la grotte du sentier, au-dessus du chariot, jusqu'au filon de pierre-de-braise."
+msgstr "Go down to the back of the trail cave, above the cart, to the vein of ember-stone."
+
+msgid "Deux jours... avec les goules qui rôdent dans le coin."
+msgstr "Two days... with ghouls prowling around out there."
+
+msgid "Deux écus."
+msgstr "Two crowns."
+
+msgid "Devant le filon, une masse sombre se déplie. Huit pattes, huit yeux, et des crochets longs comme des dagues."
+msgstr "In front of the vein, a dark mass unfolds. Eight legs, eight eyes, and fangs as long as daggers."
+
+msgid "Dis... Tu veux bien le prendre avec toi, Stone ? Moi j'peux pas le garder, la mère Margot va me tuer."
+msgstr "Say... Would you take Stone with you? I can't keep him, Mother Margot will kill me."
+
+msgid "Dit l'homme qui se fait appeler « gardien des cendres ». Charmant programme."
+msgstr "Says the man who calls himself \"keeper of the ashes\". Charming program."
+
+msgid "Donner à :"
+msgstr "Give to:"
+
+msgid "Donnée par Margot"
+msgstr "Given by Margot"
+
+msgid "Dormir (%d écus)"
+msgstr "Sleep (%d crowns)"
+
+msgid "Doucement, mon grand... Tiens."
+msgstr "Easy, big fellow... Here."
+
+msgid "Drôle d'endroit pour graver un loup."
+msgstr "Odd place to carve a wolf."
+
+msgid "Du pain, de la viande, de la paille, une couverture, un coussin... et des poils de chien."
+msgstr "Bread, meat, straw, a blanket, a cushion... and dog hair."
+
+msgid "Dès que tu passes les dernières maisons, garde la main sur ton épée, petit. Les bêtes peuvent surgir de n'importe où."
+msgstr "Once you're past the last houses, keep your hand on your sword, kid. The beasts can spring out from anywhere."
+
+msgid "Défense"
+msgstr "Defense"
+
+msgid "Défense +1"
+msgstr "Defense +1"
+
+msgid "Dérobe une potion ou une fiole de mana à un ennemi. Gratuit."
+msgstr "Steals a potion or mana vial from an enemy. Free."
+
+msgid "Eclatvin et ses environs"
+msgstr "Eclatvin and its surroundings"
+
+msgid "Eclatvin · chez Aelis"
+msgstr "Eclatvin · Aelis's place"
+
+msgid "Eclatvin · la ferme de Margot"
+msgstr "Eclatvin · Margot's farm"
+
+msgid "Eclatvin · la maison des jumelles"
+msgstr "Eclatvin · the twins' house"
+
+msgid "Eh bien... Personne ne m'avait dit que ce village cachait une telle merveille."
+msgstr "Well... Nobody told me this village was hiding such a marvel."
+
+msgid "Elle disait quoi ?"
+msgstr "What did she say?"
+
+msgid "Elle est assise sur ma pierre. Évidemment."
+msgstr "She's sitting on my stone. Of course."
+
+msgid "Elle est vivante ?!"
+msgstr "It's alive?!"
+
+msgid "Elle te va bien, cette lame. Prends-en soin, et ramène-la-moi si elle s'ébrèche."
+msgstr "That blade suits you well. Take care of it, and bring it back to me if it chips."
+
+msgid "Empoisonné"
+msgstr "Poisoned"
+
+msgid "En chair, en os et en cape. Et je n'ai jamais eu de griffes, si c'est ce qui t'inquiète."
+msgstr "In the flesh, bone and cloak. And I've never had claws, if that's what worries you."
+
+msgid "En chair, en os et en cuir. Zylrak, de l'Ordre des Cendres. On parle déjà de moi jusqu'ici ?"
+msgstr "In the flesh, bone and leather. Zylrak, of the Order of Ashes. Are they already talking about me all the way out here?"
+
+msgid "Encore là ? La grotte est au-dessus du chariot, pas dans ma forge. Et n'oublie pas les antidotes de Myrtille."
+msgstr "Still here? The cave is above the cart, not in my forge. And don't forget Myrtille's antidotes."
+
+msgid "Encore là ? Les ruines sont à l'est, et ma bière est toujours à deux écus."
+msgstr "Still here? The ruins are to the east, and my beer is still two crowns."
+
+msgid "Encore toi ?"
+msgstr "You again?"
+
+msgid "Encore toi ? Va donc faire un tour à l'auberge, il paraît qu'on y cherche quelqu'un d'important."
+msgstr "You again? Go take a stroll by the inn, I hear they're looking for someone important there."
+
+msgid "Enfermer le fragment du premier temple dans la cendre."
+msgstr "Seal the first temple's fragment in ash."
+
+msgid "Enfin quelqu'un qui me comprend."
+msgstr "Finally, someone who understands me."
+
+msgid "Enfin... pour mon jardin, hein. Juste pour le jardin."
+msgstr "Well... for my garden, that is. Just for the garden."
+
+msgid "Entrée  ·  Échap  fermer"
+msgstr "Enter  ·  Esc  close"
+
+msgid "Entrée : passer"
+msgstr "Enter: skip"
+
+msgid "Espace : Grimoire"
+msgstr "Space: Grimoire"
+
+msgid "Et au fond, une armure, debout devant un autel. Et là, par terre... quelqu'un."
+msgstr "And at the far end, a suit of armor standing before an altar. And there, on the ground... someone."
+
+msgid "Et ce matin, près du pétrin : des petites traces de pas dans la farine renversée. Des pieds d'enfant, si tu veux mon avis."
+msgstr "And this morning, near the trough: little footprints in the spilled flour. A child's feet, if you ask me."
+
+msgid "Et de %d. Il en reste %d à trouver pour les encoches de la porte."
+msgstr "That's %d. %d more to find for the notches in the door."
+
+msgid "Et je me suis juré de ne plus laisser personne disparaître sous mes yeux. Si les gens d'Eclatvin se mettent à disparaître eux aussi..."
+msgstr "And I swore never to let anyone vanish before my eyes again. If the people of Eclatvin start disappearing too..."
+
+msgid "Et le marchand qu'on attendait hier n'est jamais arrivé. Sans lui, plus de vivres, plus de remèdes... Le village ne tiendra pas longtemps."
+msgstr "And the merchant we were expecting yesterday never arrived. Without him, no supplies, no remedies... The village won't hold out much longer."
+
+msgid "Et les trente écus promis. Un contrat est un contrat."
+msgstr "And the thirty crowns I promised. A contract is a contract."
+
+msgid "Et maintenant ? Le sceau est brisé, on ne peut pas le remettre en place."
+msgstr "And now? The seal is broken, we can't put it back."
+
+msgid "Et ne le laisse plus retourner seul à ce lac. Moi, il ne m'écoute pas."
+msgstr "And don't let him go back to that lake alone. He doesn't listen to me."
+
+msgid "Et non, on ne s'échange pas pour faire des farces aux clients. Enfin... pas souvent."
+msgstr "And no, we don't swap places to play tricks on customers. Well... not often."
+
+msgid "Et personne ne m'avait dit que les villages laissaient traîner leurs mercenaires sur la place publique."
+msgstr "And nobody told me villages let their mercenaries loiter in the public square."
+
+msgid "Et pour ton nom... Zylrak. Tu vois ? Je l'ai retenu."
+msgstr "And as for your name... Zylrak. See? I remembered it."
+
+msgid "Et prends soin de ce chien ! Il a l'air d'avoir trouvé un bon maître."
+msgstr "And take good care of that dog! He looks like he's found a good master."
+
+msgid "Et puis les goules sont sorties de la brume. Pas pour eux : pour moi. Comme si on les avait lâchées."
+msgstr "And then the ghouls came out of the mist. Not for them: for me. As if they'd been set loose."
+
+msgid "Et si j'arrive pas à lire ?"
+msgstr "And what if I can't read it?"
+
+msgid "Et si tu l'attrapes, mon chapardeur, ne lui fais pas de mal. Ramène-le-moi par l'oreille !"
+msgstr "And if you catch my little pilferer, don't hurt him. Bring him back to me by the ear!"
+
+msgid "Et toi, pourquoi tu les traques ?"
+msgstr "And you, why are you hunting them?"
+
+msgid "Et toi, t'es qui pour venir me faire ce genre de remarque chez moi ?"
+msgstr "And who are you to come make that kind of remark in my own shop?"
+
+msgid "Et toi, tu as un nom, ou tu passes tes journées à lire dans la tête des gens ?"
+msgstr "And you, do you have a name, or do you spend your days reading people's minds?"
+
+msgid "Et voilà ta torche. Résine et chiffon goudronné : elle tiendra jusqu'au fond, et même au retour si tu traînes pas."
+msgstr "And here's your torch. Resin and tarred cloth: it'll last all the way to the bottom, and even on the way back if you don't dawdle."
+
+msgid "Examiner la fenêtre de chez Aelis (la porte ouverte de la longue maison)."
+msgstr "Examine the window at Aelis's place (the open door of the longhouse)."
+
+msgid "Explorer le temple et retrouver le marchand."
+msgstr "Explore the temple and find the merchant."
+
+msgid "Fais vite, Ashwarden. Je suis trop vieux pour enterrer encore quelqu'un de ma famille."
+msgstr "Hurry, Ashwarden. I'm too old to bury another member of my family."
+
+msgid "Fermé à clé. C'est la maison qu'Aelis loue... Si je veux entrer, il faudra d'abord lui parler : elle traîne souvent juste devant."
+msgstr "Locked. This is the house Aelis rents... If I want to get in, I'll have to talk to her first: she often hangs around right outside."
+
+msgid "Feu"
+msgstr "Fire"
+
+msgid "Fiole de mana"
+msgstr "Mana Vial"
+
+msgid "Flammes qui brûlent un ennemi. Dégâts moyens."
+msgstr "Flames that burn an enemy. Medium damage."
+
+msgid "Flèche perçante"
+msgstr "Piercing Arrow"
+
+msgid "Flèche qui ignore l'armure. Affecte un ennemi."
+msgstr "An arrow that ignores armor. Hits one enemy."
+
+msgid "Flèches  choisir      Entrée  valider      Suppr  revenir"
+msgstr "Arrows  choose      Enter  confirm      Del  back"
+
+msgid "Forgeron"
+msgstr "Blacksmith"
+
+msgid "Forgée par le forgeron d'Eclatvin dans la pierre-de-braise de la grotte. La lame garde une lueur rouge, comme un charbon sous la cendre."
+msgstr "Forged by Eclatvin's blacksmith from the ember-stone of the cave. The blade keeps a red glow, like a coal beneath the ash."
+
+msgid "Fragment d'âme"
+msgstr "Soul Fragment"
+
+msgid "Fragment gravé des Yrenn"
+msgstr "Engraved Yrenn Fragment"
+
+msgid "Fuir le combat"
+msgstr "Flee the battle"
+
+msgid "Fuite"
+msgstr "Flee"
+
+msgid "Garde ta bourse pour l'instant. Mais retiens bien le nom de celui qui va sauver ton village."
+msgstr "Keep your purse for now. But remember the name of the one who's going to save your village."
+
+msgid "Garde ta bourse, je te l'avais dit. Mais les potions, je les prends."
+msgstr "Keep your purse, I told you. But the potions, I'll take."
+
+msgid "Garder Stone"
+msgstr "Keep Stone"
+
+msgid "Gardien corrompu"
+msgstr "Corrupted Guardian"
+
+msgid "Gobelin ailé"
+msgstr "Winged Goblin"
+
+msgid "Godric"
+msgstr "Godric"
+
+msgid "Goule"
+msgstr "Ghoul"
+
+msgid "Goule des brumes"
+msgstr "Mist Ghoul"
+
+msgid "Grand-mère ! Tu sais parler aux dames, toi."
+msgstr "Grandma! You certainly know how to talk to the ladies."
+
+msgid "Griffes"
+msgstr "Claws"
+
+msgid "Griffes glacées"
+msgstr "Icy Claws"
+
+msgid "Griffure"
+msgstr "Scratch"
+
+msgid "Grimoire"
+msgstr "Grimoire"
+
+msgid "Ha ! Alors c'est elle qui m'a mordu. Tu viens de venger ma jambe, gamin."
+msgstr "Ha! So she's the one who bit me. You've just avenged my leg, lad."
+
+msgid "Ha ! Je retire ce que j'ai dit sur les Ashwardens. Enfin... ce que Brenna en disait."
+msgstr "Ha! I take back what I said about the Ashwardens. Well... what Brenna said about them."
+
+msgid "Ha ! Tant que tu payes, gamin, je te grave même le nom de ta mère."
+msgstr "Ha! As long as you pay, kid, I'll even engrave your mother's name."
+
+msgid "Ha... 12 000 ? Évidemment. C'est pile le prix que j'avais en tête."
+msgstr "Ha... 12,000? Of course. That's exactly the price I had in mind."
+
+msgid "Hache runique"
+msgstr "Runic Axe"
+
+msgid "Hahaha ! T'as vu ta cape ? On dirait le vieux rideau de la mère Margot !"
+msgstr "Hahaha! Have you seen your cape? You look like Mother Margot's old curtain!"
+
+msgid "Hein ? Moi ?"
+msgstr "Huh? Me?"
+
+msgid "Herbes et potions de Myrtille"
+msgstr "Myrtille's Herbs and Potions"
+
+msgid "Hm. Un Ashwarden. Ça faisait longtemps qu'on n'en avait plus vu par ici."
+msgstr "Hm. An Ashwarden. It's been a long time since we've seen one around here."
+
+msgid "Hors du village, tu n'es plus chez toi. Les bêtes rôdent partout : sur les chemins, dans les bois, dans les champs. Et elles n'attendent pas qu'on les voie."
+msgstr "Outside the village, you're not at home anymore. Beasts roam everywhere: on the roads, in the woods, in the fields. And they don't wait to be seen."
+
+msgid "Hé ! C'est un très beau prénom, Barnabé !"
+msgstr "Hey! Barnabé is a very fine name!"
+
+msgid "Hé ! Je ne parle pas fort. Je parle avec... conviction."
+msgstr "Hey! I don't talk loudly. I talk with... conviction."
+
+msgid "Hé ! Les pierres ressortent toutes seules de leurs encoches."
+msgstr "Hey! The stones are popping back out of their notches on their own."
+
+msgid "Hé, toi ! La cape ! T'as une tête à tenir l'alcool. Enfin... à croire que tu le tiens."
+msgstr "Hey, you! The cloak! You look like you can hold your drink. Well... like you think you can."
+
+msgid "Hé, toi, là-bas ! Pas un pas de plus !"
+msgstr "Hey, you there! Not one step further!"
+
+msgid "Il a fui vers l'eau... L'île, au milieu du lac ? Un filet de fumée s'en échappe."
+msgstr "He fled toward the water... The island, in the middle of the lake? A thread of smoke is rising from it."
+
+msgid "Il avait faim ! Et froid ! Personne voulait de lui, alors..."
+msgstr "He was hungry! And cold! Nobody wanted him, so..."
+
+msgid "Il coupait au bord du lac, à l'ouest de la forêt. Le bois y est meilleur, mais le coin est mal fréquenté depuis quelque temps."
+msgstr "He was cutting at the edge of the lake, west of the forest. The wood is better there, but the place has had a bad reputation lately."
+
+msgid "Il en manque encore %d. Cherchons dans les ruines, en bas aussi."
+msgstr "%d are still missing. Let's search the ruins, down below too."
+
+msgid "Il est à toi, Pépin. C'est toi qui l'as nourri. On va s'arranger avec Margot."
+msgstr "He's yours, Pépin. You're the one who fed him. We'll sort things out with Margot."
+
+msgid "Il fait froid, ici. Et pourtant, les pierres brillent..."
+msgstr "It's cold in here. And yet, the stones are glowing..."
+
+msgid "Il manque les pierres qui vont dedans. J'ai vu des éclats gravés briller dans les ruines, en montant."
+msgstr "The stones that go in them are missing. I saw carved shards glowing in the ruins on the way up."
+
+msgid "Il n'y a plus rien à prendre."
+msgstr "There's nothing left to take."
+
+msgid "Il t'aime bien ! Il aime personne, d'habitude."
+msgstr "He likes you! He doesn't like anybody, usually."
+
+msgid "Il y a deux nuits, on m'a pris ma couverture de laine. La plus chaude que j'avais ! Et elle était roulée sous ma fenêtre."
+msgstr "Two nights ago, someone took my wool blanket. The warmest one I had! And it was rolled up under my window."
+
+msgid "Il y a mille ans, par une nuit de lune noire, une effroyable créature fit son apparition sur les montagnes de Karn."
+msgstr "A thousand years ago, on a night of the black moon, a dreadful creature appeared upon the mountains of Karn."
+
+msgid "Il y a quelque chose dans l'entrée. Comme un voile de lumière."
+msgstr "There's something in the doorway. Like a veil of light."
+
+msgid "Il y a trois nuits, des hommes en capuche sont venus sur la rive. Des lanternes, des chants... Ils ont tracé quelque chose dans la boue, près du panneau à la tête de loup."
+msgstr "Three nights ago, hooded men came to the shore. Lanterns, chanting... They drew something in the mud, near the sign with the wolf's head."
+
+msgid "Il y a une barque, au bout du ponton. Elle tiendra bien jusque là-bas."
+msgstr "There's a boat at the end of the pier. It should hold well enough to get there."
+
+msgid "Il y avait une araignée de la taille d'une charrette assise dessus. Elle n'a pas voulu me la prêter."
+msgstr "There was a spider the size of a cart sitting on it. She wouldn't lend it to me."
+
+msgid "Ils disent tous ça, petit. Moi, je me souviens surtout de ceux qui reviennent."
+msgstr "They all say that, kid. Me, I mostly remember the ones who come back."
+
+msgid "Ils l'ont saigné pour briser le sceau. Le cercle de cendres, dans le vestibule... C'était pour ça."
+msgstr "They bled him to break the seal. The ash circle in the vestibule... That's what it was for."
+
+msgid "Ils ont donné leurs âmes pour tenir les sceaux. Pas étonnant que cet endroit soit glacé."
+msgstr "They gave their souls to hold the seals. No wonder this place is freezing."
+
+msgid "Ils scellaient ce qu'ils ne pouvaient pas détruire. Si tu trouves une porte couverte d'inscriptions, ne force rien. Lis."
+msgstr "They sealed what they could not destroy. If you find a door covered in inscriptions, force nothing. Read."
+
+msgid "Impossible de fuir !"
+msgstr "Can't flee!"
+
+msgid "Impossible de fuir : le gardien barre le passage !"
+msgstr "Can't flee: the guardian blocks the way!"
+
+msgid "Interroger Godric, le vieux bûcheron, près des tas de bois au nord-est du village."
+msgstr "Question Godric, the old woodcutter, near the woodpiles northeast of the village."
+
+msgid "Interroger les témoins (5 indices sur 5)."
+msgstr "Question the witnesses (5 clues out of 5)."
+
+msgid "Interroger les voyageurs qui logent à l'étage de l'auberge : le colporteur et la vieille voyageuse."
+msgstr "Question the travelers staying upstairs at the inn: the peddler and the old traveler."
+
+msgid "J'ai %d pierres sur quatre."
+msgstr "I have %d stones out of four."
+
+msgid "J'ai 1 pierre sur quatre."
+msgstr "I have 1 stone out of four."
+
+msgid "J'ai connu des rages de dents plus divertissantes."
+msgstr "I've had toothaches more entertaining than you."
+
+msgid "J'ai dit « il paraît »."
+msgstr "I said \"I hear.\""
+
+msgid "J'ai pensé que tu t'ennuierais sans moi."
+msgstr "I figured you'd get bored without me."
+
+msgid "J'ai pris la barque du ponton et j'ai ramé jusqu'ici. Ma jambe n'a pas aimé la course."
+msgstr "I took the boat from the pier and rowed out here. My leg didn't enjoy the run."
+
+msgid "J'allais te le proposer."
+msgstr "I was about to suggest it."
+
+msgid "J'en suis à neuf ! Ha ! Tu paies la tournée, gardien des chopes vides !"
+msgstr "I'm on nine! Ha! You're buying the round, guardian of empty tankards!"
+
+msgid "J'te jure... l'auberge, elle tourne. C'est elle qui triche."
+msgstr "I swear... the inn is spinning. It's cheating."
+
+msgid "J'y descendais chaque printemps. Jusqu'à ce qu'une saleté d'araignée me plante ses crochets dans le mollet. Trois jours de fièvre."
+msgstr "I used to go down there every spring. Until some filthy spider sank her fangs into my calf. Three days of fever."
+
+msgid "Jamais entendu parler."
+msgstr "Never heard of you."
+
+msgid "Je le planterai dans un coin du jardin. On verra bien s'il pousse."
+msgstr "I'll plant it in a corner of the garden. We'll see if it grows."
+
+msgid "Je le ramènerai. À Brenna, et à toi."
+msgstr "I'll bring him back. To Brenna, and to you."
+
+msgid "Je m'appelle Mirabelle. Si tu te blesses dehors, passe me voir. La sauge, ça soigne mieux que les grands discours."
+msgstr "My name is Mirabelle. If you get hurt out there, come see me. Sage heals better than grand speeches."
+
+msgid "Je m'en occupe."
+msgstr "I'll take care of it."
+
+msgid "Je me repose ici quelques jours avant de reprendre la route vers le nord. Mes vieilles jambes ne sont plus ce qu'elles étaient."
+msgstr "I'm resting here a few days before heading north again. My old legs aren't what they used to be."
+
+msgid "Je me suis dit qu'il portait le pain à quelqu'un. Ce gamin n'a jamais rien mangé d'aussi gros de sa vie."
+msgstr "I figured he was bringing the bread to someone. That boy has never eaten anything that big in his life."
+
+msgid "Je n'ai pas de quoi payer la nuit..."
+msgstr "I can't afford the night..."
+
+msgid "Je plaisante ! Je reprends la route dans trois jours, si le temps tient."
+msgstr "Just kidding! I hit the road again in three days, weather permitting."
+
+msgid "Je rentre au village. Brenna va me tuer... puis me serrer à m'étouffer. Passe nous voir, Zylrak."
+msgstr "I'm going home to the village. Brenna is going to kill me... then hug me till I can't breathe. Come see us, Zylrak."
+
+msgid "Je reste avec toi. Jusqu'au temple du Loup, au moins. Il faut bien quelqu'un pour surveiller ta ligne de tir."
+msgstr "I'm staying with you. At least until the Wolf Temple. Someone has to watch your line of fire."
+
+msgid "Je reviendrai quand je saurai quoi chercher."
+msgstr "I'll come back when I know what to look for."
+
+msgid "Je sais ! Et personne au village ne veut aller le chercher. Ils ont tous trop peur."
+msgstr "I know! And nobody in the village wants to go look for him. They're all too afraid."
+
+msgid "Je savais que tu finirais par craquer."
+msgstr "I knew you'd cave eventually."
+
+msgid "Je suis désolé, Oswin. On l'a retrouvé au fond du temple des Yrenn. Il était déjà mort."
+msgstr "I'm sorry, Oswin. We found him deep in the Yrenn temple. He was already dead."
+
+msgid "Je t'avais dit que je n'avais peur de rien."
+msgstr "I told you I wasn't afraid of anything."
+
+msgid "Je te rapporte ta pierre, et tu me forges une lame digne de mon nom."
+msgstr "I'll bring you your stone, and you forge me a blade worthy of my name."
+
+msgid "Je tiens tout. L'alcool, l'épée, et ma réputation."
+msgstr "I can hold everything. Drink, sword, and my reputation."
+
+msgid "Je vais te le ramener, ton frère."
+msgstr "I'll bring your brother back to you."
+
+msgid "Je viens rien te demander du tout, le vieux."
+msgstr "I'm not here to ask you for anything, old man."
+
+msgid "Je..."
+msgstr "I..."
+
+msgid "Je... merci. Vraiment."
+msgstr "I... thank you. Truly."
+
+msgid "Jet de venin"
+msgstr "Venom Spray"
+
+msgid "Journal"
+msgstr "Journal"
+
+msgid "Justement. Si j'arrête, qu'est-ce qui restera quand tout ça sera fini ? Des chardons et des ronces."
+msgstr "Precisely. If I stop, what will be left when all this is over? Thistles and brambles."
+
+msgid "Karn's Chronicles"
+msgstr "Karn's Chronicles"
+
+msgid "L'Ordre des quoi ? Des cendres ? Comme dans la cheminée ?"
+msgstr "The Order of what? Ashes? Like in the fireplace?"
+
+msgid "L'araignée géante s'effondre dans un dernier crissement, et ne bouge plus."
+msgstr "The giant spider collapses with one last screech, and doesn't move again."
+
+msgid "L'armure bouge. Une lueur rouge s'allume au fond du heaume, là où devrait briller le bleu des Yrenn."
+msgstr "The armor moves. A red glow lights up deep inside the helm, where the Yrenn blue should shine."
+
+msgid "L'armure s'effondre. Une braise noire s'en échappe et tourne au-dessus des cendres, comme si elle cherchait une issue."
+msgstr "The armor collapses. A black ember escapes and circles above the ashes, as if searching for a way out."
+
+msgid "L'auberge"
+msgstr "The Inn"
+
+msgid "L'auberge · l'étage"
+msgstr "The Inn · upstairs"
+
+msgid "L'eau frémit autour de l'île. Des silhouettes grises émergent de la brume, ruisselantes."
+msgstr "The water ripples around the island. Gray figures rise from the mist, dripping."
+
+msgid "L'épée des Ashwardens, trempée dans la flamme de l'Ordre."
+msgstr "The Ashwardens' sword, tempered in the Order's flame."
+
+msgid "L'équipe prend la fuite !"
+msgstr "The party flees!"
+
+msgid "La braise s'éteint dans la main de Zylrak, prise dans la cendre de son gant. Zylrak obtient : Fragment d'âme."
+msgstr "The ember dies out in Zylrak's hand, caught in the ash of his glove. Zylrak obtains: Soul Fragment."
+
+msgid "La brume traîne sur l'eau. Pas un oiseau, pas une rame : le lac retient son souffle."
+msgstr "Mist lingers over the water. Not a bird, not an oar: the lake holds its breath."
+
+msgid "La fenêtre donne sur l'arrière du village. On voit la route qui descend vers la forêt."
+msgstr "The window looks out over the back of the village. You can see the road leading down to the forest."
+
+msgid "La fenêtre est au fond, à droite. Je t'ai dit de ne toucher à rien."
+msgstr "The window is at the back, on the right. I told you not to touch anything."
+
+msgid "La flamme de l'Ordre. Mais renversée."
+msgstr "The flame of the Order. But inverted."
+
+msgid "La forge"
+msgstr "The Forge"
+
+msgid "La forêt · la cascade"
+msgstr "The Forest · the waterfall"
+
+msgid "La forêt · la lisière"
+msgstr "The Forest · the edge"
+
+msgid "La forêt · le chariot"
+msgstr "The Forest · the cart"
+
+msgid "La forêt · le lac aux Brumes"
+msgstr "The Forest · the Mist Lake"
+
+msgid "La grotte du sentier · l'entrée"
+msgstr "The Trail Cave · the entrance"
+
+msgid "La grotte du sentier · le filon"
+msgstr "The Trail Cave · the vein"
+
+msgid "La grotte du sentier · les toiles"
+msgstr "The Trail Cave · the webs"
+
+msgid "La grotte du sentier, au-dessus du chariot"
+msgstr "The trail cave, above the cart"
+
+msgid "La maison que je loue est juste derrière moi. Va voir la fenêtre si ça te chante. Et ne touche à rien."
+msgstr "The house I'm renting is right behind me. Go look at the window if you must. And don't touch anything."
+
+msgid "La meilleure, c'est la même que les autres. Deux écus."
+msgstr "The best is the same as the others. Two crowns."
+
+msgid "La mère Margot, fermière"
+msgstr "Mother Margot, farmer"
+
+msgid "La route de l'est... Elle mène aux ruines. C'est par là que le marchand devait arriver."
+msgstr "The east road... It leads to the ruins. That's the way the merchant was supposed to arrive."
+
+msgid "La sauvegarde a échoué."
+msgstr "Saving failed."
+
+msgid "La silhouette a une tête de loup. Des guerriers yrenn l'encerclent ; leurs lances brillent du même bleu que ces pierres."
+msgstr "The figure has the head of a wolf. Yrenn warriors surround it; their spears glow the same blue as these stones."
+
+msgid "La souche entaillée attend toujours son bûcheron."
+msgstr "The half-cut stump still waits for its woodcutter."
+
+msgid "Lame de braise"
+msgstr "Ember Blade"
+
+msgid "Lame rouillée"
+msgstr "Rusty Blade"
+
+msgid "Langue"
+msgstr "Language"
+
+msgid "Le Serment des Cendres"
+msgstr "The Oath of Ashes"
+
+msgid "Le filon rougeoie doucement dans le noir."
+msgstr "The vein glows softly in the dark."
+
+msgid "Le forgeron"
+msgstr "The Blacksmith"
+
+msgid "Le forgeron jette la pierre dans le foyer. Le feu vire au rouge sombre ; il martèle longtemps, sans un mot."
+msgstr "The blacksmith throws the stone into the furnace. The fire turns a deep red; he hammers for a long time, without a word."
+
+msgid "Le forgeron va adorer cette histoire. Bon, cette pierre..."
+msgstr "The blacksmith is going to love this story. Well, this stone..."
+
+msgid "Le frère de Brenna"
+msgstr "Brenna's Brother"
+
+msgid "Le gamin viendra m'aider au fournil tous les matins jusqu'à l'été : ça paiera le jambon. Et la paille."
+msgstr "The boy will come help me in the bakehouse every morning until summer: that'll pay for the ham. And the straw."
+
+msgid "Le gardien du temple était un fragment de l'âme de la Bête. Le parchemin de l'autel dit qu'il faut réunir les quatre fragments et les rendre ensemble à la flamme pour la resceller."
+msgstr "The temple guardian was a fragment of the Beast's soul. The scroll from the altar says the four fragments must be gathered and returned together to the flame to seal it again."
+
+msgid "Le lac, à l'ouest de la forêt. Ne traîne pas, petit."
+msgstr "The lake, west of the forest. Don't dawdle, kid."
+
+msgid "Le laisser à Pépin"
+msgstr "Leave him with Pépin"
+
+msgid "Le loup dort sous la pierre. Plus pour très longtemps."
+msgstr "The wolf sleeps beneath the stone. Not for much longer."
+
+msgid "Le marchand arrivait par la route de l'est. Si vous trouvez quoi que ce soit, revenez me voir."
+msgstr "The merchant was coming by the east road. If you find anything at all, come back and tell me."
+
+msgid "Le marchand disparu"
+msgstr "The Missing Merchant"
+
+msgid "Le marchand est entré là-dedans. Ou on l'y a traîné."
+msgstr "The merchant went in there. Or he was dragged in."
+
+msgid "Le marchand est retrouvé, et ton affaire avec les goules est réglée... Tu vas reprendre ta route ?"
+msgstr "The merchant is found, and your business with the ghouls is settled... Will you be moving on?"
+
+msgid "Le marchand. Il est mort depuis un jour ou deux, les mains liées, une entaille en travers de la gorge."
+msgstr "The merchant. He's been dead a day or two, hands bound, a gash across his throat."
+
+msgid "Le marchand. L'armure ne bouge pas, mais je n'aime pas ça."
+msgstr "The merchant. The armor isn't moving, but I don't like this."
+
+msgid "Le marchand... Allons le voir."
+msgstr "The merchant... Let's go see him."
+
+msgid "Le mot « éboulements » a été barré. Dessous, gravé d'une main mal assurée : « goules »."
+msgstr "The word \"rockfalls\" has been crossed out. Underneath, scrawled by an unsteady hand: \"ghouls\"."
+
+msgid "Le pain sort du four ! Ça sent bon, hein ? Reviens quand tu veux, l'Ashwarden."
+msgstr "The bread's out of the oven! Smells good, doesn't it? Come back anytime, Ashwarden."
+
+msgid "Le panneau est vide."
+msgstr "The board is empty."
+
+msgid "Le rouleau de l'autel, scellé à la cire bleue. « Quatre éclats, quatre temples. Que les porteurs de cendre rassemblent les éclats et les rendent ensemble à la flamme : alors la Bête dormira mille ans encore. »\n\nLa carte montre un loup sous l'eau : le lac, au sud de la forêt."
+msgstr "The scroll from the altar, sealed with blue wax. \"Four shards, four temples. Let the ash-bearers gather the shards and return them together to the flame: then the Beast shall sleep a thousand years more.\"\n\nThe map shows a wolf beneath the water: the lake, south of the forest."
+
+msgid "Le sac est vide."
+msgstr "The bag is empty."
+
+msgid "Le sang continue tout droit. Reste près de moi."
+msgstr "The blood goes straight ahead. Stay close to me."
+
+msgid "Le sang continue à l'intérieur. Le marchand est quelque part là-dedans."
+msgstr "The blood continues inside. The merchant is somewhere in there."
+
+msgid "Le sceau... Il se dissipe !"
+msgstr "The seal... It's dissolving!"
+
+msgid "Le temple du Loup. Ceux qui ont tué le marchand y penseront aussi. Rentrons d'abord : Oswin doit savoir."
+msgstr "The Wolf Temple. Those who killed the merchant will be thinking of it too. Let's go back first: Oswin needs to know."
+
+msgid "Le venin quitte le sang de %s."
+msgstr "The venom leaves %s's blood."
+
+msgid "Le venin ronge %s."
+msgstr "Venom gnaws at %s."
+
+msgid "Le vieil érudit de l'auberge, il saurait peut-être. Ça vaudrait le coup de lui demander."
+msgstr "The old scholar at the inn, he might know. It would be worth asking him."
+
+msgid "Le vieux mage de l'auberge, Théobald... Il parlait d'une lune, d'un loup, d'une épée et d'une flamme."
+msgstr "The old mage at the inn, Théobald... He spoke of a moon, a wolf, a sword, and a flame."
+
+msgid "Le village"
+msgstr "The Village"
+
+msgid "Le voleur d'Eclatvin"
+msgstr "The Thief of Eclatvin"
+
+msgid "Le voleur de la mère Margot ? Hm. J'ai peut-être vu quelque chose."
+msgstr "Mother Margot's thief? Hm. I may have seen something."
+
+msgid "Le voleur de la mère Margot, peut-être bien... Raison de plus pour aller la voir, à sa ferme du nord-est."
+msgstr "Mother Margot's thief, perhaps... All the more reason to go see her at her farm to the northeast."
+
+msgid "Les Ashwardens savaient enfermer ce genre de chose dans la cendre. C'est pour ça que l'Ordre existe. Enfin... existait."
+msgstr "The Ashwardens knew how to lock this kind of thing away in ash. That's why the Order exists. Well... existed."
+
+msgid "Les Yrenn, peuple d'elfes magiciens aujourd'hui disparus, furent appelés pour terrasser la Bête."
+msgstr "The Yrenn, a people of elven mages now long vanished, were called upon to slay the Beast."
+
+msgid "Les cendres se souviennent toujours du feu, Ashwarden. Même quand le feu, lui, a oublié."
+msgstr "The ashes always remember the fire, Ashwarden. Even when the fire has forgotten."
+
+msgid "Les encoches du sceau"
+msgstr "The Seal's Notches"
+
+msgid "Les fleurs, idiot ! Des soucis, des pensées, de la sauge... Tout ce petit monde a soif, même quand le village a peur."
+msgstr "The flowers, you fool! Marigolds, pansies, sage... All these little ones are thirsty, even when the village is afraid."
+
+msgid "Les fragments d'âme"
+msgstr "The Soul Fragments"
+
+msgid "Les herbes hautes de la lisière, au sud du carrefour. Allons voir ça."
+msgstr "The tall grass at the forest edge, south of the crossroads. Let's go have a look."
+
+msgid "Les héros paient d'avance. C'est les seuls clients qui reviennent pas toujours."
+msgstr "Heroes pay up front. They're the only customers who don't always come back."
+
+msgid "Les nouvelles vont vite. C'est normal, quand on est quelqu'un d'important."
+msgstr "News travels fast. That's only natural when you're somebody important."
+
+msgid "Les pensées sont superbes ce matin, tu ne trouves pas ? ... Non, bien sûr. Les hommes avec une épée ne regardent jamais les fleurs."
+msgstr "The pansies are gorgeous this morning, don't you think? ... No, of course not. Men with swords never look at the flowers."
+
+msgid "Les porteurs de cendre... Les Ashwardens. Et regarde, une carte : un loup, sous l'eau. On dirait le lac, au sud de la forêt."
+msgstr "The ash-bearers... The Ashwardens. And look, a map: a wolf, beneath the water. It looks like the lake, south of the forest."
+
+msgid "Les quatre fragments vont dans les encoches de la porte du temple."
+msgstr "The four fragments fit into the notches of the temple door."
+
+msgid "Les revoilà ! Celle du milieu, c'est elle qui m'a mordu !"
+msgstr "Here they come again! The one in the middle, she's the one who bit me!"
+
+msgid "Les ruines, hein... Merci, Torvald."
+msgstr "The ruins, huh... Thanks, Torvald."
+
+msgid "Les tavernes de Karn vont avoir une nouvelle chanson."
+msgstr "The taverns of Karn will have a new song."
+
+msgid "Les traces de sang... Elles s'arrêtent juste devant cette porte."
+msgstr "The bloodstains... They stop right in front of this door."
+
+msgid "Les traces partent vers l'est, vers les ruines. Pas de temps à perdre."
+msgstr "The tracks lead east, toward the ruins. No time to lose."
+
+msgid "Leur venin te ronge tant que dure le combat. Passe chez Myrtille prendre des antidotes : amers, mais efficaces."
+msgstr "Their venom eats away at you for as long as the fight lasts. Stop by Myrtille's for antidotes: bitter, but effective."
+
+msgid "Lieu : %s"
+msgstr "Location: %s"
+
+msgid "Lune, loup, épée, flamme. C'était donc ça."
+msgstr "Moon, wolf, sword, flame. So that was it."
+
+msgid "Lune, loup, épée, flamme... Chez les Yrenn, l'ordre compte toujours. Souviens-t'en."
+msgstr "Moon, wolf, sword, flame... Among the Yrenn, order always matters. Remember that."
+
+msgid "Lunebrise ? Sérieusement ? Ta mère t'aimait pas, ou..."
+msgstr "Moonbreeze? Seriously? Did your mother not love you, or..."
+
+msgid "Léger et précis. Ysolde l'a taillé elle-même."
+msgstr "Light and precise. Ysolde carved it herself."
+
+msgid "Ma bourse ! ... Le petit morveux."
+msgstr "My purse! ... That little scamp."
+
+msgid "Ma jambe se remet. Godric dit que je devrai attendre l'été pour abattre un chêne. Il exagère."
+msgstr "My leg is healing. Godric says I'll have to wait until summer to fell an oak. He's exaggerating."
+
+msgid "Magie"
+msgstr "Magic"
+
+msgid "Mais dis-moi, Ashwarden... Si tu vas vers l'est, tu croiseras peut-être les ruines des Yrenn."
+msgstr "But tell me, Ashwarden... If you head east, you may come across the ruins of the Yrenn."
+
+msgid "Mana max"
+msgstr "Max Mana"
+
+msgid "Mana max +2"
+msgstr "Max Mana +2"
+
+msgid "Marché conclu."
+msgstr "Deal."
+
+msgid "Margot"
+msgstr "Margot"
+
+msgid "Menteur. Allez, en route, l'Ashwarden."
+msgstr "Liar. Come on, let's go, Ashwarden."
+
+msgid "Mercenaire ? Zylrak, Ashwarden de l'Ordre des Cendres. Retiens bien ce nom, il va bientôt..."
+msgstr "Mercenary? Zylrak, Ashwarden of the Order of Ashes. Remember that name, it will soon..."
+
+msgid "Merci pour la précision."
+msgstr "Thanks for the clarification."
+
+msgid "Merci, l'ami. Je la couvrirai du sang de mes ennemis... et je dirai à tout le monde d'où elle vient."
+msgstr "Thanks, friend. I'll cover it in the blood of my enemies... and I'll tell everyone where it came from."
+
+msgid "Merci... Et cette fois, je te promets de retenir ton nom."
+msgstr "Thank you... And this time, I promise to remember your name."
+
+msgid "Merci... Merci, Ashwarden. Que les Cendres vous gardent."
+msgstr "Thank you... Thank you, Ashwarden. May the Ashes keep you."
+
+msgid "Mes affaires. Qui ne regardent pas un homme dont la cape sent le feu de camp."
+msgstr "My business. Which is none of the concern of a man whose cloak reeks of campfire."
+
+msgid "Mille ans plus tard, la lune noire est revenue, et avec elle les créatures de la Bête."
+msgstr "A thousand years later, the black moon has returned, and with it the creatures of the Beast."
+
+msgid "Mirabelle"
+msgstr "Mirabelle"
+
+msgid "Mmh. Aldric dit que tu as crié ton nom aux goules avant de les frapper."
+msgstr "Mmh. Aldric says you shouted your name at the ghouls before hitting them."
+
+msgid "Mmh. Tu sais ce que je crois ? Ceux qui répètent leur nom à tout bout de champ..."
+msgstr "Mmh. You know what I think? People who keep repeating their name at every turn..."
+
+msgid "Moi, je dis rien. Mais si j'étais toi, je regarderais par là."
+msgstr "Me, I say nothing. But if I were you, I'd look that way."
+
+msgid "Mon coussin brodé ! Il était sur le rebord de ma fenêtre, et il a disparu cette nuit. Et toi, tu traînes dans le village depuis des jours. Coïncidence ?"
+msgstr "My embroidered cushion! It was on my windowsill, and it vanished last night. And you've been loitering around the village for days. Coincidence?"
+
+msgid "Morsure"
+msgstr "Bite"
+
+msgid "Myrtille"
+msgstr "Myrtille"
+
+msgid "N'en profite pas, Ashwarden."
+msgstr "Don't get smug, Ashwarden."
+
+msgid "N'y touche pas ! C'est un sceau. Les Yrenn fermaient leurs temples par magie."
+msgstr "Don't touch it! It's a seal. The Yrenn closed their temples with magic."
+
+msgid "Ne réussissant pas à la détruire totalement, ils sacrifièrent leurs âmes et fragmentèrent celle de la bête pour la sceller dans quatre temples."
+msgstr "Unable to destroy it completely, they sacrificed their souls and shattered the Beast's own, sealing it away in four temples."
+
+msgid "Ni homme ni loup... C'est elle, la Bête des vieilles histoires."
+msgstr "Neither man nor wolf... It's her, the Beast from the old stories."
+
+msgid "Ni homme, ni bête, certains disent qu'elle avait une apparence de loup sur deux pattes... et les morts se relevaient sur son passage."
+msgstr "Neither man nor beast, some say it looked like a wolf standing on two legs... and the dead rose in its wake."
+
+msgid "Niv. %d"
+msgstr "Lv. %d"
+
+msgid "Niveau"
+msgstr "Level"
+
+msgid "Niveau %d !"
+msgstr "Level %d!"
+
+msgid "Non"
+msgstr "No"
+
+msgid "Non. Quelque chose l'habite. Ce n'est plus un gardien... C'est la Bête qui regarde par ses yeux."
+msgstr "No. Something inhabits it. It's no longer a guardian... It's the Beast looking through its eyes."
+
+msgid "Nouvelle partie"
+msgstr "New Game"
+
+msgid "Objet · %d en réserve"
+msgstr "Item · %d in stock"
+
+msgid "Objets"
+msgstr "Items"
+
+msgid "Oh ! Attention où tu mets les pieds, l'étranger. Tu as failli écraser mes soucis."
+msgstr "Oh! Watch where you step, stranger. You nearly crushed my marigolds."
+
+msgid "On dira à personne que l'Ashwarden a perdu contre un type qui s'appelle Barnabé."
+msgstr "We won't tell anyone the Ashwarden lost to a man named Barnabé."
+
+msgid "On m'a volé ma bourse aussi, figure-toi. Je cherche ce voleur pour la mère Margot."
+msgstr "Somebody stole my purse too, as it happens. I'm looking for that thief on behalf of Mother Margot."
+
+msgid "On n'a pas grand-chose, mais on paiera ce qu'on peut. Retrouvez-le, je vous en supplie."
+msgstr "We don't have much, but we'll pay what we can. Find him, I beg you."
+
+msgid "Oswin"
+msgstr "Oswin"
+
+msgid "Oswin attendait ses vivres. Il faudra lui dire."
+msgstr "Oswin was waiting for his supplies. Someone will have to tell him."
+
+msgid "Oswin donne 3 potions et 2 fioles de mana à Zylrak."
+msgstr "Oswin gives Zylrak 3 potions and 2 mana vials."
+
+msgid "Oswin, l'aubergiste, demande de retrouver le marchand qui devait ravitailler le village et n'est jamais arrivé."
+msgstr "Oswin, the innkeeper, asks you to find the merchant who was supposed to resupply the village and never arrived."
+
+msgid "Ou quand on parle très, très fort."
+msgstr "Or when you talk very, very loudly."
+
+msgid "Oui"
+msgstr "Yes"
+
+msgid "Oui, toi. C'est toi qui as attaqué le chariot, sur la route de l'est ? Tu vas me le payer !"
+msgstr "Yes, you. Are you the one who attacked the cart on the east road? You'll pay for this!"
+
+msgid "PM"
+msgstr "MP"
+
+msgid "PV"
+msgstr "HP"
+
+msgid "PV max"
+msgstr "Max HP"
+
+msgid "PV max +4"
+msgstr "Max HP +4"
+
+msgid "Panneau des contrats"
+msgstr "Contract Board"
+
+msgid "Par l'enclume... Tu l'as. Et pas un petit éclat : regarde-moi cette couleur."
+msgstr "By the anvil... You got it. And not just a small chip: look at that color."
+
+msgid "Parchemin des Yrenn"
+msgstr "Yrenn Scroll"
+
+msgid "Parler à Aelis : elle se tient devant la longue maison qu'elle loue, au sud-est de la place."
+msgstr "Talk to Aelis: she stands in front of the longhouse she rents, southeast of the square."
+
+msgid "Partie en cours"
+msgstr "Game in Progress"
+
+msgid "Partie sauvegardée dans l'emplacement %d."
+msgstr "Game saved in slot %d."
+
+msgid "Pas assez d'écus."
+msgstr "Not enough crowns."
+
+msgid "Pas aujourd'hui."
+msgstr "Not today."
+
+msgid "Pas de corps. Juste des traces dans la boue, qui partent vers l'est... Ils l'ont traîné."
+msgstr "No body. Just tracks in the mud, leading east... They dragged him away."
+
+msgid "Pas de tournée offerte pour le héros du jour ?"
+msgstr "No round on the house for the hero of the day?"
+
+msgid "Pas maintenant"
+msgstr "Not now"
+
+msgid "Pas mes affaires. Pour l'instant."
+msgstr "Not my business. For now."
+
+msgid "Pas pour qui dort dehors, l'ami. Moi, à ta place, je chercherais quelqu'un qui a froid la nuit."
+msgstr "Not for someone who sleeps outdoors, friend. If I were you, I'd look for someone who gets cold at night."
+
+msgid "Pas si je la prends d'abord."
+msgstr "Not if I take it first."
+
+msgid "Pas tout de suite. Mieux vaut que je sois prêt avant de m'y aventurer."
+msgstr "Not right now. Better that I'm prepared before venturing out there."
+
+msgid "Passant par les failles de l'Outre-Lune, elles rôdent de nouveau dans les forêts du sud..."
+msgstr "Slipping through the rifts of the Beyond-Moon, they once again prowl the forests of the south..."
+
+msgid "Passer à la forge chercher la torche."
+msgstr "Stop by the forge to pick up the torch."
+
+msgid "Patron ! Ta meilleure bière pour l'Ashwarden qui va sauver ce village."
+msgstr "Boss! Your best beer for the Ashwarden who's going to save this village."
+
+msgid "Pendant le combat, Stone s'est jeté sur une goule et l'a tenue par la jambe, le temps que Zylrak frappe."
+msgstr "During the fight, Stone leapt onto a ghoul and held it by the leg while Zylrak struck."
+
+msgid "Pfff. T'as même pas une égratignure. Moi j'dis que t'as jamais rien tué du tout."
+msgstr "Pfff. You don't even have a scratch. I say you've never killed anything at all."
+
+msgid "Phoenix"
+msgstr "Phoenix"
+
+msgid "Pierre-de-braise"
+msgstr "Ember Stone"
+
+msgid "Pillage"
+msgstr "Plunder"
+
+msgid "Piqué"
+msgstr "Dive"
+
+msgid "Pluie de flèches"
+msgstr "Arrow Rain"
+
+msgid "Plus tard"
+msgstr "Later"
+
+msgid "Potion"
+msgstr "Potion"
+
+msgid "Potions, fioles de mana : tout est fait maison, avec les herbes du jardin. Regarde donc."
+msgstr "Potions, mana vials: everything's homemade, with herbs from the garden. Take a look."
+
+msgid "Pour la grotte"
+msgstr "For the cave"
+
+msgid "Pour le forgeron"
+msgstr "For the blacksmith"
+
+msgid "Pour mon jardin, hein. Juste pour le jardin."
+msgstr "For my garden, mind you. Just for the garden."
+
+msgid "Prendre la barque ?"
+msgstr "Take the boat?"
+
+msgid "Prendre la barque, au bout du ponton, et rejoindre l'île."
+msgstr "Take the boat at the end of the pier and reach the island."
+
+msgid "Prends soin de lui, hein. Il adore renifler partout : il trouve plein de trucs, des fois. Des os, des cailloux, des écus..."
+msgstr "Take care of him, okay? He loves sniffing around everywhere: he finds lots of stuff, sometimes. Bones, pebbles, crowns..."
+
+msgid "Prenez ça. C'est tout ce qui me reste en remèdes, mais vous en aurez plus besoin que nous."
+msgstr "Take this. It's all I have left in remedies, but you'll need them more than we do."
+
+msgid "Précieux"
+msgstr "Treasures"
+
+msgid "Pépin"
+msgstr "Pépin"
+
+msgid "Pépin ?! C'était donc lui... Et tout ça pour nourrir un chien errant."
+msgstr "Pépin?! So it was him... And all that to feed a stray dog."
+
+msgid "Pépin file entre les jambes de Zylrak et disparaît derrière les maisons."
+msgstr "Pépin darts between Zylrak's legs and vanishes behind the houses."
+
+msgid "Qu'elles viennent. Mon épée a faim."
+msgstr "Let them come. My sword is hungry."
+
+msgid "Quant à toi, voilà ce que je te dois. Quarante écus, comme promis."
+msgstr "As for you, here's what I owe you. Forty crowns, as promised."
+
+msgid "Quatre ! ... Ou deux. Deux fois deux."
+msgstr "Four! ... Or two. Twice two."
+
+msgid "Quatre encoches..."
+msgstr "Four notches..."
+
+msgid "Quatre temples, quatre morceaux d'âme... Et on est dans l'un d'eux."
+msgstr "Four temples, four pieces of soul... And we're standing in one of them."
+
+msgid "Que tu criais ton nom sur la place. Zylrak, c'est ça ?"
+msgstr "That you shouted your name in the square. Zylrak, was it?"
+
+msgid "Quelqu'un a ajouté au charbon, en grosses lettres : « COUVRE-FEU À LA NUIT TOMBÉE »."
+msgstr "Someone has added in charcoal, in big letters: \"CURFEW AT NIGHTFALL\"."
+
+msgid "Quelqu'un au village saurait peut-être lire l'écriture des Yrenn. Un érudit, un vieux fou..."
+msgstr "Someone in the village might be able to read the Yrenn script. A scholar, an old fool..."
+
+msgid "Quelques chopes plus tard..."
+msgstr "A few tankards later..."
+
+msgid "Quelques clous rouillés, des bouts de papier arrachés... Rien d'intéressant pour l'instant."
+msgstr "A few rusty nails, scraps of torn paper... Nothing of interest for now."
+
+msgid "Qui t'a... Peu importe. Et toi, la belle, tu as un nom ?"
+msgstr "Who told you... Never mind. And you, fair lady, do you have a name?"
+
+msgid "Qui va là ?! ... Ah. T'as pas une tête de goule, toi."
+msgstr "Who goes there?! ... Ah. You don't look like a ghoul."
+
+msgid "Quitter"
+msgstr "Quit"
+
+msgid "Quoi ?! Mais je suis justement là pour retrouver le marchand !"
+msgstr "What?! But I'm here precisely to find the merchant!"
+
+msgid "Ramener Aldric à la rive."
+msgstr "Bring Aldric back to the shore."
+
+msgid "Ramer"
+msgstr "Row"
+
+msgid "Ramer jusqu'à l'île"
+msgstr "Row to the island"
+
+msgid "Ramer jusqu'à l'île ?"
+msgstr "Row to the island?"
+
+msgid "Ramène-la-moi entière, et peut-être que je retiendrai ton nom."
+msgstr "Bring it back to me in one piece, and maybe I'll remember your name."
+
+msgid "Ramène-le, Zylrak. S'il te plaît."
+msgstr "Bring him back, Zylrak. Please."
+
+msgid "Rapporte la pierre, et on verra si ton nom mérite une lame."
+msgstr "Bring back the stone, and we'll see if your name deserves a blade."
+
+msgid "Rapporter la pierre-de-braise au forgeron."
+msgstr "Bring the ember-stone back to the blacksmith."
+
+msgid "Raté ! %s se méfie."
+msgstr "Missed! %s is on guard."
+
+msgid "Regarde le sol... Le même cercle que sur la porte, en grand."
+msgstr "Look at the floor... The same circle as on the door, only bigger."
+
+msgid "Regarde les dalles, à nos pieds : quatre encoches, et des symboles gravés tout autour."
+msgstr "Look at the flagstones at our feet: four notches, with symbols carved all around."
+
+msgid "Regarde les murs, l'Ashwarden. Les Yrenn y ont gravé des fresques."
+msgstr "Look at the walls, Ashwarden. The Yrenn carved frescoes into them."
+
+msgid "Remettre la musique"
+msgstr "Unmute music"
+
+msgid "Rempart de cendres"
+msgstr "Ash Bulwark"
+
+msgid "Rend %d PM à un allié."
+msgstr "Restores %d MP to an ally."
+
+msgid "Rend %d PV à un allié."
+msgstr "Restores %d HP to an ally."
+
+msgid "Rendre compte à la mère Margot."
+msgstr "Report back to Mother Margot."
+
+msgid "Rentrer au ponton"
+msgstr "Head back to the pier"
+
+msgid "Rentrer au ponton ?"
+msgstr "Head back to the pier?"
+
+msgid "Rentrer à l'auberge annoncer la nouvelle à Oswin."
+msgstr "Return to the inn and tell Oswin the news."
+
+msgid "Repose en paix. On dira à Oswin ce qui t'est arrivé."
+msgstr "Rest in peace. We'll tell Oswin what happened to you."
+
+msgid "Reprendre"
+msgstr "Resume"
+
+msgid "Restaure 15 PV à un allié."
+msgstr "Restores 15 HP to an ally."
+
+msgid "Restaure 8 PM à un allié."
+msgstr "Restores 8 MP to an ally."
+
+msgid "Restaure une part importante des PV. Soigne aussi le venin."
+msgstr "Restores a large share of HP. Also cures venom."
+
+msgid "Reste derrière moi."
+msgstr "Stay behind me."
+
+msgid "Rester ici"
+msgstr "Stay here"
+
+msgid "Retirer"
+msgstr "Remove"
+
+msgid "Retourner à l'écran titre ? Ce qui n'est pas sauvegardé sera perdu."
+msgstr "Return to the title screen? Unsaved progress will be lost."
+
+msgid "Retrouver Brenna, au village."
+msgstr "Find Brenna in the village."
+
+msgid "Retrouver la bourse que Pépin a « empruntée » sur la place."
+msgstr "Recover the purse that Pépin “borrowed” in the square."
+
+msgid "Retrouver le chariot du marchand, sur la route de l'est."
+msgstr "Find the merchant's cart on the eastern road."
+
+msgid "Reviens quand ton nom voudra dire quelque chose, Ashwarden."
+msgstr "Come back when your name means something, Ashwarden."
+
+msgid "Rien d'autre ? Ni écus, ni bijoux ?"
+msgstr "Nothing else? No crowns, no jewelry?"
+
+msgid "Rien de précieux : tout ce qu'il faut pour nourrir une bête et lui faire un lit au chaud."
+msgstr "Nothing valuable: everything you need to feed a beast and make it a warm bed."
+
+msgid "Rien de précieux. Du pain, de la viande, de la paille. C'est bien ça le plus bizarre."
+msgstr "Nothing valuable. Bread, meat, straw. That's the strangest part."
+
+msgid "Ruban de Brenna"
+msgstr "Brenna's Ribbon"
+
+msgid "Rubans, aiguilles, savon parfumé ! ... Ah, t'as pas une tête à acheter du savon. Dommage, ça te ferait pas de mal."
+msgstr "Ribbons, needles, scented soap! ... Ah, you don't look like the soap-buying type. Shame, it wouldn't do you any harm."
+
+msgid "Ruines des Yrenn · la montée"
+msgstr "Yrenn Ruins · the ascent"
+
+msgid "Ruines des Yrenn · le parvis"
+msgstr "Yrenn Ruins · the forecourt"
+
+msgid "Récompense : %s"
+msgstr "Reward: %s"
+
+msgid "Réduit les dégâts reçus de 50% pendant 3 tours."
+msgstr "Reduces damage taken by 50% for 3 turns."
+
+msgid "Réglée ? Ces goules ne sortent pas de terre par hasard. Tant qu'un éclat de la Bête remue quelque part, il en sortira d'autres."
+msgstr "Settled? These ghouls don't come out of the ground by chance. As long as a shard of the Beast stirs somewhere, more will come."
+
+msgid "Sale gosse..."
+msgstr "Little brat..."
+
+msgid "Salut, chevalier ! Il va bien, Stone ? Tu lui donnes à manger, hein ?"
+msgstr "Hey, knight! Is Stone doing okay? You're feeding him, right?"
+
+msgid "Sans torche, je n'irai pas bien loin. Je reviendrai plus tard."
+msgstr "Without a torch, I won't get far. I'll come back later."
+
+msgid "Sauvegarder"
+msgstr "Save"
+
+msgid "Sauvegarder — choisis un emplacement"
+msgstr "Save — choose a slot"
+
+msgid "Seul, je risque d'y laisser des plumes, là-haut. Et toi aussi."
+msgstr "Alone, I might leave a few feathers up there. And so might you."
+
+msgid "Si tu cherches du travail, j'ai mis une affiche sur le panneau, près de l'auberge. Un voleur qui me rend chèvre."
+msgstr "If you're looking for work, I put up a notice on the board near the inn. A thief who's driving me up the wall."
+
+msgid "Si tu retournes au lac, méfie-toi de la brume. Et des hommes en capuche."
+msgstr "If you go back to the lake, beware of the mist. And of the men in hoods."
+
+msgid "Si vous allez vers le lac, Ashwarden, soyez prudent. On dit que là-bas, même les loups ne hurlent plus."
+msgstr "If you go toward the lake, Ashwarden, be careful. They say that out there, even the wolves no longer howl."
+
+msgid "Signe : %s !"
+msgstr "Sign: %s!"
+
+msgid "Signes"
+msgstr "Signs"
+
+msgid "Soigne le venin d'un allié, en combat ou ici. Le venin des araignées ne part pas tout seul : tant qu'il coule, le héros perd des PV à chaque tour de combat."
+msgstr "Cures an ally's venom, in battle or here. Spider venom doesn't fade on its own: while it runs, the hero loses HP every battle turn."
+
+msgid "Soigne le venin d'un allié."
+msgstr "Cures an ally's venom."
+
+msgid "Sous l'inscription, quelqu'un a gravé une tête de loup au couteau."
+msgstr "Beneath the inscription, someone has carved a wolf's head with a knife."
+
+msgid "Squelette"
+msgstr "Skeleton"
+
+msgid "Stone dort dans la grange avec moi, maintenant ! Et la mère Margot lui garde les croûtes du pain."
+msgstr "Stone sleeps in the barn with me now! And Mother Margot saves him the bread crusts."
+
+msgid "Stone suit désormais Zylrak. Quand il s'arrête et aboie, il y a quelque chose à déterrer."
+msgstr "Stone now follows Zylrak. When he stops and barks, there's something to dig up."
+
+msgid "Stone, non ! ... Il mord pas. Enfin, presque pas."
+msgstr "Stone, no! ... He doesn't bite. Well, hardly ever."
+
+msgid "Suivre les traces de sang jusqu'aux ruines des Yrenn."
+msgstr "Follow the trail of blood to the Yrenn ruins."
+
+msgid "Sur l'autel, là où brillait l'éclat, un rouleau scellé à la cire bleue. L'écriture des Yrenn, et des dessins à l'encre."
+msgstr "On the altar, where the shard once shone, a scroll sealed with blue wax. Yrenn writing, and ink drawings."
+
+msgid "Sur le rebord de la fenêtre, coincée dans une écharde du bois : une touffe de poils roux et gris."
+msgstr "On the windowsill, caught in a splinter of wood: a tuft of red and gray hair."
+
+msgid "Système"
+msgstr "System"
+
+msgid "T'as pas idée de ce que tu viens de faire."
+msgstr "You have no idea what you've just done."
+
+msgid "T'as vu ?! T'as vu Stone ? Il t'a défendu !"
+msgstr "Did you see?! Did you see Stone? He defended you!"
+
+msgid "T'enquêtes sur le voleur ? Alors écoute bien, parce que moi aussi j'y suis passé."
+msgstr "Investigating the thief? Then listen closely, because I got hit too."
+
+msgid "T'es un vrai chevalier, en fait. Même avec ta cape de rideau."
+msgstr "You're a real knight, actually. Even with your curtain cape."
+
+msgid "Taille du gardien"
+msgstr "Guardian's Cleave"
+
+msgid "Talent : %s !"
+msgstr "Talent: %s!"
+
+msgid "Talents"
+msgstr "Talents"
+
+msgid "Talisman des Cendres"
+msgstr "Talisman of Ashes"
+
+msgid "Te revoilà, l'Ashwarden ! Qu'est-ce qu'il te faut aujourd'hui ?"
+msgstr "There you are again, Ashwarden! What do you need today?"
+
+msgid "Temple des Yrenn · la galerie"
+msgstr "Yrenn Temple · the gallery"
+
+msgid "Temple des Yrenn · la salle du gardien"
+msgstr "Yrenn Temple · the guardian's hall"
+
+msgid "Temple des Yrenn · le vestibule"
+msgstr "Yrenn Temple · the vestibule"
+
+msgid "Temps de jeu"
+msgstr "Play Time"
+
+msgid "Tes pierres"
+msgstr "Your Stones"
+
+msgid "Théobald"
+msgstr "Théobald"
+
+msgid "Théobald Lunebrise. Érudit, mage, et accessoirement l'esprit le plus cultivé à cent lieues à la ronde."
+msgstr "Théobald Moonbreeze. Scholar, mage, and incidentally the most cultured mind within a hundred leagues."
+
+msgid "Tiens donc. Un porteur d'épée. Laisse-moi deviner : tu viens me demander une potion pour avoir l'air plus intelligent ?"
+msgstr "Well, well. A sword-bearer. Let me guess: you've come to ask me for a potion to look smarter?"
+
+msgid "Tiens, l'Ashwarden. C'est toi qui as décroché mon affiche ?"
+msgstr "Well, the Ashwarden. Are you the one who took down my notice?"
+
+msgid "Tiens, plus de moqueries ? Ça doit être sérieux."
+msgstr "Well, no more mockery? It must be serious."
+
+msgid "Tiens, prends ça : de la viande séchée. On ne mène pas une enquête le ventre vide."
+msgstr "Here, take this: dried meat. You can't run an investigation on an empty stomach."
+
+msgid "Tiens, tiens... Le grand Ashwarden qui a crié son nom sur toute la place du village ?"
+msgstr "Well, well... The great Ashwarden who shouted his name across the whole village square?"
+
+msgid "Tiens. C'était le ruban de notre mère : il porte chance à ceux qui reviennent. Garde-le."
+msgstr "Here. This was our mother's ribbon: it brings luck to those who come back. Keep it."
+
+msgid "Tiens. Équilibrée, trempée trois fois, aussi tranchante que ta langue. Ça fera 12 000 écus."
+msgstr "Here. Balanced, tempered three times, as sharp as your tongue. That'll be 12,000 crowns."
+
+msgid "Tiens... Un anneau d'argent, coincé sous une caisse. Le sceau d'une guilde marchande. Je le garde en lieu sûr, le marchand me remerciera."
+msgstr "Well... A silver ring, wedged under a crate. The seal of a merchant guild. I'll keep it safe; the merchant will thank me."
+
+msgid "Toi ! Rends-moi mon coussin, voleur !"
+msgstr "You! Give me back my cushion, thief!"
+
+msgid "Toi, tu n'as peur de rien, pas vrai ? Enfin... c'est ce que tu racontes à tout le monde."
+msgstr "You're not afraid of anything, are you? Well... that's what you tell everyone."
+
+msgid "Ton épée, peut-être. Mais garde les yeux ouverts quand même."
+msgstr "Your sword, maybe. But keep your eyes open anyway."
+
+msgid "Ton... coussin ?"
+msgstr "Your... cushion?"
+
+msgid "Torche du forgeron"
+msgstr "Blacksmith's Torch"
+
+msgid "Torvald"
+msgstr "Torvald"
+
+msgid "Tourne ton appareil"
+msgstr "Rotate your device"
+
+msgid "Trop petite pour un brigand, trop rapide pour un vieillard. Un enfant, je dirais."
+msgstr "Too small for a bandit, too quick for an old man. A child, I'd say."
+
+msgid "Trouver la cachette de Pépin, dans les herbes hautes de la lisière."
+msgstr "Find Pépin's hideout in the tall grass at the forest edge."
+
+msgid "Trouver le temple du Loup, sous le lac."
+msgstr "Find the Wolf temple, beneath the lake."
+
+msgid "Trouver un moyen d'ouvrir la porte du temple."
+msgstr "Find a way to open the temple door."
+
+msgid "Trouvé sur l'autel du gardien"
+msgstr "Found on the guardian's altar"
+
+msgid "Tu commences sérieusement à me chauffer. Des armes comme les miennes, t'en trouveras nulle part ailleurs dans Karn."
+msgstr "You're really starting to get on my nerves. Weapons like mine, you won't find anywhere else in Karn."
+
+msgid "Tu comptes me fixer comme ça encore longtemps ?"
+msgstr "Are you going to keep staring at me like that for much longer?"
+
+msgid "Tu l'as ramené. ... Tiens, prends ça : trente écus. Ne discute pas, c'est pour la hache que je n'aurai pas à lui racheter."
+msgstr "You brought him back. ... Here, take this: thirty crowns. Don't argue, it's for the axe I won't have to buy him again."
+
+msgid "Tu pars chercher Aldric ? Il me rapportait toujours des fleurs sauvages des bords du lac..."
+msgstr "Off to find Aldric? He always used to bring me wildflowers from the lakeside..."
+
+msgid "Tu sais lire ça ?"
+msgstr "Can you read that?"
+
+msgid "Tu sais lire, c'est déjà ça. La pierre-de-braise, c'est un minerai rouge qui pousse au fond de la grotte du sentier, au-dessus du chariot renversé."
+msgstr "You can read, that's something. Emberstone is a red ore that grows at the bottom of the cave along the trail, above the overturned cart."
+
+msgid "Tu sais quelque chose ?"
+msgstr "You know something?"
+
+msgid "Un Ashwarden ? Ici ?"
+msgstr "An Ashwarden? Here?"
+
+msgid "Un anneau d'argent trouvé sous les caisses du chariot. Il porte le sceau d'une guilde marchande."
+msgstr "A silver ring found under the crates of the cart. It bears the seal of a merchant guild."
+
+msgid "Un caillou percé d'un trou, poli par des années de poche. Pépin jure qu'il porte bonheur : c'est son trésor."
+msgstr "A pebble with a hole through it, polished by years in a pocket. Pépin swears it brings luck: it's his treasure."
+
+msgid "Un carquois de cuir tressé, léger : les flèches viennent toutes seules sous les doigts."
+msgstr "A light quiver of braided leather: the arrows come to hand all by themselves."
+
+msgid "Un cercle tracé à la cendre... Et du sang au milieu. Celui du marchand, sûrement."
+msgstr "A circle drawn in ash... And blood in the middle. The merchant's, no doubt."
+
+msgid "Un chariot renversé, les caisses éventrées... C'est celui du marchand qu'Oswin attendait."
+msgstr "An overturned cart, crates ripped open... This is the merchant's cart Oswin was waiting for."
+
+msgid "Un chariot renversé... et des marques de griffes. Quelqu'un a eu de gros ennuis par ici."
+msgstr "An overturned cart... and claw marks. Someone ran into serious trouble around here."
+
+msgid "Un chien efflanqué se dresse devant le gamin. Il grogne, babines retroussées."
+msgstr "A scrawny dog stands in front of the boy. It growls, lips curled back."
+
+msgid "Un chien qui m'a sauvé la mise contre des goules. Il vient avec moi, maintenant."
+msgstr "A dog who saved my skin against the ghouls. He's coming with me now."
+
+msgid "Un client ! Entre, entre, et essuie tes bottes : ma sœur vient de passer le balai."
+msgstr "A customer! Come in, come in, and wipe your boots: my sister just swept."
+
+msgid "Un coup d'arc, un ennemi"
+msgstr "A bow shot, one enemy"
+
+msgid "Un coup simple, un ennemi"
+msgstr "A simple strike, one enemy"
+
+msgid "Un enfant qui file vers la lisière à l'aube, du pain sous le bras... Pépin cache un chien dans la forêt."
+msgstr "A child slipping off toward the forest edge at dawn, bread under his arm... Pépin is hiding a dog in the forest."
+
+msgid "Un gamin et un chien dans ma grange ? ..."
+msgstr "A boy and a dog in my barn? ..."
+
+msgid "Un grondement monte des bois. Stone se retourne, le poil hérissé."
+msgstr "A growl rises from the woods. Stone turns around, hackles raised."
+
+msgid "Un lit propre, qui sent la lavande. Ni Zylrak ni Ysolde n'ont pas sommeil pour l'instant."
+msgstr "A clean bed that smells of lavender. Neither Zylrak nor Ysolde is sleepy right now."
+
+msgid "Un lit propre, qui sent la lavande. Oswin loue la nuit %d écus."
+msgstr "A clean bed that smells of lavender. Oswin rents the night for %d crowns."
+
+msgid "Un lit propre, qui sent la lavande. Zylrak n'a pas sommeil pour l'instant."
+msgstr "A clean bed that smells of lavender. Zylrak isn't sleepy right now."
+
+msgid "Un morceau de l'âme de la Bête, arraché au gardien du premier temple et enfermé dans la cendre par Zylrak. Il est froid, et il bat doucement, comme un cœur.\n\nIl faut réunir les quatre, et les rendre ensemble à la flamme."
+msgstr "A piece of the Beast's soul, torn from the guardian of the first temple and sealed in ash by Zylrak. It is cold, and it beats softly, like a heart.\n\nAll four must be gathered and returned together to the flame."
+
+msgid "Un morceau de l'âme de la Bête. Le gardien yrenn n'était plus qu'une coquille : le fragment l'avait dévoré."
+msgstr "A piece of the Beast's soul. The Yrenn guardian was nothing but a shell: the fragment had devoured it."
+
+msgid "Un médaillon noirci, frappé de la flamme de l'Ordre. Il chauffe au contact de la peau."
+msgstr "A blackened medallion, stamped with the flame of the Order. It grows warm against the skin."
+
+msgid "Un peu. L'Ordre nous apprend les vieux signes... « Quatre éclats, quatre temples. Quand la lune noire reviendra, les sceaux céderont l'un après l'autre. »"
+msgstr "A little. The Order teaches us the old signs... \"Four shards, four temples. When the black moon returns, the seals will yield one after another.\""
+
+msgid "Un peuple fascinant. Leur écriture n'a jamais été entièrement déchiffrée. La lune, le loup, l'épée, la flamme..."
+msgstr "A fascinating people. Their writing has never been fully deciphered. The moon, the wolf, the sword, the flame..."
+
+msgid "Un rempart de cendres protège Zylrak."
+msgstr "An ash bulwark protects Zylrak."
+
+msgid "Un rempart de cendres protège l'équipe."
+msgstr "An ash bulwark protects the party."
+
+msgid "Un ruban de soie bleue, élimé, qui appartenait à la mère de Brenna et d'Aldric. Il porte chance à ceux qui reviennent."
+msgstr "A frayed ribbon of blue silk that belonged to the mother of Brenna and Aldric. It brings luck to those who return."
+
+msgid "Un soir, un étranger arrive par la route de la forêt au village d'Eclatvin, pour une halte après un long voyage."
+msgstr "One evening, a stranger arrives by the forest road at the village of Eclatvin, stopping to rest after a long journey."
+
+msgid "Un temple sous le lac... Il faudra revenir. Mais d'abord, je te ramène à ta sœur."
+msgstr "A temple under the lake... We'll have to come back. But first, I'm taking you back to your sister."
+
+msgid "Un vieux fou érudit ? Je crois que j'en ai croisé un à l'auberge."
+msgstr "A scholarly old fool? I think I ran into one at the inn."
+
+msgid "Un éclat de minerai rouge, tiède dans la main : au fond de la pierre, quelque chose rougeoie comme une braise.\n\nLe forgeron l'attend pour forger une lame."
+msgstr "A shard of red ore, warm in the hand: deep within the stone, something glows like an ember.\n\nThe blacksmith is waiting for it to forge a blade."
+
+msgid "Un éclat de pierre gravé d'une lune. « Sous la lune noire... »"
+msgstr "A stone shard engraved with a moon. \"Beneath the black moon...\""
+
+msgid "Un éclat de pierre, gravé d'%s... Il brille d'une drôle de lueur bleue."
+msgstr "A shard of stone, engraved with %s... It glows with a strange blue light."
+
+msgid "Un éclat gravé d'une flamme. « ...et la flamme la scella. »"
+msgstr "A shard engraved with a flame. \"...and the flame sealed it.\""
+
+msgid "Un éclat gravé d'une tête de loup : c'est ainsi que les Yrenn représentaient la Bête."
+msgstr "A shard engraved with a wolf's head: this is how the Yrenn depicted the Beast."
+
+msgid "Un éclat gravé d'une épée. « L'épée des Yrenn la fit plier... »"
+msgstr "A shard engraved with a sword. \"The Yrenn's sword made it bend...\""
+
+msgid "Une cotte de mailles un peu rouillée, oubliée dans les ruines. Lourde, mais elle tient."
+msgstr "A slightly rusty chain mail, forgotten in the ruins. Heavy, but it holds."
+
+msgid "Une couverture ? Drôle de butin, pour un voleur."
+msgstr "A blanket? Odd loot for a thief."
+
+msgid "Une décoction amère d'herbes des marais. Soigne le venin des araignées, en combat ou depuis le grimoire (le venin, lui, ne part pas tout seul).%s"
+msgstr "A bitter brew of marsh herbs. Cures spider venom, in battle or from the grimoire (the venom won't fade on its own).%s"
+
+msgid "Une fiole bleue qui sent la menthe et l'orage. Rend %d PM."
+msgstr "A blue vial that smells of mint and thunderstorms. Restores %d MP."
+
+msgid "Une flèche montre le nord : « Auberge, forge ». L'autre, le sud : « La forêt »."
+msgstr "One arrow points north: \"Inn, forge\". The other, south: \"The forest\"."
+
+msgid "Une goule surgit !"
+msgstr "A ghoul appears!"
+
+msgid "Une grotte... Il fait noir comme dans un four là-dedans."
+msgstr "A cave... It's pitch black in there, like inside an oven."
+
+msgid "Une inscription, gravée sous le médaillon : « Le dernier d'entre nous veillera sur l'éclat, tant que brûlera la flamme. »"
+msgstr "An inscription, carved beneath the medallion: \"The last of us will watch over the shard, as long as the flame burns.\""
+
+msgid "Une lame forgée sur mesure, 30 écus"
+msgstr "A custom-forged blade, 30 crowns"
+
+msgid "Une lame. Une vraie. Pas un de ces cure-dents que tu vends aux gardes du village. Tu te crois capable de forger une épée à ma hauteur ?"
+msgstr "A blade. A real one. Not one of those toothpicks you sell to the village guards. Do you think you can forge a sword worthy of me?"
+
+msgid "Une lune noire au-dessus des montagnes. Dessous, une silhouette immense se dresse sur deux pattes, et les morts sortent de terre tout autour d'elle."
+msgstr "A black moon above the mountains. Beneath it, an immense figure rises on two legs, and the dead climb out of the earth all around it."
+
+msgid "Une lune noire... Comme celle qui se lève en ce moment au-dessus de la forêt."
+msgstr "A black moon... Like the one rising right now above the forest."
+
+msgid "Une pierre turquoise sertie d'argent, gravée d'une lune. Elle luit faiblement dans le noir."
+msgstr "A turquoise stone set in silver, engraved with a moon. It glows faintly in the dark."
+
+msgid "Une potion rouge, épaisse et sucrée. Rend %d PV."
+msgstr "A thick, sweet red potion. Restores %d HP."
+
+msgid "Une souche à moitié entaillée, des bûches éparpillées, un panier renversé. La hache d'Aldric n'est plus là."
+msgstr "A half-cut stump, scattered logs, an overturned basket. Aldric's axe is gone."
+
+msgid "Une torche de résine et de chiffon goudronné, faite à la forge. Elle brûle longtemps et ne craint pas les courants d'air.\n\nDans le noir, elle éclaire autour de Zylrak."
+msgstr "A torch of resin and tarred cloth, made at the forge. It burns for a long time and doesn't fear drafts.\n\nIn the dark, it lights up the area around Zylrak."
+
+msgid "Une veste de toile doublée de petites plaques d'acier : elle ne gêne pas le tir."
+msgstr "A canvas jerkin lined with small steel plates: it doesn't hinder her aim."
+
+msgid "Une vieille barque amarrée au bout du ponton. Elle tient encore l'eau."
+msgstr "An old boat moored at the end of the pier. It still floats."
+
+msgid "Une épée brise l'âme de la Bête en quatre éclats de lumière. Chacun s'envole vers un temple : la lune, le loup, l'épée, la flamme."
+msgstr "A sword shatters the Beast's soul into four shards of light. Each flies off to a temple: the moon, the wolf, the sword, the flame."
+
+msgid "Utiliser un Signe magique"
+msgstr "Use a magic Sign"
+
+msgid "Utiliser un Talent"
+msgstr "Use a Talent"
+
+msgid "Utiliser un objet"
+msgstr "Use an item"
+
+msgid "Va donc demander autour de toi. Les voyageurs qui logent à l'étage de l'auberge ne dorment pas toujours, la nuit."
+msgstr "Go ask around, then. The travelers who stay upstairs at the inn don't always sleep at night."
+
+msgid "Va-t'en ! C'est ma cachette !"
+msgstr "Go away! It's my hideout!"
+
+msgid "Veiller sur l'éclat... Les gardiens n'étaient pas là pour nous arrêter. Ils retenaient la Bête."
+msgstr "Watching over the shard... The guardians weren't here to stop us. They were holding the Beast back."
+
+msgid "Vers la forêt... Merci, grand-mère."
+msgstr "Toward the forest... Thank you, grandma."
+
+msgid "Vers les ruines. Torvald avait raison. Avec un peu de chance, il est encore en vie."
+msgstr "Toward the ruins. Torvald was right. With a bit of luck, he's still alive."
+
+msgid "Viande séchée"
+msgstr "Dried Meat"
+
+msgid "Victoire ! Zylrak et Ysolde gagnent %d points d'expérience et %d écus."
+msgstr "Victory! Zylrak and Ysolde gain %d experience points and %d crowns."
+
+msgid "Victoire ! Zylrak gagne %d points d'expérience et %d écus."
+msgstr "Victory! Zylrak gains %d experience points and %d crowns."
+
+msgid "Vitesse"
+msgstr "Speed"
+
+msgid "Vitesse +1"
+msgstr "Speed +1"
+
+msgid "Voilà ce que je te dois. Quarante écus, comme promis."
+msgstr "Here's what I owe you. Forty crowns, as promised."
+
+msgid "Voilà pour la forge. On rentre."
+msgstr "That's for the forge. Time to head back."
+
+msgid "Voilà qui donne envie de rester dîner."
+msgstr "That makes you want to stay for dinner."
+
+msgid "Voilà. La Lame de braise. Elle garde la chaleur de la pierre : regarde, elle rougeoie encore."
+msgstr "There. The Ember Blade. It keeps the stone's heat: look, it's still glowing."
+
+msgid "Volée de flèches. Affecte tous les ennemis."
+msgstr "A volley of arrows. Hits all enemies."
+
+msgid "Vous, là ! Avec la cape. Vous êtes bien un Ashwarden ?"
+msgstr "You there! With the cloak. You're an Ashwarden, aren't you?"
+
+msgid "Voyageuse"
+msgstr "Traveler"
+
+msgid "Wouah, t'es un vrai chevalier ? T'as déjà tué un dragon ? Un troll ? Une poule ?"
+msgstr "Wow, you're a real knight? Have you ever killed a dragon? A troll? A chicken?"
+
+msgid "XP"
+msgstr "XP"
+
+msgid "Ysolde"
+msgstr "Ysolde"
+
+msgid "Ysolde attaque !"
+msgstr "Ysolde attacks!"
+
+msgid "Ysolde dérobe : %s !"
+msgstr "Ysolde steals: %s!"
+
+msgid "Ysolde passe au niveau %d !"
+msgstr "Ysolde reaches level %d!"
+
+msgid "Ysolde tente un pillage !"
+msgstr "Ysolde attempts a plunder!"
+
+msgid "Zombie"
+msgstr "Zombie"
+
+msgid "Zylrak"
+msgstr "Zylrak"
+
+msgid "Zylrak ! Il est rentré, il est vivant... Tu l'as vraiment ramené."
+msgstr "Zylrak! He's home, he's alive... You really brought him back."
+
+msgid "Zylrak aide Aldric à monter dans la barque, et rame jusqu'au ponton."
+msgstr "Zylrak helps Aldric into the boat, and rows to the pier."
+
+msgid "Zylrak allume la torche du forgeron. La flamme repousse le noir de quelques pas, pas plus."
+msgstr "Zylrak lights the blacksmith's torch. The flame pushes back the darkness a few steps, no more."
+
+msgid "Zylrak apprend le Signe : %s !"
+msgstr "Zylrak learns the Sign: %s!"
+
+msgid "Zylrak attaque !"
+msgstr "Zylrak attacks!"
+
+msgid "Zylrak dort d'une traite. PV et PM rechargés."
+msgstr "Zylrak sleeps straight through. HP and MP restored."
+
+msgid "Zylrak détache un éclat du filon. La pierre est tiède ; tout au fond, une lueur rouge bat doucement."
+msgstr "Zylrak chips a shard from the vein. The stone is warm; deep inside, a red glow throbs softly."
+
+msgid "Zylrak et Ysolde dorment d'une traite. PV et PM rechargés."
+msgstr "Zylrak and Ysolde sleep straight through. HP and MP restored."
+
+msgid "Zylrak et Ysolde s'effondrent..."
+msgstr "Zylrak and Ysolde collapse..."
+
+msgid "Zylrak gratte la terre là où Stone aboie... et déterre : %s !"
+msgstr "Zylrak scratches at the earth where Stone is barking... and digs up: %s!"
+
+msgid "Zylrak obtient : Parchemin des Yrenn."
+msgstr "Zylrak obtains: Yrenn Scroll."
+
+msgid "Zylrak passe au niveau %d !"
+msgstr "Zylrak reaches level %d!"
+
+msgid "Zylrak porte la main à sa ceinture. Le cordon de sa bourse pend, coupé net."
+msgstr "Zylrak reaches for his belt. The cord of his purse dangles, cut clean through."
+
+msgid "Zylrak prend la fuite !"
+msgstr "Zylrak flees!"
+
+msgid "Zylrak reçoit 30 écus."
+msgstr "Zylrak receives 30 crowns."
+
+msgid "Zylrak reçoit 40 écus."
+msgstr "Zylrak receives 40 crowns."
+
+msgid "Zylrak reçoit de la viande séchée."
+msgstr "Zylrak receives dried meat."
+
+msgid "Zylrak reçoit la Lame de braise et 30 écus."
+msgstr "Zylrak receives the Ember Blade and 30 crowns."
+
+msgid "Zylrak reçoit la torche du forgeron."
+msgstr "Zylrak receives the blacksmith's torch."
+
+msgid "Zylrak reçoit le Ruban de Brenna."
+msgstr "Zylrak receives Brenna's Ribbon."
+
+msgid "Zylrak reçoit le caillou porte-bonheur de Pépin."
+msgstr "Zylrak receives Pépin's lucky pebble."
+
+msgid "Zylrak récupère sa bourse."
+msgstr "Zylrak gets his purse back."
+
+msgid "Zylrak s'effondre..."
+msgstr "Zylrak collapses..."
+
+msgid "Zylrak tend la viande séchée de Margot. Le chien hésite, renifle... et l'avale d'un coup. Sa queue se met à battre."
+msgstr "Zylrak holds out Margot's dried meat. The dog hesitates, sniffs... and wolfs it down in one gulp. His tail starts to wag."
+
+msgid "Zylrak trouve : %s."
+msgstr "Zylrak finds: %s."
+
+msgid "Zylrak, Ashwarden de l'Ordre des Cendres. C'est Oswin, l'aubergiste du village, qui m'envoie."
+msgstr "Zylrak, Ashwarden of the Order of Ashes. Oswin, the village innkeeper, sent me."
+
+msgid "Zylrak, Ashwarden de l'Ordre des Cendres. C'est ta sœur qui m'envoie."
+msgstr "Zylrak, Ashwarden of the Order of Ashes. Your sister sent me."
+
+msgid "Zylrak, cette chose... Elle va s'enfuir !"
+msgstr "Zylrak, that thing... It's going to escape!"
+
+msgid "Zylrak, de l'Ordre des Cendres. C'est ça que tu voulais savoir ?"
+msgstr "Zylrak, of the Order of Ashes. Is that what you wanted to know?"
+
+msgid "Zylrak, de l'Ordre des Cendres. Retiens bien ce nom."
+msgstr "Zylrak, of the Order of Ashes. Remember that name."
+
+msgid "Zylrak. Ashwarden de l'Ordre des Cendres. Retiens bien ce nom : bientôt, on le chantera dans toutes les tavernes de Karn."
+msgstr "Zylrak. Ashwarden of the Order of Ashes. Remember that name: soon, it will be sung in every tavern in Karn."
+
+msgid "Zylrak. Et je compte bien qu'on se souvienne de mon passage."
+msgstr "Zylrak. And I fully intend for my passage to be remembered."
+
+msgid "Zylrak... Ce symbole. C'est le même que sur ta cape."
+msgstr "Zylrak... That symbol. It's the same as the one on your cloak."
+
+msgid "Zylrak... attends. Je peux te parler ?"
+msgstr "Zylrak... wait. Can I talk to you?"
+
+msgid "pour jouer en paysage"
+msgstr "to play in landscape"
+
+msgid "tous"
+msgstr "everyone"
+
+msgid "une flamme"
+msgstr "a flame"
+
+msgid "une lune"
+msgstr "a moon"
+
+msgid "une tête de loup"
+msgstr "a wolf's head"
+
+msgid "une épée"
+msgstr "a sword"
+
+msgid "« Chez les Yrenn, l'ordre compte toujours »... Dans quel ordre Théobald les avait-il citées, déjà ?"
+msgstr "\"Among the Yrenn, order always matters\"... In what order did Théobald name them, again?"
+
+msgid "« Eclatvin. »"
+msgstr "\"Eclatvin.\""
+
+msgid "« Lac aux Brumes. Pêche interdite après le couvre-feu. »"
+msgstr "\"Mist Lake. No fishing after curfew.\""
+
+msgid "« Les cendres se souviennent toujours du feu »... L'inconnu de l'auberge. Il savait quelque chose."
+msgstr "\"The ashes always remember the fire\"... The stranger from the inn. He knew something."
+
+msgid "« Pierre-de-braise, araignées fournies, torche aussi. » J'ai bien lu ?"
+msgstr "\"Emberstone, spiders included, torch too.\" Did I read that right?"
+
+msgid "« Que les porteurs de cendre rassemblent les éclats, et qu'ils les rendent ensemble à la flamme : alors la Bête dormira mille ans encore. »"
+msgstr "\"Let the ash-bearers gather the shards and return them together to the flame: then the Beast will sleep a thousand years more.\""
+
+msgid "« Qui se prennent pour »... ? Attends un peu, toi. Un jour, mon nom sera gravé sur les plus belles lames du royaume. Et c'est toi qui me supplieras de les forger !"
+msgstr "\"Who think they're\"...? Wait a minute, you. One day, my name will be engraved on the finest blades in the kingdom. And you'll be the one begging me to forge them!"
+
+msgid "« Ruines des Yrenn. Passage dangereux : éboulements. »"
+msgstr "« Ruins of the Yrenn. Dangerous passage: rockfalls. »"
+
+msgid "« Tant que brûle la flamme, la Bête dort. »"
+msgstr "\"As long as the flame burns, the Beast sleeps.\""
+
+msgid "« Zylrak, Ashwarden de l'Ordre des Cendres. »"
+msgstr "“Zylrak, Ashwarden of the Order of Ashes.”"
+
+msgid "À mon âge, on ne dort plus guère. Alors je regarde par la fenêtre."
+msgstr "At my age, one hardly sleeps anymore. So I watch out the window."
+
+msgid "Ça fait cinq nuits. D'abord une miche, puis un jambon entier, et voilà que la paille de ma grange s'envole par brassées !"
+msgstr "It's been five nights now. First a loaf, then a whole ham, and now the straw from my barn is flying off by the armful!"
+
+msgid "Ça sent l'humidité et... autre chose. Quelque chose qui n'aime pas la lumière."
+msgstr "It smells of damp and... something else. Something that doesn't like light."
+
+msgid "Ça, c'était Mirabelle. Moi, c'est Myrtille. Elle fait pousser, moi je distille."
+msgstr "That was Mirabelle. I'm Myrtille. She makes things grow, I distill them."
+
+msgid "Écoute... Les hommes en capuche parlaient d'un temple sous l'eau. Ils attendent « que la brume se lève, à la lune noire ». Je n'ai pas compris le reste."
+msgstr "Listen... The hooded men were talking about a temple beneath the water. They're waiting \"for the mist to rise, at the black moon.\" I didn't understand the rest."
+
+msgid "Écran titre"
+msgstr "Title Screen"
+
+msgid "Écraser la sauvegarde de l'emplacement %d ?"
+msgstr "Overwrite the save in slot %d?"
+
+msgid "Élevé... disons que j'ai essayé. Ce gamin est aussi têtu que l'était son père, paix à son âme."
+msgstr "Raised... let's say I tried. That boy is as stubborn as his father was, rest his soul."
+
+msgid "Épée de l'Ordre"
+msgstr "Sword of the Order"
+
+msgid "Équipe"
+msgstr "Team"
+
+msgid "Équipement"
+msgstr "Equipment"
+
+msgid "Équipement · %s"
+msgstr "Equipment · %s"
+
+msgid "Étreinte des brumes"
+msgstr "Embrace of the Mists"
+
+msgid "Évidemment. Juste pour le jardin."
+msgstr "Of course. Just for the garden."
+
+msgid "← →  choisir     Entrée  poser     Échap  reprendre"
+msgstr "← →  choose     Enter  place     Esc  take back"
+
+msgid "← →  onglets      Entrée  ouvrir      Suppr  fermer"
+msgstr "← →  tabs      Enter  open      Del  close"
+
+msgid "↑ ↓  choisir      Entrée  acheter      Échap  sortir"
+msgstr "↑ ↓  choose      Enter  buy      Esc  leave"
+
+msgid "↑ ↓  choisir      Entrée  lire / accepter      Échap  fermer"
+msgstr "↑ ↓  choose      Enter  read / accept      Esc  close"
+
