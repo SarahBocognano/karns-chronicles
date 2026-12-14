@@ -1,29 +1,28 @@
-[gd_scene format=4]
+[gd_scene format=4 uid="uid://b2rkaq8jy02yh"]
 
-[ext_resource type="Script" path="res://scenes/maps/map_camera_zoom.gd" id="1_d0i3x"]
-[ext_resource type="AudioStream" path="res://assets/audio/musique/village.wav" id="2_rnumk"]
+[ext_resource type="Script" uid="uid://cqn5bdx4vwqcf" path="res://scenes/maps/map_camera_zoom.gd" id="1_d0i3x"]
+[ext_resource type="AudioStream" uid="uid://cglk6endh6exu" path="res://assets/audio/musique/village.wav" id="2_rnumk"]
 [ext_resource type="TileSet" path="res://resources/tilesets/maisons.tres" id="3_hqxux"]
-[ext_resource type="Texture2D" path="res://assets/sprites/tilesets/Buildings/houses_interriors.png" id="4_owpop"]
-[ext_resource type="Texture2D" path="res://assets/sprites/objets/voleur/farine.png" id="5_hpip7"]
-[ext_resource type="Texture2D" path="res://assets/sprites/tilesets/Buildings/FL_Houses_int_FurnituresC.png" id="6_87swy"]
-[ext_resource type="Texture2D" path="res://assets/sprites/tilesets/Buildings/FL_Houses_int_FurnituresA.png" id="7_r7hco"]
-[ext_resource type="Texture2D" path="res://assets/sprites/tilesets/Buildings/FL_Houses_decoratives.png" id="8_qf6cs"]
-[ext_resource type="Texture2D" path="res://assets/sprites/tilesets/Buildings/furnitures.png" id="9_1h2j2"]
-[ext_resource type="Script" path="res://scenes/maps/point_inspection.gd" id="10_ds0g0"]
+[ext_resource type="Texture2D" uid="uid://8b8celc5oyco" path="res://assets/sprites/tilesets/Buildings/houses_interriors.png" id="4_owpop"]
+[ext_resource type="Texture2D" uid="uid://dkfhinco4ol3m" path="res://assets/sprites/objets/voleur/farine.png" id="5_hpip7"]
+[ext_resource type="Texture2D" uid="uid://chq6mvj1esfhk" path="res://assets/sprites/tilesets/Buildings/FL_Houses_int_FurnituresC.png" id="6_87swy"]
+[ext_resource type="Texture2D" uid="uid://ck4gretpjp2sn" path="res://assets/sprites/tilesets/Buildings/FL_Houses_int_FurnituresA.png" id="7_r7hco"]
+[ext_resource type="Texture2D" uid="uid://cwena7jm4ekj8" path="res://assets/sprites/tilesets/Buildings/FL_Houses_decoratives.png" id="8_qf6cs"]
+[ext_resource type="Texture2D" uid="uid://cfs4qdejh5d00" path="res://assets/sprites/tilesets/Buildings/furnitures.png" id="9_1h2j2"]
+[ext_resource type="Script" uid="uid://bx5cfwt106jtu" path="res://scenes/maps/point_inspection.gd" id="10_ds0g0"]
 [ext_resource type="Resource" path="res://resources/dialogues/margot/farine.tres" id="11_r8ad2"]
-[ext_resource type="Script" path="res://scenes/maps/pnj_lpc.gd" id="12_luf87"]
-[ext_resource type="Texture2D" path="res://assets/sprites/characters/margot.png" id="13_oou0s"]
-[ext_resource type="Script" path="res://scenes/Dialog/dialogue_conversation.gd" id="14_i7fjs"]
+[ext_resource type="Script" uid="uid://dewtt3xecf7y4" path="res://scenes/maps/pnj_lpc.gd" id="12_luf87"]
+[ext_resource type="Texture2D" uid="uid://b18uj6wkmribx" path="res://assets/sprites/characters/margot.png" id="13_oou0s"]
+[ext_resource type="Script" uid="uid://cr5skyw35upow" path="res://scenes/Dialog/dialogue_conversation.gd" id="14_i7fjs"]
 [ext_resource type="Resource" path="res://resources/dialogues/margot/margot_fin_chien.tres" id="15_kumjt"]
 [ext_resource type="Resource" path="res://resources/dialogues/margot/margot_fin_pepin.tres" id="16_h8akv"]
 [ext_resource type="Resource" path="res://resources/dialogues/margot/margot_enquete.tres" id="17_pd434"]
 [ext_resource type="Resource" path="res://resources/dialogues/margot/margot_rappel.tres" id="18_rc1ag"]
 [ext_resource type="Resource" path="res://resources/dialogues/margot/margot_bonjour.tres" id="19_w8o0u"]
 [ext_resource type="Resource" path="res://resources/dialogues/margot/margot_avant.tres" id="20_ms8g3"]
-[ext_resource type="PackedScene" path="res://scenes/characters/Player.tscn" id="21_1nfph"]
-[ext_resource type="Script" path="res://scripts/characters/player.gd" id="22_w25gu"]
-[ext_resource type="Script" path="res://scenes/maps/voleur/enquete.gd" id="23_yfovw"]
-[ext_resource type="Script" path="res://scenes/maps/map_exit.gd" id="24_eow22"]
+[ext_resource type="PackedScene" uid="uid://cpbycjr43dvwu" path="res://scenes/characters/Player.tscn" id="21_1nfph"]
+[ext_resource type="Script" uid="uid://db4xf52xfbkpm" path="res://scenes/maps/voleur/enquete.gd" id="23_yfovw"]
+[ext_resource type="Script" uid="uid://cd066m5563hct" path="res://scenes/maps/map_exit.gd" id="24_eow22"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_0jwgu"]
 size = Vector2(60, 16)
@@ -35,10 +34,10 @@ size = Vector2(28, 16)
 size = Vector2(28, 16)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ydord"]
-size = Vector2(92, 16)
+size = Vector2(92, 41.800003)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_hqesb"]
-size = Vector2(22, 16)
+size = Vector2(22, 30.800003)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_erfoy"]
 size = Vector2(22, 16)
@@ -47,10 +46,10 @@ size = Vector2(22, 16)
 size = Vector2(20, 16)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_djr6h"]
-size = Vector2(20, 16)
+size = Vector2(20, 59.200012)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_fm723"]
-size = Vector2(16, 16)
+size = Vector2(16, 28)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_xgimf"]
 size = Vector2(576, 32)
@@ -214,7 +213,7 @@ region_rect = Rect2(256, 338, 96, 46)
 [node name="Corps" type="StaticBody2D" parent="YSortLayer/Petrin" unique_id=1238616919]
 
 [node name="Forme" type="CollisionShape2D" parent="YSortLayer/Petrin/Corps" unique_id=1857046090]
-position = Vector2(0, -8)
+position = Vector2(0, -20.90001)
 shape = SubResource("RectangleShape2D_ydord")
 
 [node name="Sac" type="Sprite2D" parent="YSortLayer" unique_id=412069565]
@@ -228,7 +227,7 @@ region_rect = Rect2(290, 350, 26, 34)
 [node name="Corps" type="StaticBody2D" parent="YSortLayer/Sac" unique_id=2018939239]
 
 [node name="Forme" type="CollisionShape2D" parent="YSortLayer/Sac/Corps" unique_id=1689814200]
-position = Vector2(0, -8)
+position = Vector2(0, -15.400002)
 shape = SubResource("RectangleShape2D_hqesb")
 
 [node name="Sac2" type="Sprite2D" parent="YSortLayer" unique_id=2006438041]
@@ -270,11 +269,11 @@ region_rect = Rect2(740, 320, 24, 64)
 [node name="Corps" type="StaticBody2D" parent="YSortLayer/Tonneaux" unique_id=1291284056]
 
 [node name="Forme" type="CollisionShape2D" parent="YSortLayer/Tonneaux/Corps" unique_id=112505716]
-position = Vector2(0, -8)
+position = Vector2(0, -29.600006)
 shape = SubResource("RectangleShape2D_djr6h")
 
 [node name="Plante" type="Sprite2D" parent="YSortLayer" unique_id=1547760647]
-position = Vector2(48, 288)
+position = Vector2(48, 289)
 texture = ExtResource("9_1h2j2")
 centered = false
 offset = Vector2(-10, -30)
@@ -284,7 +283,7 @@ region_rect = Rect2(486, 202, 20, 32)
 [node name="Corps" type="StaticBody2D" parent="YSortLayer/Plante" unique_id=695916125]
 
 [node name="Forme" type="CollisionShape2D" parent="YSortLayer/Plante/Corps" unique_id=2033123509]
-position = Vector2(0, -8)
+position = Vector2(0, -14)
 shape = SubResource("RectangleShape2D_fm723")
 
 [node name="LireFarine" type="Node2D" parent="YSortLayer" unique_id=544942779]
@@ -302,10 +301,8 @@ sheet = ExtResource("13_oou0s")
 conversations = Array[ExtResource("14_i7fjs")]([ExtResource("15_kumjt"), ExtResource("16_h8akv"), ExtResource("17_pd434"), ExtResource("18_rc1ag"), ExtResource("19_w8o0u"), ExtResource("20_ms8g3")])
 interaction_radius = 46.0
 
-[node name="Player" type="CharacterBody2D" parent="YSortLayer" unique_id=552404979 groups=["Player"] instance=ExtResource("21_1nfph")]
+[node name="Player" parent="YSortLayer" unique_id=552404979 groups=["Player"] instance=ExtResource("21_1nfph")]
 position = Vector2(256, 294.4)
-scale = Vector2(0.7, 0.7)
-script = ExtResource("22_w25gu")
 
 [node name="Bords" type="StaticBody2D" parent="." unique_id=1187805116]
 

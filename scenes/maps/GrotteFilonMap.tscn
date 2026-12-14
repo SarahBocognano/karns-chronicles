@@ -1,24 +1,23 @@
-[gd_scene format=4]
+[gd_scene format=4 uid="uid://dcvkxbpbv5x4g"]
 
-[ext_resource type="Script" path="res://scenes/maps/map_camera_zoom.gd" id="1_j4sby"]
-[ext_resource type="AudioStream" path="res://assets/audio/musique/grotte.wav" id="2_wx6y8"]
-[ext_resource type="TileSet" path="res://resources/tilesets/grotte.tres" id="3_xepu7"]
-[ext_resource type="Texture2D" path="res://assets/sprites/objets/grotte/toiles.png" id="4_6wi35"]
-[ext_resource type="PackedScene" path="res://scenes/characters/Player.tscn" id="5_recn5"]
-[ext_resource type="Script" path="res://scripts/characters/player.gd" id="6_mnwim"]
-[ext_resource type="Texture2D" path="res://assets/sprites/tilesets/Caves/decorative.png" id="7_rkgf6"]
-[ext_resource type="Script" path="res://scenes/maps/point_inspection.gd" id="8_2wqe0"]
+[ext_resource type="Script" uid="uid://cqn5bdx4vwqcf" path="res://scenes/maps/map_camera_zoom.gd" id="1_j4sby"]
+[ext_resource type="AudioStream" uid="uid://cavlkv1jl0l8i" path="res://assets/audio/musique/grotte.wav" id="2_wx6y8"]
+[ext_resource type="TileSet" uid="uid://bpasq8db716cn" path="res://resources/tilesets/grotte.tres" id="3_xepu7"]
+[ext_resource type="Texture2D" uid="uid://b2lq61rbnmp5g" path="res://assets/sprites/objets/grotte/toiles.png" id="4_6wi35"]
+[ext_resource type="PackedScene" uid="uid://cpbycjr43dvwu" path="res://scenes/characters/Player.tscn" id="5_recn5"]
+[ext_resource type="Texture2D" uid="uid://c5jdodxa8b04f" path="res://assets/sprites/tilesets/Caves/decorative.png" id="7_rkgf6"]
+[ext_resource type="Script" uid="uid://bx5cfwt106jtu" path="res://scenes/maps/point_inspection.gd" id="8_2wqe0"]
 [ext_resource type="Resource" path="res://resources/dialogues/grotte/filon.tres" id="9_bvewt"]
 [ext_resource type="Resource" path="res://resources/dialogues/grotte/filon_apres.tres" id="10_nb3hj"]
-[ext_resource type="Texture2D" path="res://assets/sprites/monsters/araignees/araignee_geante.png" id="11_wwoga"]
-[ext_resource type="Script" path="res://scenes/maps/map_exit.gd" id="12_r7uv3"]
-[ext_resource type="Script" path="res://scenes/maps/grotte_scenario.gd" id="13_dp24u"]
+[ext_resource type="Texture2D" uid="uid://bjxg1gdwob72a" path="res://assets/sprites/monsters/araignees/araignee_geante.png" id="11_wwoga"]
+[ext_resource type="Script" uid="uid://cd066m5563hct" path="res://scenes/maps/map_exit.gd" id="12_r7uv3"]
+[ext_resource type="Script" uid="uid://b3vb5amsnb413" path="res://scenes/maps/grotte_scenario.gd" id="13_dp24u"]
 [ext_resource type="Resource" path="res://resources/dialogues/grotte/arrivee_filon.tres" id="14_q7ncb"]
 [ext_resource type="Resource" path="res://resources/monsters/araignee_geante.tres" id="15_dyw6a"]
-[ext_resource type="Texture2D" path="res://assets/battle_backgrounds/battle_grotte.png" id="16_5t4d5"]
+[ext_resource type="Texture2D" uid="uid://dh1wungiyyl6q" path="res://assets/battle_backgrounds/battle_grotte.png" id="16_5t4d5"]
 [ext_resource type="Resource" path="res://resources/dialogues/grotte/araignee_reveil.tres" id="17_ojp2m"]
 [ext_resource type="Resource" path="res://resources/dialogues/grotte/araignee_vaincue.tres" id="18_ul3yw"]
-[ext_resource type="Script" path="res://scenes/maps/torche_joueur.gd" id="19_fimlt"]
+[ext_resource type="Script" uid="uid://cbxii3ysj618j" path="res://scenes/maps/torche_joueur.gd" id="19_fimlt"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_is588"]
 size = Vector2(72, 14)
@@ -49,17 +48,17 @@ animations = [{
 size = Vector2(36, 12)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_nkftm"]
-size = Vector2(50.4, 14)
+size = Vector2(50.4, 71.79999)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_njf8d"]
-size = Vector2(37.2, 14)
+size = Vector2(37.2, 55)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_5rp2d"]
 size = Vector2(22.8, 14)
 
 [sub_resource type="Gradient" id="Gradient_v3omd"]
-offsets = PackedFloat32Array(0, 1, 0.4)
-colors = PackedColorArray(1, 1, 1, 1, 0, 0, 0, 1, 0.42, 0.42, 0.42, 1)
+offsets = PackedFloat32Array(0, 0.4, 1)
+colors = PackedColorArray(1, 1, 1, 1, 0.42, 0.42, 0.42, 1, 0, 0, 0, 1)
 
 [sub_resource type="GradientTexture2D" id="GradientTexture2D_3v23t"]
 gradient = SubResource("Gradient_v3omd")
@@ -73,7 +72,7 @@ fill_to = Vector2(1, 0.5)
 size = Vector2(128, 16)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ubsod"]
-size = Vector2(448, 64)
+size = Vector2(448, 108.399994)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_6c7l0"]
 size = Vector2(704, 32)
@@ -254,10 +253,8 @@ region_rect = Rect2(96, 0, 16, 24)
 [node name="YSortLayer" type="Node2D" parent="." unique_id=1583571623]
 y_sort_enabled = true
 
-[node name="Player" type="CharacterBody2D" parent="YSortLayer" unique_id=552404979 groups=["Player"] instance=ExtResource("5_recn5")]
+[node name="Player" parent="YSortLayer" unique_id=552404979 groups=["Player"] instance=ExtResource("5_recn5")]
 position = Vector2(320, 496)
-scale = Vector2(0.7, 0.7)
-script = ExtResource("6_mnwim")
 
 [node name="Filon" type="Node2D" parent="YSortLayer" unique_id=787230508]
 position = Vector2(320, 144)
@@ -349,7 +346,7 @@ region_rect = Rect2(296, 164, 84, 92)
 [node name="Corps" type="StaticBody2D" parent="YSortLayer/Stalagmite" unique_id=937784413]
 
 [node name="Forme" type="CollisionShape2D" parent="YSortLayer/Stalagmite/Corps" unique_id=2007706163]
-position = Vector2(0, -8)
+position = Vector2(0, -36.899994)
 shape = SubResource("RectangleShape2D_nkftm")
 
 [node name="Stalagmite2" type="Sprite2D" parent="YSortLayer" unique_id=2036295300]
@@ -364,7 +361,7 @@ region_rect = Rect2(160, 188, 62, 68)
 [node name="Corps" type="StaticBody2D" parent="YSortLayer/Stalagmite2" unique_id=915943064]
 
 [node name="Forme" type="CollisionShape2D" parent="YSortLayer/Stalagmite2/Corps" unique_id=334768178]
-position = Vector2(0, -8)
+position = Vector2(0, -28.5)
 shape = SubResource("RectangleShape2D_njf8d")
 
 [node name="Stalagmite3" type="Sprite2D" parent="YSortLayer" unique_id=1208434232]
@@ -415,7 +412,7 @@ shape = SubResource("RectangleShape2D_hjyy6")
 [node name="ZoneAraignee" type="Area2D" parent="." unique_id=1265308217]
 
 [node name="Forme" type="CollisionShape2D" parent="ZoneAraignee" unique_id=2021243124]
-position = Vector2(320, 326.4)
+position = Vector2(320, 304.2)
 shape = SubResource("RectangleShape2D_ubsod")
 
 [node name="Scenario" type="Node" parent="." unique_id=935965193]

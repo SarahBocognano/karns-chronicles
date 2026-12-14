@@ -1,31 +1,48 @@
-[gd_scene format=4]
+[gd_scene format=4 uid="uid://bl5gk6m1bxsr6"]
 
-[ext_resource type="Script" path="res://scenes/maps/map_camera_zoom.gd" id="1_bduoj"]
-[ext_resource type="AudioStream" path="res://assets/audio/musique/ruines.wav" id="2_slckd"]
+[ext_resource type="Script" uid="uid://cqn5bdx4vwqcf" path="res://scenes/maps/map_camera_zoom.gd" id="1_bduoj"]
+[ext_resource type="AudioStream" uid="uid://dhhwc72soem37" path="res://assets/audio/musique/ruines.wav" id="2_slckd"]
 [ext_resource type="TileSet" path="res://resources/tilesets/temple.tres" id="3_3riu1"]
-[ext_resource type="Texture2D" path="res://assets/sprites/tilesets/Ruines/propsA.png" id="4_boqdk"]
-[ext_resource type="Texture2D" path="res://assets/sprites/objets/temple/ossements.png" id="5_prgiq"]
-[ext_resource type="Texture2D" path="res://assets/sprites/objets/temple/fissures.png" id="6_1ciwq"]
-[ext_resource type="Texture2D" path="res://assets/sprites/tilesets/traces/sillons.png" id="7_wtkyd"]
-[ext_resource type="Texture2D" path="res://assets/sprites/tilesets/traces/sang_trace_2.png" id="8_2y6jw"]
-[ext_resource type="Texture2D" path="res://assets/sprites/tilesets/traces/sang_trace.png" id="9_goxn0"]
-[ext_resource type="Texture2D" path="res://assets/sprites/tilesets/Temple/castle_interriors.png" id="10_lnsgc"]
-[ext_resource type="Texture2D" path="res://assets/sprites/tilesets/Temple/Anim/torch.png" id="11_f8rme"]
-[ext_resource type="Texture2D" path="res://assets/sprites/tilesets/Temple/castle_decoratives.png" id="12_e2l1y"]
-[ext_resource type="Texture2D" path="res://assets/sprites/objets/temple/murs_racines_mousse.png" id="13_vgryg"]
-[ext_resource type="Texture2D" path="res://assets/sprites/tilesets/Temple/Anim/light2a.png" id="14_vrrvp"]
-[ext_resource type="Texture2D" path="res://assets/sprites/tilesets/Temple/Anim/light1a.png" id="15_wp5d5"]
-[ext_resource type="Script" path="res://scenes/maps/coffre.gd" id="16_0ymcn"]
-[ext_resource type="Texture2D" path="res://assets/sprites/tilesets/Caves/decorative.png" id="17_jfepq"]
-[ext_resource type="PackedScene" path="res://scenes/characters/Player.tscn" id="18_q8yes"]
-[ext_resource type="Script" path="res://scripts/characters/player.gd" id="19_1y1g3"]
-[ext_resource type="Script" path="res://scenes/maps/encounter_zone.gd" id="20_80w6u"]
-[ext_resource type="Script" path="res://scripts/battle/monster_data.gd" id="21_pq7r1"]
+[ext_resource type="Texture2D" uid="uid://babb5obs5va4y" path="res://assets/sprites/tilesets/Ruines/propsA.png" id="4_boqdk"]
+[ext_resource type="Texture2D" uid="uid://hiehk65mubpr" path="res://assets/sprites/objets/temple/ossements.png" id="5_prgiq"]
+[ext_resource type="Texture2D" uid="uid://cx1477aj7kcap" path="res://assets/sprites/objets/temple/fissures.png" id="6_1ciwq"]
+[ext_resource type="Texture2D" uid="uid://bl1cw85o2k61w" path="res://assets/sprites/tilesets/traces/sillons.png" id="7_wtkyd"]
+[ext_resource type="Texture2D" uid="uid://6f5nymgqlknm" path="res://assets/sprites/tilesets/traces/sang_trace_2.png" id="8_2y6jw"]
+[ext_resource type="Texture2D" uid="uid://kg77lkngpbmk" path="res://assets/sprites/tilesets/traces/sang_trace.png" id="9_goxn0"]
+[ext_resource type="Texture2D" uid="uid://beb86hsfk30gw" path="res://assets/sprites/tilesets/Temple/castle_interriors.png" id="10_lnsgc"]
+[ext_resource type="Texture2D" uid="uid://dxtni55ua2582" path="res://assets/sprites/tilesets/Temple/Anim/torch.png" id="11_f8rme"]
+[ext_resource type="Texture2D" uid="uid://bsbnl3p8ssaiw" path="res://assets/sprites/tilesets/Temple/castle_decoratives.png" id="12_e2l1y"]
+[ext_resource type="Texture2D" uid="uid://bgqxy362xxr8" path="res://assets/sprites/objets/temple/murs_racines_mousse.png" id="13_vgryg"]
+[ext_resource type="Texture2D" uid="uid://co8shp4m34blf" path="res://assets/sprites/tilesets/Temple/Anim/light2a.png" id="14_vrrvp"]
+[ext_resource type="Texture2D" uid="uid://dc8ofstcn63fq" path="res://assets/sprites/tilesets/Temple/Anim/light1a.png" id="15_wp5d5"]
+[ext_resource type="Script" uid="uid://cqbgq8nuk6y8x" path="res://scenes/maps/coffre.gd" id="16_0ymcn"]
+[ext_resource type="Texture2D" uid="uid://c5jdodxa8b04f" path="res://assets/sprites/tilesets/Caves/decorative.png" id="17_jfepq"]
+[ext_resource type="PackedScene" uid="uid://cpbycjr43dvwu" path="res://scenes/characters/Player.tscn" id="18_q8yes"]
+[ext_resource type="Script" uid="uid://d0o4v7vpl7d5c" path="res://scenes/maps/encounter_zone.gd" id="20_80w6u"]
+[ext_resource type="Script" uid="uid://b6rfqg4b2460u" path="res://scripts/battle/monster_data.gd" id="21_pq7r1"]
 [ext_resource type="Resource" path="res://resources/monsters/goule.tres" id="22_asd8o"]
 [ext_resource type="Resource" path="res://resources/monsters/zombie.tres" id="23_0p0t3"]
 [ext_resource type="Resource" path="res://resources/monsters/squelette.tres" id="24_lagid"]
-[ext_resource type="Texture2D" path="res://assets/battle_backgrounds/battle_temple_interieur.png" id="25_kihjs"]
-[ext_resource type="Script" path="res://scenes/maps/map_exit.gd" id="26_kspnh"]
+[ext_resource type="Texture2D" uid="uid://53uayf6loinp" path="res://assets/battle_backgrounds/battle_temple_interieur.png" id="25_kihjs"]
+[ext_resource type="Script" uid="uid://cd066m5563hct" path="res://scenes/maps/map_exit.gd" id="26_kspnh"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_wpfl3"]
+size = Vector2(13.399994, 12.200012)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_h5hkj"]
+size = Vector2(13.200012, 11.799988)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_pqvy7"]
+size = Vector2(7, 7.4000244)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_vbib3"]
+size = Vector2(9, 9.799988)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_q16ql"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6ylxr"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_t60pf"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_5ot7p"]
 atlas = ExtResource("11_f8rme")
@@ -329,6 +346,17 @@ animations = [{
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_pkuk7"]
 size = Vector2(20, 10)
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_iv5tp"]
+size = Vector2(18.199997, 18)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_26sni"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_lk2im"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_q7jb7"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_m4ubj"]
+
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_mf6s2"]
 size = Vector2(8, 8)
 
@@ -339,8 +367,8 @@ size = Vector2(10, 8)
 size = Vector2(8, 8)
 
 [sub_resource type="Gradient" id="Gradient_o8exk"]
-offsets = PackedFloat32Array(0, 1, 0.4)
-colors = PackedColorArray(1, 1, 1, 1, 0, 0, 0, 1, 0.42, 0.42, 0.42, 1)
+offsets = PackedFloat32Array(0, 0.4, 1)
+colors = PackedColorArray(1, 1, 1, 1, 0.42, 0.42, 0.42, 1, 0, 0, 0, 1)
 
 [sub_resource type="GradientTexture2D" id="GradientTexture2D_fe37v"]
 gradient = SubResource("Gradient_o8exk")
@@ -559,6 +587,12 @@ offset = Vector2(-8, -12)
 region_enabled = true
 region_rect = Rect2(38, 82, 16, 14)
 
+[node name="StaticBody2D" type="StaticBody2D" parent="DetailsSol/Tessons1" unique_id=295290137]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DetailsSol/Tessons1/StaticBody2D" unique_id=176043551]
+position = Vector2(-3.300003, -3.8999634)
+shape = SubResource("RectangleShape2D_wpfl3")
+
 [node name="Tessons2" type="Sprite2D" parent="DetailsSol" unique_id=1937993760]
 position = Vector2(444.8, 755.2)
 texture = ExtResource("4_boqdk")
@@ -566,6 +600,12 @@ centered = false
 offset = Vector2(-9, -14)
 region_enabled = true
 region_rect = Rect2(6, 80, 18, 16)
+
+[node name="StaticBody2D" type="StaticBody2D" parent="DetailsSol/Tessons2" unique_id=2084853205]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DetailsSol/Tessons2/StaticBody2D" unique_id=243432583]
+position = Vector2(-0.4, -5.1)
+shape = SubResource("RectangleShape2D_h5hkj")
 
 [node name="Tessons3" type="Sprite2D" parent="DetailsSol" unique_id=752247180]
 position = Vector2(192, 633.6)
@@ -575,6 +615,12 @@ offset = Vector2(-7, -16)
 region_enabled = true
 region_rect = Rect2(106, 78, 14, 18)
 
+[node name="StaticBody2D" type="StaticBody2D" parent="DetailsSol/Tessons3" unique_id=2017292092]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DetailsSol/Tessons3/StaticBody2D" unique_id=1950682422]
+position = Vector2(-0.5, -7.3)
+shape = SubResource("RectangleShape2D_pqvy7")
+
 [node name="Os1" type="Sprite2D" parent="DetailsSol" unique_id=161937479]
 position = Vector2(192, 371.2)
 texture = ExtResource("5_prgiq")
@@ -582,6 +628,12 @@ centered = false
 offset = Vector2(-16, -28)
 region_enabled = true
 region_rect = Rect2(0, 0, 32, 32)
+
+[node name="StaticBody2D" type="StaticBody2D" parent="DetailsSol/Os1" unique_id=273503362]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DetailsSol/Os1/StaticBody2D" unique_id=1310876215]
+position = Vector2(0.5, -11.1)
+shape = SubResource("RectangleShape2D_vbib3")
 
 [node name="Os2" type="Sprite2D" parent="DetailsSol" unique_id=506788422]
 position = Vector2(435.2, 396.8)
@@ -591,6 +643,12 @@ offset = Vector2(-16, -28)
 region_enabled = true
 region_rect = Rect2(32, 0, 32, 32)
 
+[node name="StaticBody2D" type="StaticBody2D" parent="DetailsSol/Os2" unique_id=509452176]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DetailsSol/Os2/StaticBody2D" unique_id=149718329]
+position = Vector2(0, -12)
+shape = SubResource("RectangleShape2D_q16ql")
+
 [node name="Os3" type="Sprite2D" parent="DetailsSol" unique_id=1333786474]
 position = Vector2(230.4, 659.2)
 texture = ExtResource("5_prgiq")
@@ -598,6 +656,12 @@ centered = false
 offset = Vector2(-16, -28)
 region_enabled = true
 region_rect = Rect2(32, 32, 32, 32)
+
+[node name="StaticBody2D" type="StaticBody2D" parent="DetailsSol/Os3" unique_id=1094958262]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DetailsSol/Os3/StaticBody2D" unique_id=885452681]
+position = Vector2(0, -10)
+shape = SubResource("RectangleShape2D_6ylxr")
 
 [node name="Os4" type="Sprite2D" parent="DetailsSol" unique_id=1594913485]
 position = Vector2(409.6, 838.4)
@@ -615,6 +679,12 @@ centered = false
 offset = Vector2(-16, -28)
 region_enabled = true
 region_rect = Rect2(0, 32, 32, 32)
+
+[node name="StaticBody2D" type="StaticBody2D" parent="DetailsSol/Os5" unique_id=1222483093]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DetailsSol/Os5/StaticBody2D" unique_id=777991864]
+position = Vector2(0, -8)
+shape = SubResource("RectangleShape2D_t60pf")
 
 [node name="Os6" type="Sprite2D" parent="DetailsSol" unique_id=396057787]
 position = Vector2(499.2, 684.8)
@@ -1318,6 +1388,12 @@ flip_h = true
 region_enabled = true
 region_rect = Rect2(68, 580, 26, 22)
 
+[node name="StaticBody2D" type="StaticBody2D" parent="YSortLayer/Cristaux1" unique_id=429330181]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="YSortLayer/Cristaux1/StaticBody2D" unique_id=970733706]
+position = Vector2(-0.9000015, -6.799988)
+shape = SubResource("RectangleShape2D_iv5tp")
+
 [node name="Cristaux2" type="Sprite2D" parent="YSortLayer" unique_id=1621611555]
 position = Vector2(531.2, 620.8)
 texture = ExtResource("17_jfepq")
@@ -1325,6 +1401,11 @@ centered = false
 offset = Vector2(-9, -20)
 region_enabled = true
 region_rect = Rect2(40, 608, 18, 22)
+
+[node name="StaticBody2D" type="StaticBody2D" parent="YSortLayer/Cristaux2" unique_id=824462349]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="YSortLayer/Cristaux2/StaticBody2D" unique_id=1796778076]
+shape = SubResource("RectangleShape2D_26sni")
 
 [node name="Cristaux3" type="Sprite2D" parent="YSortLayer" unique_id=1901710707]
 position = Vector2(176, 224)
@@ -1334,6 +1415,12 @@ offset = Vector2(-16, -26)
 region_enabled = true
 region_rect = Rect2(32, 676, 32, 28)
 
+[node name="StaticBody2D" type="StaticBody2D" parent="YSortLayer/Cristaux3" unique_id=1848134699]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="YSortLayer/Cristaux3/StaticBody2D" unique_id=1090803904]
+position = Vector2(0, -10)
+shape = SubResource("RectangleShape2D_lk2im")
+
 [node name="Cristaux4" type="Sprite2D" parent="YSortLayer" unique_id=894826506]
 position = Vector2(460.8, 857.6)
 texture = ExtResource("17_jfepq")
@@ -1341,6 +1428,12 @@ centered = false
 offset = Vector2(-9, -22)
 region_enabled = true
 region_rect = Rect2(68, 674, 18, 24)
+
+[node name="StaticBody2D" type="StaticBody2D" parent="YSortLayer/Cristaux4" unique_id=1444397001]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="YSortLayer/Cristaux4/StaticBody2D" unique_id=75625588]
+position = Vector2(0, -8)
+shape = SubResource("RectangleShape2D_q7jb7")
 
 [node name="Cristaux5" type="Sprite2D" parent="YSortLayer" unique_id=1333361935]
 position = Vector2(179.2, 723.2)
@@ -1350,6 +1443,12 @@ offset = Vector2(-9, -22)
 flip_h = true
 region_enabled = true
 region_rect = Rect2(68, 674, 18, 24)
+
+[node name="StaticBody2D" type="StaticBody2D" parent="YSortLayer/Cristaux5" unique_id=803006241]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="YSortLayer/Cristaux5/StaticBody2D" unique_id=1022807344]
+position = Vector2(0, -7)
+shape = SubResource("RectangleShape2D_m4ubj")
 
 [node name="Jarre1" type="Sprite2D" parent="YSortLayer" unique_id=548845523]
 position = Vector2(457.6, 268.8)
@@ -1393,10 +1492,8 @@ region_rect = Rect2(74, 44, 12, 20)
 position = Vector2(0, -4)
 shape = SubResource("RectangleShape2D_6puab")
 
-[node name="Player" type="CharacterBody2D" parent="YSortLayer" unique_id=552404979 groups=["Player"] instance=ExtResource("18_q8yes")]
+[node name="Player" parent="YSortLayer" unique_id=552404979 groups=["Player"] instance=ExtResource("18_q8yes")]
 position = Vector2(320, 851.2)
-scale = Vector2(0.7, 0.7)
-script = ExtResource("19_1y1g3")
 
 [node name="Lueurs" type="Node2D" parent="." unique_id=1804574462]
 
@@ -1497,7 +1594,7 @@ texture = SubResource("GradientTexture2D_fe37v")
 texture_scale = 0.45
 
 [node name="Cristaux" type="PointLight2D" parent="Lueurs" unique_id=113057218]
-position = Vector2(108.8, 386.8)
+position = Vector2(110, 365)
 color = Color(0.35, 0.95, 0.85, 1)
 energy = 0.4
 texture = SubResource("GradientTexture2D_fe37v")
@@ -1511,7 +1608,7 @@ texture = SubResource("GradientTexture2D_fe37v")
 texture_scale = 0.35
 
 [node name="Cristaux2" type="PointLight2D" parent="Lueurs" unique_id=1941802134]
-position = Vector2(176, 214)
+position = Vector2(175, 215)
 color = Color(0.35, 0.95, 0.85, 1)
 energy = 0.4
 texture = SubResource("GradientTexture2D_fe37v")
@@ -1767,7 +1864,7 @@ monsters = Array[ExtResource("21_pq7r1")]([ExtResource("22_asd8o"), ExtResource(
 battle_background = ExtResource("25_kihjs")
 
 [node name="Forme" type="CollisionShape2D" parent="EncounterZone" unique_id=2105074769]
-position = Vector2(320, 544)
+position = Vector2(344, 543)
 shape = SubResource("RectangleShape2D_gwsxj")
 
 [node name="SpawnFromVestibule" type="Marker2D" parent="." unique_id=1211164824]

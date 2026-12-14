@@ -1,7 +1,7 @@
-[gd_resource type="TileSet" format=3]
+[gd_resource type="TileSet" format=3 uid="uid://btu0olmn0ylnl"]
 
-[ext_resource type="Texture2D" path="res://assets/sprites/tilesets/Temple/castle_interriors.png" id="1_xlm1i"]
-[ext_resource type="Texture2D" path="res://assets/sprites/tilesets/Temple/antichambre_coins.png" id="2_xmha4"]
+[ext_resource type="Texture2D" uid="uid://beb86hsfk30gw" path="res://assets/sprites/tilesets/Temple/castle_interriors.png" id="1_xlm1i"]
+[ext_resource type="Texture2D" uid="uid://c1l2btcejclsa" path="res://assets/sprites/tilesets/Temple/antichambre_coins.png" id="2_xmha4"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_nt8ys"]
 texture = ExtResource("1_xlm1i")

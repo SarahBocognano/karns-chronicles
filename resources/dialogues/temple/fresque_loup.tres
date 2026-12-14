@@ -1,8 +1,8 @@
-[gd_resource type="Resource" script_class="DialogueConversation" format=3]
+[gd_resource type="Resource" script_class="DialogueConversation" format=3 uid="uid://dix6sagd3q5id"]
 
-[ext_resource type="Script" path="res://scenes/Dialog/dialog_lines.gd" id="1_k8lro"]
-[ext_resource type="Texture2D" path="res://assets/portrait/zylrak_reflexion.tres" id="2_s1g7q"]
-[ext_resource type="Script" path="res://scenes/Dialog/dialogue_conversation.gd" id="3_vwba1"]
+[ext_resource type="Script" uid="uid://d30cvftsqiqkj" path="res://scenes/Dialog/dialog_lines.gd" id="1_k8lro"]
+[ext_resource type="Texture2D" uid="uid://6if08xlylmun" path="res://assets/portrait/zylrak_reflexion.tres" id="2_s1g7q"]
+[ext_resource type="Script" uid="uid://cr5skyw35upow" path="res://scenes/Dialog/dialogue_conversation.gd" id="3_vwba1"]
 
 [sub_resource type="Resource" id="Resource_jhdrg"]
 script = ExtResource("1_k8lro")

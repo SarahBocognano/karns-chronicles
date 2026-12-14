@@ -1,19 +1,18 @@
-[gd_scene format=4]
+[gd_scene format=4 uid="uid://cs8dr5cmgmiey"]
 
-[ext_resource type="Script" path="res://scenes/maps/map_camera_zoom.gd" id="1_vyb3p"]
-[ext_resource type="AudioStream" path="res://assets/audio/musique/village.wav" id="2_5juci"]
-[ext_resource type="TileSet" path="res://resources/tilesets/maisons.tres" id="3_mdl0g"]
-[ext_resource type="Texture2D" path="res://assets/sprites/tilesets/Buildings/houses_interriors.png" id="4_v2w0r"]
-[ext_resource type="Texture2D" path="res://assets/sprites/tilesets/Buildings/furnitures.png" id="5_kedk2"]
-[ext_resource type="Texture2D" path="res://assets/sprites/tilesets/Buildings/FL_Houses_int_FurnituresA.png" id="6_5hrlk"]
-[ext_resource type="Script" path="res://scenes/maps/marchande.gd" id="7_av1cl"]
-[ext_resource type="Script" path="res://scenes/Dialog/dialogue_conversation.gd" id="8_c40pw"]
+[ext_resource type="Script" uid="uid://cqn5bdx4vwqcf" path="res://scenes/maps/map_camera_zoom.gd" id="1_vyb3p"]
+[ext_resource type="AudioStream" uid="uid://cglk6endh6exu" path="res://assets/audio/musique/village.wav" id="2_5juci"]
+[ext_resource type="TileSet" uid="uid://dp0qmbm0c535o" path="res://resources/tilesets/maisons.tres" id="3_mdl0g"]
+[ext_resource type="Texture2D" uid="uid://8b8celc5oyco" path="res://assets/sprites/tilesets/Buildings/houses_interriors.png" id="4_v2w0r"]
+[ext_resource type="Texture2D" uid="uid://cfs4qdejh5d00" path="res://assets/sprites/tilesets/Buildings/furnitures.png" id="5_kedk2"]
+[ext_resource type="Texture2D" uid="uid://ck4gretpjp2sn" path="res://assets/sprites/tilesets/Buildings/FL_Houses_int_FurnituresA.png" id="6_5hrlk"]
+[ext_resource type="Script" uid="uid://ck0opkhlajvqd" path="res://scenes/maps/marchande.gd" id="7_av1cl"]
+[ext_resource type="Script" uid="uid://cr5skyw35upow" path="res://scenes/Dialog/dialogue_conversation.gd" id="8_c40pw"]
 [ext_resource type="Resource" path="res://resources/dialogues/myrtille/myrtille_rencontre.tres" id="9_ipbyf"]
 [ext_resource type="Resource" path="res://resources/dialogues/myrtille/myrtille_bonjour.tres" id="10_t1lmr"]
-[ext_resource type="Texture2D" path="res://assets/sprites/characters/pink_arrosoir_pnj(1).png" id="11_re5nt"]
-[ext_resource type="PackedScene" path="res://scenes/characters/Player.tscn" id="12_ic8ko"]
-[ext_resource type="Script" path="res://scripts/characters/player.gd" id="13_g4d3e"]
-[ext_resource type="Script" path="res://scenes/maps/map_exit.gd" id="14_dnh54"]
+[ext_resource type="Texture2D" uid="uid://v2x5a521ysm3" path="res://assets/sprites/characters/pink_arrosoir_pnj(1).png" id="11_re5nt"]
+[ext_resource type="PackedScene" uid="uid://cpbycjr43dvwu" path="res://scenes/characters/Player.tscn" id="12_ic8ko"]
+[ext_resource type="Script" uid="uid://cd066m5563hct" path="res://scenes/maps/map_exit.gd" id="14_dnh54"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_3fdu1"]
 size = Vector2(28, 16)
@@ -28,7 +27,7 @@ size = Vector2(28, 16)
 size = Vector2(28, 16)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_8fux7"]
-size = Vector2(92, 16)
+size = Vector2(92, 40.800003)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_1hxu8"]
 atlas = ExtResource("11_re5nt")
@@ -46,28 +45,28 @@ animations = [{
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_nduau"]
-size = Vector2(16, 16)
+size = Vector2(16, 23)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_rvisc"]
 size = Vector2(16, 16)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_736oq"]
-size = Vector2(16, 16)
+size = Vector2(16, 26)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_wjfmq"]
-size = Vector2(16, 16)
+size = Vector2(16, 27)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_oqqmq"]
-size = Vector2(16, 16)
+size = Vector2(16, 30.799988)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_q2odt"]
-size = Vector2(16, 16)
+size = Vector2(16, 26)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ycvjb"]
-size = Vector2(44, 16)
+size = Vector2(44, 19.399994)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_4kqwa"]
-size = Vector2(20, 16)
+size = Vector2(20, 49.199997)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_nh0rk"]
 size = Vector2(28, 16)
@@ -255,7 +254,7 @@ region_rect = Rect2(256, 338, 96, 46)
 [node name="Corps" type="StaticBody2D" parent="YSortLayer/Comptoir" unique_id=92171209]
 
 [node name="Forme" type="CollisionShape2D" parent="YSortLayer/Comptoir/Corps" unique_id=2009987702]
-position = Vector2(0, -8)
+position = Vector2(0, -20.40001)
 shape = SubResource("RectangleShape2D_8fux7")
 
 [node name="PNJMyrtille" type="Node2D" parent="YSortLayer" unique_id=1704814093]
@@ -280,7 +279,7 @@ region_rect = Rect2(420, 192, 20, 42)
 [node name="Corps" type="StaticBody2D" parent="YSortLayer/Plante1" unique_id=1451133162]
 
 [node name="Forme" type="CollisionShape2D" parent="YSortLayer/Plante1/Corps" unique_id=1068763374]
-position = Vector2(0, -8)
+position = Vector2(0, -11.5)
 shape = SubResource("RectangleShape2D_nduau")
 
 [node name="Plante2" type="Sprite2D" parent="YSortLayer" unique_id=1239965343]
@@ -308,7 +307,7 @@ region_rect = Rect2(486, 202, 20, 32)
 [node name="Corps" type="StaticBody2D" parent="YSortLayer/Plante3" unique_id=2093225972]
 
 [node name="Forme" type="CollisionShape2D" parent="YSortLayer/Plante3/Corps" unique_id=894285378]
-position = Vector2(0, -8)
+position = Vector2(0, -13)
 shape = SubResource("RectangleShape2D_736oq")
 
 [node name="Plante4" type="Sprite2D" parent="YSortLayer" unique_id=637125703]
@@ -322,7 +321,7 @@ region_rect = Rect2(518, 200, 20, 34)
 [node name="Corps" type="StaticBody2D" parent="YSortLayer/Plante4" unique_id=1289126853]
 
 [node name="Forme" type="CollisionShape2D" parent="YSortLayer/Plante4/Corps" unique_id=664721622]
-position = Vector2(0, -8)
+position = Vector2(0, -13.5)
 shape = SubResource("RectangleShape2D_wjfmq")
 
 [node name="Plante5" type="Sprite2D" parent="YSortLayer" unique_id=2083596397]
@@ -336,7 +335,7 @@ region_rect = Rect2(550, 198, 20, 36)
 [node name="Corps" type="StaticBody2D" parent="YSortLayer/Plante5" unique_id=1931604218]
 
 [node name="Forme" type="CollisionShape2D" parent="YSortLayer/Plante5/Corps" unique_id=1045103718]
-position = Vector2(0, -8)
+position = Vector2(0, -15.399994)
 shape = SubResource("RectangleShape2D_oqqmq")
 
 [node name="Plante6" type="Sprite2D" parent="YSortLayer" unique_id=1365300174]
@@ -350,7 +349,7 @@ region_rect = Rect2(582, 200, 20, 34)
 [node name="Corps" type="StaticBody2D" parent="YSortLayer/Plante6" unique_id=1237551168]
 
 [node name="Forme" type="CollisionShape2D" parent="YSortLayer/Plante6/Corps" unique_id=1702373451]
-position = Vector2(0, -8)
+position = Vector2(0.6000061, -13.799988)
 shape = SubResource("RectangleShape2D_q2odt")
 
 [node name="Jardiniere" type="Sprite2D" parent="YSortLayer" unique_id=36505466]
@@ -364,7 +363,7 @@ region_rect = Rect2(616, 208, 48, 26)
 [node name="Corps" type="StaticBody2D" parent="YSortLayer/Jardiniere" unique_id=888419467]
 
 [node name="Forme" type="CollisionShape2D" parent="YSortLayer/Jardiniere/Corps" unique_id=1285388394]
-position = Vector2(0, -8)
+position = Vector2(0, -9.699997)
 shape = SubResource("RectangleShape2D_ycvjb")
 
 [node name="Tonneaux" type="Sprite2D" parent="YSortLayer" unique_id=1744990538]
@@ -378,7 +377,7 @@ region_rect = Rect2(740, 320, 24, 64)
 [node name="Corps" type="StaticBody2D" parent="YSortLayer/Tonneaux" unique_id=4900272]
 
 [node name="Forme" type="CollisionShape2D" parent="YSortLayer/Tonneaux/Corps" unique_id=1060827834]
-position = Vector2(0, -8)
+position = Vector2(0, -24.599998)
 shape = SubResource("RectangleShape2D_4kqwa")
 
 [node name="BuffetHerbes" type="Sprite2D" parent="YSortLayer" unique_id=809902059]
@@ -409,10 +408,8 @@ region_rect = Rect2(512, 224, 32, 50)
 position = Vector2(0, -8)
 shape = SubResource("RectangleShape2D_5pog6")
 
-[node name="Player" type="CharacterBody2D" parent="YSortLayer" unique_id=552404979 groups=["Player"] instance=ExtResource("12_ic8ko")]
+[node name="Player" parent="YSortLayer" unique_id=552404979 groups=["Player"] instance=ExtResource("12_ic8ko")]
 position = Vector2(256, 294.4)
-scale = Vector2(0.7, 0.7)
-script = ExtResource("13_g4d3e")
 
 [node name="Bords" type="StaticBody2D" parent="." unique_id=818155983]
 

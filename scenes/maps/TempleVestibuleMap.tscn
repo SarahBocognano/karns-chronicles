@@ -1,31 +1,34 @@
-[gd_scene format=4]
+[gd_scene format=4 uid="uid://cjp554eul33rr"]
 
-[ext_resource type="Script" path="res://scenes/maps/map_camera_zoom.gd" id="1_6yssm"]
-[ext_resource type="AudioStream" path="res://assets/audio/musique/ruines.wav" id="2_esc4d"]
-[ext_resource type="TileSet" path="res://resources/tilesets/temple.tres" id="3_6xx07"]
-[ext_resource type="Texture2D" path="res://assets/sprites/objets/temple/cercle_cendres.png" id="4_12uko"]
-[ext_resource type="Texture2D" path="res://assets/sprites/tilesets/traces/sang_trace.png" id="5_5smke"]
-[ext_resource type="Texture2D" path="res://assets/sprites/tilesets/traces/sang_trace_2.png" id="6_mdmj0"]
-[ext_resource type="Texture2D" path="res://assets/sprites/tilesets/traces/sillons.png" id="7_1fqb5"]
-[ext_resource type="Texture2D" path="res://assets/sprites/tilesets/Ruines/propsA.png" id="8_yxcd7"]
-[ext_resource type="Texture2D" path="res://assets/sprites/objets/temple/ossements.png" id="9_wxp5a"]
-[ext_resource type="Texture2D" path="res://assets/sprites/objets/temple/fissures.png" id="10_b10hl"]
-[ext_resource type="Texture2D" path="res://assets/sprites/tilesets/Temple/castle_interriors.png" id="11_4dkx7"]
-[ext_resource type="Script" path="res://scenes/maps/fresque_yrenn.gd" id="12_ftvs3"]
+[ext_resource type="Script" uid="uid://cqn5bdx4vwqcf" path="res://scenes/maps/map_camera_zoom.gd" id="1_6yssm"]
+[ext_resource type="AudioStream" uid="uid://dhhwc72soem37" path="res://assets/audio/musique/ruines.wav" id="2_esc4d"]
+[ext_resource type="TileSet" uid="uid://btu0olmn0ylnl" path="res://resources/tilesets/temple.tres" id="3_6xx07"]
+[ext_resource type="Texture2D" uid="uid://cua7oulwc785p" path="res://assets/sprites/objets/temple/cercle_cendres.png" id="4_12uko"]
+[ext_resource type="Texture2D" uid="uid://kg77lkngpbmk" path="res://assets/sprites/tilesets/traces/sang_trace.png" id="5_5smke"]
+[ext_resource type="Texture2D" uid="uid://6f5nymgqlknm" path="res://assets/sprites/tilesets/traces/sang_trace_2.png" id="6_mdmj0"]
+[ext_resource type="Texture2D" uid="uid://bl1cw85o2k61w" path="res://assets/sprites/tilesets/traces/sillons.png" id="7_1fqb5"]
+[ext_resource type="Texture2D" uid="uid://babb5obs5va4y" path="res://assets/sprites/tilesets/Ruines/propsA.png" id="8_yxcd7"]
+[ext_resource type="Texture2D" uid="uid://hiehk65mubpr" path="res://assets/sprites/objets/temple/ossements.png" id="9_wxp5a"]
+[ext_resource type="Texture2D" uid="uid://cx1477aj7kcap" path="res://assets/sprites/objets/temple/fissures.png" id="10_b10hl"]
+[ext_resource type="Texture2D" uid="uid://beb86hsfk30gw" path="res://assets/sprites/tilesets/Temple/castle_interriors.png" id="11_4dkx7"]
+[ext_resource type="Script" uid="uid://dlf6r54tuyoyy" path="res://scenes/maps/fresque_yrenn.gd" id="12_ftvs3"]
 [ext_resource type="Resource" path="res://resources/dialogues/temple/fresque_lune.tres" id="13_xugms"]
 [ext_resource type="Resource" path="res://resources/dialogues/temple/fresque_loup.tres" id="14_685kt"]
 [ext_resource type="Resource" path="res://resources/dialogues/temple/fresque_epee.tres" id="15_gaauo"]
 [ext_resource type="Resource" path="res://resources/dialogues/temple/fresque_flamme.tres" id="16_pu04u"]
-[ext_resource type="Texture2D" path="res://assets/sprites/tilesets/Temple/Anim/torch.png" id="17_1vrvc"]
-[ext_resource type="Texture2D" path="res://assets/sprites/tilesets/Temple/Anim/light1a.png" id="18_ggc3p"]
-[ext_resource type="Texture2D" path="res://assets/sprites/tilesets/Caves/decorative.png" id="19_da5hu"]
-[ext_resource type="PackedScene" path="res://scenes/characters/Player.tscn" id="20_ppgh1"]
-[ext_resource type="Script" path="res://scripts/characters/player.gd" id="21_wi8ad"]
-[ext_resource type="Script" path="res://scenes/maps/map_exit.gd" id="22_ymp3c"]
-[ext_resource type="Script" path="res://scenes/maps/temple_salle.gd" id="23_e655s"]
+[ext_resource type="Texture2D" uid="uid://dxtni55ua2582" path="res://assets/sprites/tilesets/Temple/Anim/torch.png" id="17_1vrvc"]
+[ext_resource type="Texture2D" uid="uid://dc8ofstcn63fq" path="res://assets/sprites/tilesets/Temple/Anim/light1a.png" id="18_ggc3p"]
+[ext_resource type="Texture2D" uid="uid://c5jdodxa8b04f" path="res://assets/sprites/tilesets/Caves/decorative.png" id="19_da5hu"]
+[ext_resource type="PackedScene" uid="uid://cpbycjr43dvwu" path="res://scenes/characters/Player.tscn" id="20_ppgh1"]
+[ext_resource type="Script" uid="uid://cd066m5563hct" path="res://scenes/maps/map_exit.gd" id="22_ymp3c"]
+[ext_resource type="Script" uid="uid://dshuw6lnsu2e4" path="res://scenes/maps/temple_salle.gd" id="23_e655s"]
 [ext_resource type="Resource" path="res://resources/dialogues/temple/arrivee.tres" id="24_27ww7"]
 [ext_resource type="Resource" path="res://resources/dialogues/temple/cercle.tres" id="25_vpae2"]
 [ext_resource type="Resource" path="res://resources/dialogues/temple/cercle_inconnu.tres" id="26_vo58m"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_cllki"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_q7jb7"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_5d2vy"]
 atlas = ExtResource("17_1vrvc")
@@ -339,6 +342,14 @@ animations = [{
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ejdo1"]
 size = Vector2(20, 10)
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_lrnqr"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_iv5tp"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_26sni"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_lk2im"]
+
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_74off"]
 size = Vector2(8, 8)
 
@@ -346,8 +357,8 @@ size = Vector2(8, 8)
 size = Vector2(10, 8)
 
 [sub_resource type="Gradient" id="Gradient_btxlc"]
-offsets = PackedFloat32Array(0, 1, 0.4)
-colors = PackedColorArray(1, 1, 1, 1, 0, 0, 0, 1, 0.42, 0.42, 0.42, 1)
+offsets = PackedFloat32Array(0, 0.4, 1)
+colors = PackedColorArray(1, 1, 1, 1, 0.42, 0.42, 0.42, 1, 0, 0, 0, 1)
 
 [sub_resource type="GradientTexture2D" id="GradientTexture2D_7iddi"]
 gradient = SubResource("Gradient_btxlc")
@@ -602,6 +613,11 @@ offset = Vector2(-9, -14)
 region_enabled = true
 region_rect = Rect2(6, 80, 18, 16)
 
+[node name="StaticBody2D" type="StaticBody2D" parent="DetailsSol/Tessons1" unique_id=636943776]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DetailsSol/Tessons1/StaticBody2D" unique_id=578372498]
+shape = SubResource("RectangleShape2D_cllki")
+
 [node name="Tessons2" type="Sprite2D" parent="DetailsSol" unique_id=1068838798]
 position = Vector2(524.8, 268.8)
 texture = ExtResource("8_yxcd7")
@@ -626,6 +642,12 @@ offset = Vector2(-16, -28)
 flip_h = true
 region_enabled = true
 region_rect = Rect2(0, 0, 32, 32)
+
+[node name="StaticBody2D" type="StaticBody2D" parent="DetailsSol/Os2" unique_id=1648209752]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DetailsSol/Os2/StaticBody2D" unique_id=847911432]
+position = Vector2(0, -10)
+shape = SubResource("RectangleShape2D_q7jb7")
 
 [node name="Os3" type="Sprite2D" parent="DetailsSol" unique_id=1910539570]
 position = Vector2(537.6, 467.2)
@@ -891,6 +913,12 @@ flip_h = true
 region_enabled = true
 region_rect = Rect2(64, 610, 32, 28)
 
+[node name="StaticBody2D" type="StaticBody2D" parent="YSortLayer/Cristaux1" unique_id=1305810956]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="YSortLayer/Cristaux1/StaticBody2D" unique_id=311776381]
+position = Vector2(0, -10)
+shape = SubResource("RectangleShape2D_lrnqr")
+
 [node name="Cristaux2" type="Sprite2D" parent="YSortLayer" unique_id=300552835]
 position = Vector2(556.8, 236.8)
 texture = ExtResource("19_da5hu")
@@ -900,6 +928,12 @@ flip_h = true
 region_enabled = true
 region_rect = Rect2(40, 608, 18, 22)
 
+[node name="StaticBody2D" type="StaticBody2D" parent="YSortLayer/Cristaux2" unique_id=967496587]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="YSortLayer/Cristaux2/StaticBody2D" unique_id=1533100461]
+position = Vector2(0, -5)
+shape = SubResource("RectangleShape2D_iv5tp")
+
 [node name="Cristaux3" type="Sprite2D" parent="YSortLayer" unique_id=1478256092]
 position = Vector2(96, 492.8)
 texture = ExtResource("19_da5hu")
@@ -907,6 +941,12 @@ centered = false
 offset = Vector2(-9, -20)
 region_enabled = true
 region_rect = Rect2(40, 608, 18, 22)
+
+[node name="StaticBody2D" type="StaticBody2D" parent="YSortLayer/Cristaux3" unique_id=2111387231]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="YSortLayer/Cristaux3/StaticBody2D" unique_id=670648052]
+position = Vector2(0, -6)
+shape = SubResource("RectangleShape2D_26sni")
 
 [node name="Cristaux4" type="Sprite2D" parent="YSortLayer" unique_id=1538986715]
 position = Vector2(544, 486.4)
@@ -916,6 +956,12 @@ offset = Vector2(-9, -22)
 flip_h = true
 region_enabled = true
 region_rect = Rect2(68, 674, 18, 24)
+
+[node name="StaticBody2D" type="StaticBody2D" parent="YSortLayer/Cristaux4" unique_id=1659363477]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="YSortLayer/Cristaux4/StaticBody2D" unique_id=432218954]
+position = Vector2(0, -5)
+shape = SubResource("RectangleShape2D_lk2im")
 
 [node name="Jarre1" type="Sprite2D" parent="YSortLayer" unique_id=1022900576]
 position = Vector2(89.6, 307.2)
@@ -945,10 +991,8 @@ region_rect = Rect2(106, 44, 14, 20)
 position = Vector2(0, -4)
 shape = SubResource("RectangleShape2D_sn8io")
 
-[node name="Player" type="CharacterBody2D" parent="YSortLayer" unique_id=552404979 groups=["Player"] instance=ExtResource("20_ppgh1")]
+[node name="Player" parent="YSortLayer" unique_id=552404979 groups=["Player"] instance=ExtResource("20_ppgh1")]
 position = Vector2(320, 489.6)
-scale = Vector2(0.7, 0.7)
-script = ExtResource("21_wi8ad")
 
 [node name="Lueurs" type="Node2D" parent="." unique_id=366420937]
 

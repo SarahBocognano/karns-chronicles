@@ -1,11 +1,11 @@
-[gd_resource type="Resource" script_class="DialogueConversation" format=3]
+[gd_resource type="Resource" script_class="DialogueConversation" format=3 uid="uid://os8b61f36hsk"]
 
-[ext_resource type="Script" path="res://scenes/Dialog/dialog_lines.gd" id="1_lines"]
-[ext_resource type="Script" path="res://scenes/Dialog/dialogue_conversation.gd" id="2_conv"]
+[ext_resource type="Script" uid="uid://d30cvftsqiqkj" path="res://scenes/Dialog/dialog_lines.gd" id="1_lines"]
+[ext_resource type="Script" uid="uid://cr5skyw35upow" path="res://scenes/Dialog/dialogue_conversation.gd" id="2_conv"]
 [ext_resource type="Texture2D" path="res://assets/portrait/voyageuse_neutre.tres" id="p0"]
 [ext_resource type="Texture2D" path="res://assets/portrait/voyageuse_inquiete.tres" id="p1"]
 [ext_resource type="Texture2D" path="res://assets/portrait/voyageuse_sourire.tres" id="p2"]
-[ext_resource type="Texture2D" path="res://assets/portrait/zylrak_reflexion.tres" id="p3"]
+[ext_resource type="Texture2D" uid="uid://6if08xlylmun" path="res://assets/portrait/zylrak_reflexion.tres" id="p3"]
 [ext_resource type="Texture2D" path="res://assets/portrait/voyageuse_rire.tres" id="p4"]
 
 [sub_resource type="Resource" id="Resource_l0"]
