@@ -10,8 +10,8 @@
   --muted: #a8a091;
   --radius: 8px;
   --max: 1120px;
-  --serif: Georgia, serif;
-  --title: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+  --serif: "Crimson Text", Georgia, serif;
+  --title: "Playfair Display", Georgia, serif;
 }
 
 * { box-sizing: border-box; }
@@ -20,14 +20,14 @@ body {
   margin: 0;
   background: var(--night);
   color: var(--text);
-  font: 400 1.2rem/1.6 var(--serif);
+  font: 400 1.1rem/1.7 var(--serif);
   -webkit-font-smoothing: antialiased;
 }
 img { max-width: 100%; height: auto; display: block; }
 [hidden] { display: none !important; }
 a { color: var(--gold-bright); }
 a:hover { color: #fff; }
-h1, h2, h3 { font-family: var(--title); font-weight: 700; line-height: 1.15; margin: 0; }
+h1, h2, h3 { font-family: var(--title); font-weight: 700; line-height: 1.1; margin: 0; letter-spacing: -0.01em; }
 h2 { font-size: clamp(1.8rem, 4vw, 2.6rem); margin-bottom: 1.2rem; }
 h3 { font-size: 1.2rem; letter-spacing: 0.02em; }
 .center { text-align: center; }
@@ -98,13 +98,8 @@ h3 { font-size: 1.2rem; letter-spacing: 0.02em; }
   font-size: clamp(2.6rem, 9vw, 5.4rem);
   color: var(--gold-bright);
   text-shadow: 0 2px 10px rgba(217, 100, 74, 0.3);
-  letter-spacing: 0.03em;
+  letter-spacing: 0.02em;
   font-weight: 700;
-  position: relative;
-}
-.ornament {
-  font-size: 0.6em;
-  opacity: 0.8;
 }
 .hero__subtitle {
   font-family: var(--title);
