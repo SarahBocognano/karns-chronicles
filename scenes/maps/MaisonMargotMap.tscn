@@ -1,7 +1,7 @@
 [gd_scene format=4 uid="uid://b2rkaq8jy02yh"]
 
 [ext_resource type="Script" uid="uid://cqn5bdx4vwqcf" path="res://scenes/maps/map_camera_zoom.gd" id="1_d0i3x"]
-[ext_resource type="AudioStream" uid="uid://cglk6endh6exu" path="res://assets/audio/musique/village.wav" id="2_rnumk"]
+[ext_resource type="AudioStream" uid="uid://cglk6endh6exu" path="res://assets/audio/musique/ashen_sanctuary.wav" id="2_rnumk"]
 [ext_resource type="TileSet" uid="uid://dp0qmbm0c535o" path="res://resources/tilesets/maisons.tres" id="3_hqxux"]
 [ext_resource type="Texture2D" uid="uid://8b8celc5oyco" path="res://assets/sprites/tilesets/Buildings/houses_interriors.png" id="4_owpop"]
 [ext_resource type="Texture2D" uid="uid://dkfhinco4ol3m" path="res://assets/sprites/objets/voleur/farine.png" id="5_hpip7"]

@@ -6,7 +6,7 @@ extends Control
 const SKY := preload("res://assets/sprites/backdrops/ciel_aube.png")
 const FAR := preload("res://assets/sprites/backdrops/sommets_loin.png")
 const NEAR := preload("res://assets/sprites/backdrops/sommets_pres.png")
-const MUSIC := preload("res://assets/audio/musique/village.wav")
+const MUSIC := preload("res://assets/audio/musique/ashen_sanctuary.wav")
 const K := 3   # images de 640 px de large, agrandies pour remplir l'écran (1920)
 enum { CONTINUER, NOUVELLE, CHARGER, QUITTER }
 

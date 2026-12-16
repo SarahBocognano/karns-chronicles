@@ -1,7 +1,7 @@
 [gd_scene format=4 uid="uid://bifvlrqj3ww4f"]
 
 [ext_resource type="Script" uid="uid://cqn5bdx4vwqcf" path="res://scenes/maps/map_camera_zoom.gd" id="1_ls15k"]
-[ext_resource type="AudioStream" uid="uid://cglk6endh6exu" path="res://assets/audio/musique/village.wav" id="2_hpx07"]
+[ext_resource type="AudioStream" uid="uid://cglk6endh6exu" path="res://assets/audio/musique/ashen_sanctuary.wav" id="2_hpx07"]
 [ext_resource type="Texture2D" uid="uid://cxnavo42kupsx" path="res://assets/sprites/tilesets/Terrains/g_terrain3.png" id="3_ciss3"]
 [ext_resource type="Texture2D" uid="uid://jghcoekdh6rj" path="res://assets/sprites/tilesets/Terrains/g_terrain1.png" id="4_17gpy"]
 [ext_resource type="Texture2D" uid="uid://d1f3j8k3v76st" path="res://assets/sprites/tilesets/TreesAndPlants/hills1.png" id="5_7pcja"]
