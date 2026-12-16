@@ -3,7 +3,7 @@ class_name DallesMenu
 
 ## Énigme de la porte du temple : Zylrak pose les quatre fragments gravés dans les encoches des dalles.
 ## En haut, les quatre encoches (de gauche à droite) ; en dessous, les pierres qu'il lui reste en main.
-## ← → : choisir une pierre · Entrée : la poser dans l'encoche suivante · Échap : reprendre la
+## ← → : choisir une pierre · Entrée : la poser dans l'encoche suivante · Suppr : reprendre la
 ## dernière pierre posée (ou quitter si aucune n'est posée).
 ## Signaux : slots_changed(order) à chaque pierre posée ou reprise ; done(order) quand les quatre
 ## sont posées ; cancelled() si on quitte.
@@ -104,7 +104,7 @@ func _build() -> void:
 	_hand_box.add_theme_constant_override("separation", 26)
 	_hand_box.custom_minimum_size = Vector2(0, ICON + 12)
 	col.add_child(_hand_box)
-	var hint := _label(Tactile.hint("← →  choisir     Entrée  poser     Échap  reprendre"), 18, CREAM.darkened(0.25))
+	var hint := _label(Tactile.hint("← →  choisir     Entrée  poser     Suppr  reprendre"), 18, CREAM.darkened(0.25))
 	col.add_child(hint)
 
 func _refresh() -> void:
