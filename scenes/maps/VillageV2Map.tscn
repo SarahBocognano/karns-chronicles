@@ -21049,6 +21049,7 @@ tile_set = SubResource("TileSet_vxric")
 z_index = -1
 tile_map_data = PackedByteArray("AAAYAPf/AAADABQAAADq////AAADABQAAAA=")
 tile_set = SubResource("TileSet_qhbll")
+collision_enabled = false
 
 [node name="SousEscalier" type="TileMapLayer" parent="." unique_id=196700701]
 tile_map_data = PackedByteArray("AADu/wsAAAABAAYAAADv/wsAAAACAAYAAAA=")
@@ -21206,10 +21207,10 @@ shape = SubResource("RectangleShape2D_vxric")
 position = Vector2(1, 546)
 shape = SubResource("RectangleShape2D_063pl")
 
-[node name="EnterWeaponsShop" type="Area2D" parent="." unique_id=606623242 groups=["Player"]]
+[node name="EnterWeaponsShop" type="Area2D" parent="." unique_id=606623242]
 script = ExtResource("24_xplj0")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="EnterWeaponsShop" unique_id=1046718121 groups=["Player"]]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="EnterWeaponsShop" unique_id=1046718121]
 position = Vector2(-688, -39)
 shape = SubResource("RectangleShape2D_qhbll")
 
@@ -21369,19 +21370,19 @@ position = Vector2(-51.200012, -76.79999)
 [node name="Porte" type="Marker2D" parent="ArriveeVillage" unique_id=152210969]
 position = Vector2(-94.400024, -140.79999)
 
-[node name="EnterMargot" type="Area2D" parent="." unique_id=946783502 groups=["Player"]]
+[node name="EnterMargot" type="Area2D" parent="." unique_id=946783502]
 position = Vector2(784, -289.6)
 script = ExtResource("60_inamy")
 target_scene = "res://scenes/maps/MaisonMargotMap.tscn"
 spawn_point = "SpawnFromVillage"
 
-[node name="@CollisionShape2D@2" type="CollisionShape2D" parent="EnterMargot" unique_id=957953498 groups=["Player"]]
+[node name="@CollisionShape2D@2" type="CollisionShape2D" parent="EnterMargot" unique_id=957953498]
 shape = SubResource("RectangleShape2D_aa2ia")
 
 [node name="SpawnFromMargot" type="Marker2D" parent="." unique_id=1157492615]
 position = Vector2(784, -252.79999)
 
-[node name="EnterAelis" type="Area2D" parent="." unique_id=653436207 groups=["Player"]]
+[node name="EnterAelis" type="Area2D" parent="." unique_id=653436207]
 position = Vector2(526.4, 150.40002)
 script = ExtResource("60_inamy")
 target_scene = "res://scenes/maps/MaisonAelisMap.tscn"
@@ -21390,7 +21391,7 @@ required_flags = Array[String](["voleur_aelis_parle"])
 lines = Array[ExtResource("61_nxcj7")]([SubResource("Resource_4cwl5")])
 push_back = Vector2(0, 18)
 
-[node name="@CollisionShape2D@3" type="CollisionShape2D" parent="EnterAelis" unique_id=1087151107 groups=["Player"]]
+[node name="@CollisionShape2D@3" type="CollisionShape2D" parent="EnterAelis" unique_id=1087151107]
 shape = SubResource("RectangleShape2D_ky6pj")
 
 [node name="SpawnFromAelis" type="Marker2D" parent="." unique_id=884738954]
@@ -21403,13 +21404,13 @@ pepin_path = NodePath("../PNJChildBlondHair")
 [node name="EnqueteVoleur" type="Node" parent="." unique_id=1618714279]
 script = ExtResource("64_6wvxf")
 
-[node name="EnterJumelles" type="Area2D" parent="." unique_id=1074194407 groups=["Player"]]
+[node name="EnterJumelles" type="Area2D" parent="." unique_id=1074194407]
 position = Vector2(-544, 350.40002)
 script = ExtResource("60_inamy")
 target_scene = "res://scenes/maps/MaisonJumellesMap.tscn"
 spawn_point = "SpawnFromVillage"
 
-[node name="@CollisionShape2D@4" type="CollisionShape2D" parent="EnterJumelles" unique_id=1664901445 groups=["Player"]]
+[node name="@CollisionShape2D@4" type="CollisionShape2D" parent="EnterJumelles" unique_id=1664901445]
 shape = SubResource("RectangleShape2D_3b3g4")
 
 [node name="SpawnFromJumelles" type="Marker2D" parent="." unique_id=1684289611]
