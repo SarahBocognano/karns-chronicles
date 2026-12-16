@@ -21206,10 +21206,10 @@ shape = SubResource("RectangleShape2D_vxric")
 position = Vector2(1, 546)
 shape = SubResource("RectangleShape2D_063pl")
 
-[node name="EnterWeaponsShop" type="Area2D" parent="." unique_id=606623242]
+[node name="EnterWeaponsShop" type="Area2D" parent="." unique_id=606623242 groups=["Player"]]
 script = ExtResource("24_xplj0")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="EnterWeaponsShop" unique_id=1046718121]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="EnterWeaponsShop" unique_id=1046718121 groups=["Player"]]
 position = Vector2(-688, -39)
 shape = SubResource("RectangleShape2D_qhbll")
 
