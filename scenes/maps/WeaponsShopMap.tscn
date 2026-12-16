@@ -20,7 +20,7 @@
 [ext_resource type="Resource" uid="uid://reedyxjuibdq" path="res://resources/dialogues/forgeron/grotte_retour.tres" id="conv_retour"]
 [ext_resource type="Script" uid="uid://cr5skyw35upow" path="res://scenes/Dialog/dialogue_conversation.gd" id="conv_script"]
 [ext_resource type="Resource" uid="uid://cjhexlhr7lv75" path="res://resources/dialogues/forgeron/grotte_torche.tres" id="conv_torche"]
-[ext_resource type="AudioStream" uid="uid://chslk7g7tgi0m" path="res://assets/audio/musique/forge.wav" id="musique_carte"]
+[ext_resource type="AudioStream" uid="uid://chslk7g7tgi0m" path="res://assets/audio/musique/bonfire_rest.mp3" id="musique_carte"]
 [ext_resource type="Texture2D" uid="uid://cjanpgjy417vl" path="res://assets/portrait/forgeron_agace.tres" id="p_f_agace"]
 [ext_resource type="Texture2D" uid="uid://m5xvhlfx5vsw" path="res://assets/portrait/forgeron_boit.tres" id="p_f_boit"]
 [ext_resource type="Texture2D" uid="uid://b46lueihbj56a" path="res://assets/portrait/forgeron_colere.tres" id="p_f_colere"]

@@ -28,7 +28,7 @@
 [ext_resource type="Resource" uid="uid://ck5kbw51xujqv" path="res://resources/dialogues/theobald/theobald_rencontre.tres" id="dlg_theobald_rencontre"]
 [ext_resource type="Resource" uid="uid://kljl1dy2boxi" path="res://resources/dialogues/torvald/torvald_rappel.tres" id="dlg_torvald_rappel"]
 [ext_resource type="Resource" uid="uid://bd5wybihrjyek" path="res://resources/dialogues/torvald/torvald_rencontre.tres" id="dlg_torvald_rencontre"]
-[ext_resource type="AudioStream" uid="uid://c5pxpcy8wirou" path="res://assets/audio/musique/auberge.wav" id="musique_carte"]
+[ext_resource type="AudioStream" uid="uid://c5pxpcy8wirou" path="res://assets/audio/musique/bonfire_rest.mp3" id="musique_carte"]
 [ext_resource type="Script" uid="uid://5dw03yihmhnb" path="res://scenes/maps/npc_dialogue.gd" id="npc_dialogue_script"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_lh3kx"]

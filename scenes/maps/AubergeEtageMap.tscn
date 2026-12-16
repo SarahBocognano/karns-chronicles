@@ -10,7 +10,7 @@
 [ext_resource type="PackedScene" uid="uid://cpbycjr43dvwu" path="res://scenes/characters/Player.tscn" id="5_qxe1n"]
 [ext_resource type="Texture2D" uid="uid://ckj77pbv1162w" path="res://assets/sprites/tilesets/Buildings/FL_Houses_torch.png" id="8_4mnxp"]
 [ext_resource type="Script" uid="uid://d0gc4rxfgi3r6" path="res://scenes/maps/lit_auberge.gd" id="lit_auberge"]
-[ext_resource type="AudioStream" uid="uid://c5pxpcy8wirou" path="res://assets/audio/musique/auberge.wav" id="musique_carte"]
+[ext_resource type="AudioStream" uid="uid://c5pxpcy8wirou" path="res://assets/audio/musique/bonfire_rest.mp3" id="musique_carte"]
 [ext_resource type="Resource" uid="uid://njumm46rhn78" path="res://resources/dialogues/auberge_etage/colporteur_enquete.tres" id="v_colp1"]
 [ext_resource type="Resource" uid="uid://b6c3i4vc131qf" path="res://resources/dialogues/auberge_etage/colporteur_bonjour.tres" id="v_colp2"]
 [ext_resource type="Texture2D" uid="uid://5bkxk0hmb4pk" path="res://assets/sprites/characters/colporteur.png" id="v_colp_sheet"]
