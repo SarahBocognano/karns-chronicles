@@ -24,7 +24,7 @@ func _ready() -> void:
 	sky.size = Vector2(1920, h)
 	_far = _layer(FAR, h - FAR.get_height() * K - 150)
 	_near = _layer(NEAR, h - NEAR.get_height() * K)
-	var title := UiKit.label(tr("Karn's Chronicles"), 120, UiKit.GOLD)
+	var title := UiKit.label(tr("Karn's Chronicles"), 120, UiKit.INK_SOFT)
 	title.add_theme_constant_override("outline_size", 10)
 	title.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	title.size = Vector2(1920, 160)
