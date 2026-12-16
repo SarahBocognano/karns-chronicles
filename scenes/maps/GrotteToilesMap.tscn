@@ -1,7 +1,7 @@
 [gd_scene format=4 uid="uid://mkfpnpumk0bf"]
 
 [ext_resource type="Script" uid="uid://cqn5bdx4vwqcf" path="res://scenes/maps/map_camera_zoom.gd" id="1_pu1ox"]
-[ext_resource type="AudioStream" uid="uid://cavlkv1jl0l8i" path="res://assets/audio/musique/grotte.wav" id="2_qk4p1"]
+[ext_resource type="AudioStream" uid="uid://cavlkv1jl0l8i" path="res://assets/audio/musique/gothic_crypt.wav" id="2_qk4p1"]
 [ext_resource type="TileSet" uid="uid://bpasq8db716cn" path="res://resources/tilesets/grotte.tres" id="3_fynds"]
 [ext_resource type="Texture2D" uid="uid://b2lq61rbnmp5g" path="res://assets/sprites/objets/grotte/toiles.png" id="4_gqmva"]
 [ext_resource type="PackedScene" uid="uid://cpbycjr43dvwu" path="res://scenes/characters/Player.tscn" id="5_aesmh"]
