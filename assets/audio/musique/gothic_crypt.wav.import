@@ -2,13 +2,13 @@
 
 importer="wav"
 type="AudioStreamWAV"
-uid="uid://dj8n2k5xf4p9m"
-path="res://.godot/imported/gothic_crypt.wav-3g9d2b5c8e1f4a7h2i3k6l9m0n2p5q8r.sample"
+uid="uid://dj8n2k5xf4qam"
+path="res://.godot/imported/gothic_crypt.wav-23145fc4e6c831c8718e03730b5b8aa4.sample"
 
 [deps]
 
 source_file="res://assets/audio/musique/gothic_crypt.wav"
-dest_files=["res://.godot/imported/gothic_crypt.wav-3g9d2b5c8e1f4a7h2i3k6l9m0n2p5q8r.sample"]
+dest_files=["res://.godot/imported/gothic_crypt.wav-23145fc4e6c831c8718e03730b5b8aa4.sample"]
 
 [params]
 

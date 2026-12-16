@@ -2,13 +2,13 @@
 
 importer="wav"
 type="AudioStreamWAV"
-uid="uid://dh5m8k3xf9p1n"
-path="res://.godot/imported/ashen_sanctuary.wav-2f8c1a4b9d7e5c3f6a1b2d4e8f9c3a5b.sample"
+uid="uid://dh5m8k3xgap1n"
+path="res://.godot/imported/ashen_sanctuary.wav-ecb119f5e5f269c73445b05e8febb93e.sample"
 
 [deps]
 
 source_file="res://assets/audio/musique/ashen_sanctuary.wav"
-dest_files=["res://.godot/imported/ashen_sanctuary.wav-2f8c1a4b9d7e5c3f6a1b2d4e8f9c3a5b.sample"]
+dest_files=["res://.godot/imported/ashen_sanctuary.wav-ecb119f5e5f269c73445b05e8febb93e.sample"]
 
 [params]
 
