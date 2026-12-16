@@ -41,7 +41,7 @@
 [ext_resource type="Resource" uid="uid://mh5v6gkt0ew7" path="res://resources/dialogues/godric/godric_rappel.tres" id="dlg_godric_rappel"]
 [ext_resource type="Resource" uid="uid://ci06gmb0rc8p2" path="res://resources/dialogues/pepin/pepin_rencontre.tres" id="dlg_pepin_rencontre"]
 [ext_resource type="Resource" uid="uid://jj4bj1ca22bc" path="res://resources/dialogues/pepin/pepin_rappel.tres" id="dlg_pepin_rappel"]
-[ext_resource type="AudioStream" uid="uid://cglk6endh6exu" path="res://assets/audio/musique/ashen_sanctuary.wav" id="musique_carte"]
+[ext_resource type="AudioStream" uid="uid://cglk6endh6exu" path="res://assets/audio/musique/menu_village.mp3" id="musique_carte"]
 [ext_resource type="Texture2D" path="res://assets/sprites/objets/enseignes.png" id="enseignes_tex"]
 [ext_resource type="Script" path="res://scenes/maps/coffre.gd" id="coffre_script"]
 

@@ -1,7 +1,7 @@
 [gd_scene format=4 uid="uid://debtwuidhldeq"]
 
 [ext_resource type="Script" uid="uid://cqn5bdx4vwqcf" path="res://scenes/maps/map_camera_zoom.gd" id="1_7se7o"]
-[ext_resource type="AudioStream" uid="uid://du0v6j83mw6bs" path="res://assets/audio/musique/nightfall_forest.wav" id="2_71x3t"]
+[ext_resource type="AudioStream" uid="uid://du0v6j83mw6bs" path="res://assets/audio/musique/forest.wav" id="2_71x3t"]
 [ext_resource type="TileSet" uid="uid://cxlug06m8skgt" path="res://resources/tilesets/foret_sol.tres" id="3_ibc7p"]
 [ext_resource type="TileSet" uid="uid://dwua16xjewqau" path="res://resources/tilesets/foret_chemins.tres" id="4_ktymn"]
 [ext_resource type="TileSet" uid="uid://c4086uqwbvtxv" path="res://resources/tilesets/foret_falaises.tres" id="5_4g088"]

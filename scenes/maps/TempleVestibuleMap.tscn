@@ -1,7 +1,7 @@
 [gd_scene format=4 uid="uid://cjp554eul33rr"]
 
 [ext_resource type="Script" uid="uid://cqn5bdx4vwqcf" path="res://scenes/maps/map_camera_zoom.gd" id="1_6yssm"]
-[ext_resource type="AudioStream" uid="uid://dhhwc72soem37" path="res://assets/audio/musique/temple_illas.wav" id="2_esc4d"]
+[ext_resource type="AudioStream" uid="uid://dhhwc72soem37" path="res://assets/audio/musique/temple.wav" id="2_esc4d"]
 [ext_resource type="TileSet" uid="uid://btu0olmn0ylnl" path="res://resources/tilesets/temple.tres" id="3_6xx07"]
 [ext_resource type="Texture2D" uid="uid://cua7oulwc785p" path="res://assets/sprites/objets/temple/cercle_cendres.png" id="4_12uko"]
 [ext_resource type="Texture2D" uid="uid://kg77lkngpbmk" path="res://assets/sprites/tilesets/traces/sang_trace.png" id="5_5smke"]

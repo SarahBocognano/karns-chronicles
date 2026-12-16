@@ -192,6 +192,7 @@ scripts/
   - **forest** (*Nightfall*): *Bonfires - Dark Fantasy Music* — used with credit;
   - village (*The Apothecary*), inn (*The Tavern Keeper*), smithy (*The Blacksmith*): *Exploration Fantasy Free Pack* by **EugeneDesMusic** — GameDev Market license (https://www.gamedevmarket.net/asset/exploration-fantasy-free-pack);
   - lake (*Place_Lake_Loop*), cave (*Atmosphere_Dark_Creepy_Loop*) and boss battles (*Theme_Decisive Battle_Loop*): *Music For Your RPG* by **The Sound Guild** — GameDev Market license (https://www.gamedevmarket.net/asset/music-for-your-rpg);
+  - additional tracks from *Universal Pack: Dark Fantasy Crypts & Souls* and *Bonfires - Dark Fantasy Music* available for future areas.
   - ruins (*Sunrise Over the Ruins*): *Emotional And Cinematic Music Pack for RPGs* by **lullemusic** — GameDev Market license (https://www.gamedevmarket.net/asset/emotional-and-cinematic-music-pack-for-rpgs);
   - combat: *JRPG/RPG Combat Exploration Theme* (loop version) by **lardven** — GameDev Market license (https://www.gamedevmarket.net/asset/jrpgrpg-combat-exploration-theme).
 - Sound effects and ambiances:
