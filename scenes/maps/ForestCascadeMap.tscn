@@ -1,7 +1,7 @@
 [gd_scene format=4 uid="uid://b5xit667mmke4"]
 
 [ext_resource type="Script" uid="uid://cqn5bdx4vwqcf" path="res://scenes/maps/map_camera_zoom.gd" id="1_m17dy"]
-[ext_resource type="AudioStream" uid="uid://du0v6j83mw6bs" path="res://assets/audio/musique/foret.wav" id="2_3l40g"]
+[ext_resource type="AudioStream" uid="uid://du0v6j83mw6bs" path="res://assets/audio/musique/nightfall_forest.wav" id="2_3l40g"]
 [ext_resource type="TileSet" uid="uid://cxlug06m8skgt" path="res://resources/tilesets/foret_sol.tres" id="3_aqfit"]
 [ext_resource type="TileSet" uid="uid://dwua16xjewqau" path="res://resources/tilesets/foret_chemins.tres" id="4_ds6s6"]
 [ext_resource type="Shader" uid="uid://dfof7x0c5vuhp" path="res://resources/shaders/water.gdshader" id="5_qem5e"]
