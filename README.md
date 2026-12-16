@@ -180,11 +180,14 @@ scripts/
   - ruins: *RPG Worlds Decorative Props* (https://szadiart.itch.io/rpg-worlds-decorative-props);
   - temple and stairs: *RPG Buildings and Interriors – CASTLE* (https://szadiart.itch.io/rpg-buildings).
 - Sky and peaks above the temple: painted for the project (`tools/paint_backdrop.gd`).
+- **Title screen background**: *Landscape sketch* by **simonfetscher** (https://www.deviantart.com/simonfetscher/art/Landscape-sketch-593042330) — used with permission, credit required.
 - Font: **Cinzel** (Google Fonts, SIL Open Font License).
 - Undead monsters: **Fat Cat Games**, pack *10 FREE Undead fantasy JRPG pixelart characters* (https://fatcatgamesstudio.itch.io/10-jrpg-pixelart-battlers).
 - Spiders: *LPC Spider* by **Stephen Challener (Redshrike)**, with **William.Thompsonj** — CC-BY 3.0 (https://opengameart.org/content/lpc-spider).
 - Zombie: *[LPC] Zombie* by **Benjamin K. Smith (BenCreating)**, commissioned by castelonia, based on **Stephen Challener (Redshrike)**'s LPC base and **Johannes Sjölund (wulax)**'s animations — CC-BY-SA 3.0 (https://opengameart.org/content/lpc-zombie).
 - Music:
+  - **menu and village** (*Ashen Sanctuary - Bonfire Rest*): *Universal Pack: Dark Fantasy Crypts & Souls* — used with credit;
+  - **spider dungeon** (*Gothic Crypt - Dungeon Exploration*): *Universal Pack: Dark Fantasy Crypts & Souls* — used with credit;
   - village (*The Apothecary*), inn (*The Tavern Keeper*), smithy (*The Blacksmith*): *Exploration Fantasy Free Pack* by **EugeneDesMusic** — GameDev Market license (https://www.gamedevmarket.net/asset/exploration-fantasy-free-pack);
   - forest (*Place_Fantasy_Desert_Loop*), lake (*Place_Lake_Loop*), cave (*Atmosphere_Dark_Creepy_Loop*) and boss battles (*Theme_Decisive Battle_Loop*): *Music For Your RPG* by **The Sound Guild** — GameDev Market license (https://www.gamedevmarket.net/asset/music-for-your-rpg);
   - ruins (*Sunrise Over the Ruins*): *Emotional And Cinematic Music Pack for RPGs* by **lullemusic** — GameDev Market license (https://www.gamedevmarket.net/asset/emotional-and-cinematic-music-pack-for-rpgs);
