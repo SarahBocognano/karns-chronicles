@@ -3,9 +3,9 @@ extends Control
 ## Écran titre : le ciel d'aube et les sommets (ceux du parvis du temple), qui défilent lentement,
 ## le titre du jeu, et le menu : Continuer, Nouvelle partie, Charger, Quitter.
 
-const SKY := preload("res://assets/sprites/backdrops/ciel_aube.png")
-const FAR := preload("res://assets/sprites/backdrops/sommets_loin.png")
-const NEAR := preload("res://assets/sprites/backdrops/sommets_pres.png")
+const SKY := preload("res://assets/sprites/backdrops/epic_mountains.png")
+const FAR := preload("res://assets/sprites/backdrops/epic_mountains.png")
+const NEAR := preload("res://assets/sprites/backdrops/epic_mountains.png")
 const MUSIC := preload("res://assets/audio/musique/ashen_sanctuary.wav")
 const K := 3   # images de 640 px de large, agrandies pour remplir l'écran (1920)
 enum { CONTINUER, NOUVELLE, CHARGER, QUITTER }
