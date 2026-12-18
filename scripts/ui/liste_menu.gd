@@ -62,7 +62,6 @@ func entry_count() -> int:
 func choose() -> int:
 	active = true
 	_place_hand.call_deferred()
-	Tactile.back_pressed.connect(func(): _done.emit(-1), CONNECT_ONE_SHOT)
 	var i: int = await _done
 	active = false
 	_chosen_once = i >= 0

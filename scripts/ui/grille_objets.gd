@@ -68,7 +68,6 @@ func _place_cursor() -> void:
 func choose() -> int:
 	active = true
 	_place_cursor()
-	Tactile.back_pressed.connect(func(): _done.emit(-1), CONNECT_ONE_SHOT)
 	var i: int = await _done
 	active = false
 	_place_cursor()
