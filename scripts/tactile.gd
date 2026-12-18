@@ -29,7 +29,7 @@ const DEAD_ZONE := 0.22
 var _buttons := {
 	"a": {"key": KEY_ENTER, "label": "A", "radius": BUTTON_RADIUS, "pos": Vector2.ZERO},
 	# B revient en arrière ou ferme un menu, mais n'ouvre pas le grimoire (scripts/ui/menu_pause.gd).
-	"b": {"key": KEY_DELETE, "label": "B", "radius": BUTTON_RADIUS, "pos": Vector2.ZERO, "retour_seul": true},
+	"b": {"key": KEY_BACKSPACE, "label": "B", "radius": BUTTON_RADIUS, "pos": Vector2.ZERO, "retour_seul": true},
 	"carte": {"key": KEY_M, "label": "Carte", "radius": SMALL_RADIUS, "pos": Vector2.ZERO},
 	"grimoire": {"key": KEY_SPACE, "label": "Grimoire", "radius": SMALL_RADIUS, "pos": Vector2.ZERO},
 }
