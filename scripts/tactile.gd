@@ -1,5 +1,7 @@
 extends CanvasLayer
 
+signal back_pressed  # Bouton B pressé (retour)
+
 ## Contrôles tactiles (téléphone, tablette) : une croix directionnelle à gauche, les boutons
 ## A (agir, valider), B (retour), Carte et Grimoire à droite.
 ##
@@ -204,6 +206,9 @@ func _release_all() -> void:
 
 func _press_button(id: String, pressed: bool) -> void:
 	var b: Dictionary = _buttons[id]
+	# Bouton B : émettre un signal pour plus de fiabilité sur mobile (iOS Safari)
+	if id == "b" and pressed:
+		back_pressed.emit()
 	_send(b["key"], pressed, b.get("retour_seul", false))
 
 ## La même touche que le clavier : elle déclenche les mêmes actions (move_*, ui_*, interact…).

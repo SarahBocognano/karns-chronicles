@@ -63,6 +63,8 @@ func _ready() -> void:
 	_root.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	_root.visible = false
 	add_child(_root)
+	# Bouton B tactile (retour) : sur mobile, injecter l'événement peut ne pas fonctionner
+	Tactile.back_pressed.connect(_on_tactile_back_pressed)
 
 func _build() -> void:
 	for c in _root.get_children():
@@ -128,6 +130,14 @@ func _unhandled_input(event: InputEvent) -> void:
 	if _focus != "tabs":
 		return
 	var action := ""
+
+func _on_tactile_back_pressed() -> void:
+	if not is_open:
+		return
+	if _waiting_back:
+		_back.emit()
+	elif _focus == "tabs":
+		close()
 	if event.is_action_pressed("move_left") or event.is_action_pressed("ui_left"):
 		action = "left"
 	elif event.is_action_pressed("move_right") or event.is_action_pressed("ui_right"):
