@@ -671,6 +671,9 @@ msgstr "Enter  ·  Esc  close"
 msgid "Entrée : passer"
 msgstr "Enter: skip"
 
+msgid "Espace"
+msgstr "Space"
+
 msgid "Espace : Grimoire"
 msgstr "Space: Grimoire"
 

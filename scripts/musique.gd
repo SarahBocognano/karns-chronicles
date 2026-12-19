@@ -20,6 +20,7 @@ var _saved: AudioStream
 var _saved_position := 0.0
 
 var _button: BoutonSon
+var _grimoire_button: BoutonGrimoire
 
 func _ready() -> void:
 	process_mode = Node.PROCESS_MODE_ALWAYS
@@ -39,6 +40,15 @@ func _ready() -> void:
 	_button.offset_top = BUTTON_MARGIN.y
 	_button.offset_bottom = BUTTON_MARGIN.y + BoutonSon.SIZE
 	_button.toggled_mute.connect(func(): set_muted(not is_muted()))
+	# Rappel du grimoire (Espace), juste à gauche du bouton du son ; masqué avec lui pendant l'intro.
+	_grimoire_button = BoutonGrimoire.new()
+	layer.add_child(_grimoire_button)
+	_grimoire_button.anchor_left = 1.0
+	_grimoire_button.anchor_right = 1.0
+	_grimoire_button.offset_right = _button.offset_left - 12.0
+	_grimoire_button.offset_left = _grimoire_button.offset_right - BoutonGrimoire.WIDTH
+	_grimoire_button.offset_top = BUTTON_MARGIN.y
+	_grimoire_button.offset_bottom = BUTTON_MARGIN.y + BoutonGrimoire.HEIGHT
 
 ## Coupe (true) ou remet (false) la musique ; les morceaux continuent de défiler en silence.
 func set_muted(value: bool) -> void:
