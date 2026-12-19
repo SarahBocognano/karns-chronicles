@@ -1158,7 +1158,8 @@ func _page_system() -> void:
 	preview.add_theme_constant_override("separation", 12)
 	for k in system.size():
 		preview.add_child(UiKit.label(system[k], 32, UiKit.TEXT if k != LOAD or Sauvegarde.has_any_save() else UiKit.GREY))
-	_place(_view, preview, Vector2(20, 80))
+	# même décalage horizontal (52 px) que la ListeMenu posée par-dessus, qui réserve la place de la main
+	_place(_view, preview, Vector2(20 + 52, 80))
 
 ## true si le menu s'est fermé (partie chargée, écran titre ou reprise).
 func _system_loop() -> bool:
